@@ -206,6 +206,12 @@ export default function AboutPage() {
                                 profileSlug: "hiral-parikh"
                             },
                             {
+                                name: "Rutvi Shah",
+                                role: "Physiotherapist",
+                                image: "/images/trainer2/Trainers/Rutvi Shah.webp",
+                                bio: "Physiotherapist at R3BOOT, delivering assessment-led, one-to-one physiotherapy."
+                            },
+                            {
                                 name: "Ganesh S. Gadhave",
                                 role: "Pain Management & Sports Massage Therapist",
                                 image: "/images/trainer2/Trainers/Dr. Ganesh S. Gadhave.webp",
