@@ -12,7 +12,7 @@ export const sportsMassageFaqs = [
   {
     question: 'How much does a sports massage session cost in Mumbai at R3BOOT?',
     answer:
-      'Sports massage at R3BOOT Dadar is ₹3,500 for men and ₹2,500 for women. Sessions are 60 minutes and can include cupping and mobility work where indicated. Call or WhatsApp +91 97023 68612 to confirm current pricing and book.',
+      'Sports massage at R3BOOT Dadar is ₹3,500 per session for both men and women. Sessions are 60 minutes and can include cupping and mobility work where indicated. Call or WhatsApp +91 97023 68612 to confirm current pricing and book.',
   },
   {
     question: 'How do I book a sports massage at R3BOOT Dadar?',
@@ -57,7 +57,7 @@ export const sportsMassageFaqs = [
   {
     question: 'Is gym massage the same as sports massage at R3BOOT?',
     answer:
-      'Yes, if gym massage means recovery after lifting, not a relaxation spa. We assess where the last block of training sat (legs, shoulders, back), then use deep tissue, trigger points, and cupping where indicated. Sessions start from ₹2,500. Book on WhatsApp +91 97023 68612.',
+      'Yes, if gym massage means recovery after lifting, not a relaxation spa. We assess where the last block of training sat (legs, shoulders, back), then use deep tissue, trigger points, and cupping where indicated. Sessions are ₹3,500. Book on WhatsApp +91 97023 68612.',
   },
   {
     question: 'How often should I get a sports massage?',

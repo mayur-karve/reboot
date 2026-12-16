@@ -22,6 +22,6 @@ export const sportsMassageMumbaiFaqs = [
   {
     question: 'How much does sports massage cost at R3BOOT Mumbai?',
     answer:
-      'Sports massage at R3BOOT Dadar is priced at ₹3,500 for men and ₹2,500 for women. Sessions typically run 60–90 minutes and include clinical sports massage combined with cupping therapy and mobility work where indicated by our therapists.',
+      'Sports massage at R3BOOT Dadar is priced at ₹3,500 per session for both men and women. Sessions typically run 60–90 minutes and include clinical sports massage combined with cupping therapy and mobility work where indicated by our therapists.',
   },
 ]

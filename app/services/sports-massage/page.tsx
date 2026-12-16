@@ -28,7 +28,7 @@ import {
 export const metadata: Metadata = {
   title: 'Sports Massage Mumbai | Deep Tissue & Gym | R3BOOT',
   description:
-    'Sports massage near you in Dadar. Certified sports massage therapists for deep tissue and gym recovery, not a spa. From ₹2,500. Evening slots after training. Book on WhatsApp today.',
+    'Sports massage near you in Dadar. Certified sports massage therapists for deep tissue and gym recovery, not a spa. ₹3,500 per session. Evening slots after training. Book on WhatsApp today.',
   keywords: [
     'sports massage mumbai',
     'sports massage dadar',
@@ -286,10 +286,10 @@ export default function SportsMassagePage() {
             </div>
             <div>
               <dt className="text-[11px] font-black tracking-[0.2em] uppercase text-[#513394] dark:text-[#A78BFA] mb-1.5">
-                Session from
+                Session price
               </dt>
               <dd className="text-sm sm:text-base font-bold text-gray-900 dark:text-white leading-snug">
-                ₹2,500 women · ₹3,500 men
+                ₹3,500
                 <span className="block mt-1 text-xs font-semibold text-gray-600 dark:text-white/70">
                   60-minute session
                 </span>
