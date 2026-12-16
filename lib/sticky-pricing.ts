@@ -25,8 +25,7 @@ export const STICKY_PRESETS = {
   },
   massage: {
     tiers: [
-      { label: 'Women', price: '₹2,500' },
-      { label: 'Men', price: '₹3,500', featured: true },
+      { label: '60 min session', price: '₹3,500', featured: true },
     ],
     note: '60 min session. Certified therapists. Cupping when indicated.',
   },
