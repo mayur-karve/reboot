@@ -190,9 +190,8 @@ const conditionLinks = [
 ]
 
 const HOURS = [
-  { days: 'Mon, Tue, Thu–Sat', time: '7:15 AM – 9:00 PM' },
-  { days: 'Wednesday', time: '7:15 AM – 3:30 PM' },
-  { days: 'Sunday', time: '3:30 PM – 9:00 PM (appointment only)' },
+  { days: 'Monday – Saturday', time: '7:15 AM – 9:00 PM' },
+  { days: 'Sunday', time: 'Closed' },
 ]
 
 const MAP_EMBED =
@@ -671,7 +670,7 @@ export default function PhysiotherapyLowerParelPage() {
                     </div>
                   ))}
                   <p className="text-xs text-gray-400 dark:text-white/35 pt-2 leading-relaxed">
-                    Physio: 7:15 am – 3:30 pm. Contrast, massage, counselling &amp; Pilates by appointment into the evening (except Wed early close).
+                    Physio: 7:15 am – 3:30 pm. Contrast, massage, counselling &amp; Pilates by appointment into the evening, Monday to Saturday. Closed Sunday.
                   </p>
                 </div>
               </div>

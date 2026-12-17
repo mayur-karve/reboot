@@ -4,7 +4,7 @@ const HOURS = [
   { days: 'Monday - Tuesday', time: '8:00 AM - 9:00 PM' },
   { days: 'Wednesday', time: '8:00 AM - 4:00 PM' },
   { days: 'Thursday - Saturday', time: '8:00 AM - 9:00 PM' },
-  { days: 'Sunday', time: '2:00 PM - 9:00 PM' },
+  { days: 'Sunday', time: '1:00 PM - 9:00 PM' },
 ]
 
 const MAP_EMBED_SRC = 'https://www.google.com/maps?q=19.0165473,72.8459274&z=16&output=embed'

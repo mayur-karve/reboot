@@ -22,6 +22,6 @@ export const clinicalPilatesDadarFaqs = [
   {
     question: 'How do I find out the session fee for Pilates in Dadar at R3BOOT?',
     answer:
-      'A 45-minute Pilates session at R3BOOT is ₹2,000. Sessions run Monday to Saturday, 7:00 AM to 8:00 PM, and by appointment on Sundays. All sessions are physiotherapist-led. Call or WhatsApp +91 97023 68612 to book.',
+      'A 45-minute Pilates session at R3BOOT is ₹2,000. Sessions run Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 1:00 PM to 9:00 PM. All sessions are physiotherapist-led. Call or WhatsApp +91 97023 68612 to book.',
   },
 ]

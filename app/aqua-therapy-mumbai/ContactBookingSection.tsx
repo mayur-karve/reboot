@@ -8,7 +8,7 @@ const HOURS = [
   { day: 'Mon – Tue', time: '8:00 am – 9:00 pm' },
   { day: 'Wed', time: '8:00 am – 4:00 pm' },
   { day: 'Thu – Sat', time: '8:00 am – 9:00 pm' },
-  { day: 'Sun', time: '2:00 pm – 9:00 pm' },
+  { day: 'Sun', time: '1:00 pm – 9:00 pm' },
 ]
 
 const RECOVERY_OPTIONS = [

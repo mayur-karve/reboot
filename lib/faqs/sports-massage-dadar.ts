@@ -22,6 +22,6 @@ export const sportsMassageDadarFaqs = [
   {
     question: 'What are R3BOOT\'s hours in Dadar?',
     answer:
-      'Monday to Saturday, 7:00 AM to 8:00 PM. Sunday sessions available by appointment. Call +91 97023 68612 to book.',
+      'Monday, Tuesday, Thursday, Friday and Saturday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Sunday: 1:00 PM to 9:00 PM. Call +91 97023 68612 to book.',
   },
 ]
