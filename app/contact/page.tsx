@@ -283,7 +283,7 @@ export default function ContactPage() {
                                             <p>Fri &nbsp; 7:15 am – 9:00 pm</p>
                                             <p>Sat &nbsp; 7:15 am – 9:00 pm</p>
                                             <p>Sun &nbsp; Closed</p>
-                                            <p className="text-xs mt-2 text-gray-400 dark:text-gray-500">Physio available 7:15 am – 3:30 pm only. Contrast therapy, massage, counselling & Pilates by appointment 3:30 pm – 9:00 pm (Mon–Sun, except Wed).</p>
+                                            <p className="text-xs mt-2 text-gray-400 dark:text-gray-500">Physio available 7:15 am – 3:30 pm only. Contrast therapy, massage, counselling & Pilates by appointment 3:30 pm – 9:00 pm, Monday to Saturday.</p>
                                         </div>
                                     </div>
                                 </div>
