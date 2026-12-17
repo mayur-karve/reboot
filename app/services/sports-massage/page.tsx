@@ -88,6 +88,8 @@ const sportsMassageTeam: TeamMember[] = [
 ]
 
 const sportsMassageGuides: { href: string; tag: string; title: string; cta?: string }[] = [
+  { href: '/services/sports-massage/cupping-therapy', tag: 'Treatment', title: 'Cupping Therapy in Mumbai: Dry Cupping, Not Hijama' },
+  { href: '/services/sports-massage/deep-tissue-massage', tag: 'Treatment', title: 'Deep Tissue Massage for Desk and Commute Tightness' },
   { href: '/blog/how-much-does-sports-massage-cost-in-mumbai', tag: 'Cost', title: 'How Much Does a Sports Massage Cost in Mumbai?' },
   { href: '/blog/sports-massage-vs-spa-massage', tag: 'Compare', title: 'Sports Massage vs Spa Massage: Which Do You Need?' },
   { href: '/blog/how-to-choose-sports-massage-therapist-mumbai', tag: 'Before You Book', title: 'How to Choose a Sports Massage Therapist in Mumbai' },

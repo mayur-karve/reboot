@@ -38,12 +38,12 @@ const PHONE = '+919702368612'
 const WA_HREF = `https://wa.me/919702368612?text=${encodeURIComponent(
     'Hi R3BOOT, I would like to book a physiotherapy assessment for back pain.',
 )}`
-// Title: primary keyword first ("physiotherapy for back pain", ~1,000/mo cluster), sciatica as the
-// second-biggest intent on this page, Mumbai for local. 56 characters, fits without truncation.
-const TITLE = 'Physiotherapy for Back Pain & Sciatica in Mumbai | R3BOOT'
+// Title: primary keyword first ("physiotherapy for back pain"). Sciatica moved to its own page
+// (/services/physiotherapy/sciatica), so this title targets back pain and disc pain only. 59 characters.
+const TITLE = 'Physiotherapy for Back Pain & Slipped Disc in Mumbai | R3BOOT'
 // Description: the three main presentations, who assesses, what happens, price, both clinics. ~155 chars.
 const DESCRIPTION =
-    `Lower back pain, sciatica or a slipped disc? An experienced physiotherapist finds the cause and treats it the same session. ${PHYSIO_PRICE_LABEL}. Dadar & Lower Parel.`
+    `Lower back pain, a slipped disc or a back that locks? An experienced physiotherapist finds the cause and treats it the same session. ${PHYSIO_PRICE_LABEL}. Dadar & Lower Parel.`
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -557,6 +557,11 @@ export default function BackPainPhysiotherapyPage() {
                         ))}
                     </div>
                     <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-6">
+                        Pain running down your leg?{' '}
+                        <Link href="/services/physiotherapy/sciatica" className="font-bold text-[#513394] dark:text-[#A78BFA] hover:underline">
+                            See sciatica treatment →
+                        </Link>
+                        <span className="mx-2 text-gray-300 dark:text-white/20">|</span>
                         Recovering from spine surgery?{' '}
                         <Link href="/services/physiotherapy/post-surgery" className="font-bold text-[#513394] dark:text-[#A78BFA] hover:underline">
                             See post-surgery rehab →
