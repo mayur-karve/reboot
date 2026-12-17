@@ -254,9 +254,9 @@ export default function BackPainSportsMassageMumbaiPage() {
                 <div>
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">HOURS</p>
                   <p className="text-white font-bold leading-relaxed">
-                    Monday – Saturday<br />
-                    7:00 AM – 8:00 PM<br />
-                    Sunday by appointment
+                    Mon, Tue, Thu – Sat: 8:00 AM – 9:00 PM<br />
+                    Wednesday: 8:00 AM – 4:00 PM<br />
+                    Sunday: 1:00 PM – 9:00 PM
                   </p>
                 </div>
                 <div className="flex flex-col gap-3">

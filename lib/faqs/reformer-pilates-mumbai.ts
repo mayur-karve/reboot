@@ -37,7 +37,7 @@ export const reformerPilatesMumbaiFaqs = [
   {
     question: 'What are reformer Pilates hours at R3BOOT?',
     answer:
-      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 2:00 PM to 9:00 PM. Early morning, evening, and weekend slots are available.',
+      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 1:00 PM to 9:00 PM. Early morning, evening, and weekend slots are available.',
   },
   {
     question: 'Is reformer Pilates at R3BOOT a group class?',

@@ -60,7 +60,7 @@ export default function AquaTherapyLocationInfo() {
                     {[
                       { days: 'Mon, Tue, Thu, Fri, Sat', hours: '8:00 AM - 9:00 PM' },
                       { days: 'Wednesday', hours: '8:00 AM - 4:00 PM' },
-                      { days: 'Sunday', hours: '2:00 PM - 9:00 PM' },
+                      { days: 'Sunday', hours: '1:00 PM - 9:00 PM' },
                     ].map(({ days, hours }) => (
                       <tr key={days}>
                         <td className="py-3 font-medium text-gray-900 dark:text-white pr-4">{days}</td>

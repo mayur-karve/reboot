@@ -27,7 +27,7 @@ export const reformerPilatesLowerParelFaqs = [
   {
     question: 'What are reformer Pilates hours at Lower Parel?',
     answer:
-      'Mon, Tue, Thu–Sat: 7:15 AM – 9:00 PM. Wednesday: 7:15 AM – 3:30 PM. Sunday: 3:30 PM – 9:00 PM (appointment only). Reformer is by appointment.',
+      'Monday to Saturday: 7:15 AM – 9:00 PM. Closed on Sunday. Reformer is by appointment.',
   },
   {
     question: 'Do you also offer reformer Pilates in Dadar?',

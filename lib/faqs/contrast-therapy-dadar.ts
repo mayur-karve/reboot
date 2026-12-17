@@ -7,7 +7,7 @@ export const contrastTherapyDadarFaqs = [
   {
     question: 'How do I book contrast therapy near Dadar station?',
     answer:
-      'R3BOOT is a short walk or auto ride from Dadar station (Central and Western Lines). Call +91 97023 68612 or WhatsApp us to book. Sessions are by appointment Monday–Saturday, with Sunday hours 2:00 PM–9:00 PM.',
+      'R3BOOT is a short walk or auto ride from Dadar station (Central and Western Lines). Call +91 97023 68612 or WhatsApp us to book. Sessions are by appointment Monday to Saturday from 8:00 AM to 9:00 PM (Wednesday until 4:00 PM), and Sunday from 1:00 PM to 9:00 PM.',
   },
   {
     question: 'Can I combine contrast therapy with sports massage at R3BOOT?',

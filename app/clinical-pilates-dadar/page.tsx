@@ -118,8 +118,7 @@ export default function ClinicalPilatesDadarPage() {
                   <p className="text-white/70 text-sm">Palai Plaza, 203</p>
                   <p className="text-white/70 text-sm">Swami Gyan Jivandas Marg</p>
                   <p className="text-white/70 text-sm">Dadar East, Mumbai – 400 014</p>
-                  <p className="text-white/50 text-sm mt-3">Mon–Sat: 7:00 AM – 8:00 PM</p>
-                  <p className="text-white/50 text-sm">Sunday: by appointment</p>
+                  <p className="text-white/50 text-sm mt-3">Mon–Sat: 8:00 AM – 9:00 PM (Wed till 4:00 PM) · Sun: 1:00 PM – 9:00 PM</p>
                 </div>
                 <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">Call to Book</a>
                 <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-base">WhatsApp Us</a>

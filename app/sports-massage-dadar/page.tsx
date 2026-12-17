@@ -127,8 +127,7 @@ export default function SportsMassageDadarPage() {
                   <p className="text-white/70 text-sm font-medium">Palai Plaza, 203</p>
                   <p className="text-white/70 text-sm font-medium">Swami Gyan Jivandas Marg</p>
                   <p className="text-white/70 text-sm font-medium">Dadar East, Mumbai – 400 014</p>
-                  <p className="text-white/60 text-sm mt-4">Mon–Sat: 7:00 AM – 8:00 PM</p>
-                  <p className="text-white/60 text-sm">Sunday: by appointment</p>
+                  <p className="text-white/60 text-sm mt-4">Mon–Sat: 8:00 AM – 9:00 PM (Wed till 4:00 PM) · Sun: 1:00 PM – 9:00 PM</p>
                 </div>
                 <h4 className="text-lg font-black mb-6 text-white/80">CLIENT PROFILE //</h4>
                 <ul className="space-y-5 mb-12">

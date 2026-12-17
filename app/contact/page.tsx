@@ -278,11 +278,11 @@ export default function ContactPage() {
                                             <span className="block text-sm font-bold text-gray-900 dark:text-white mb-1">Lower Parel</span>
                                             <p>Mon &nbsp; 7:15 am – 9:00 pm</p>
                                             <p>Tue &nbsp; 7:15 am – 9:00 pm</p>
-                                            <p>Wed &nbsp; 7:15 am – 3:30 pm</p>
+                                            <p>Wed &nbsp; 7:15 am – 9:00 pm</p>
                                             <p>Thu &nbsp; 7:15 am – 9:00 pm</p>
                                             <p>Fri &nbsp; 7:15 am – 9:00 pm</p>
                                             <p>Sat &nbsp; 7:15 am – 9:00 pm</p>
-                                            <p>Sun &nbsp; 3:30 pm – 9:00 pm (appointment only)</p>
+                                            <p>Sun &nbsp; Closed</p>
                                             <p className="text-xs mt-2 text-gray-400 dark:text-gray-500">Physio available 7:15 am – 3:30 pm only. Contrast therapy, massage, counselling & Pilates by appointment 3:30 pm – 9:00 pm (Mon–Sun, except Wed).</p>
                                         </div>
                                     </div>

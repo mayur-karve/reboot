@@ -42,6 +42,6 @@ export const iceBathMumbaiFaqs = [
   {
     question: 'Do I need to book in advance for an ice bath in Mumbai?',
     answer:
-      'Yes, sessions at R3BOOT are by appointment. Call +91 97023 68612 or WhatsApp us to book. We recommend booking at least one day in advance. Sessions are available Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 2:00 PM to 9:00 PM.',
+      'Yes, sessions at R3BOOT are by appointment. Call +91 97023 68612 or WhatsApp us to book. We recommend booking at least one day in advance. Sessions are available Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 1:00 PM to 9:00 PM.',
   },
 ]
