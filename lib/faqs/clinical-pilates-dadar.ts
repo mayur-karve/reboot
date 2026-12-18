@@ -22,7 +22,7 @@ export const clinicalPilatesDadarFaqs = [
   {
     question: 'How do I find out the session fee for Pilates in Dadar at R3BOOT?',
     answer:
-      'A 45-minute one-to-one Pilates session at R3BOOT is ₹2,000. Group Pilates classes at R3BOOT Dadar are ₹700 for a trial class, and ₹14,400 for 12 sessions in a month (₹1,200 per session). Sessions run Monday to Saturday, 7:00 AM to 8:00 PM, and by appointment on Sundays. Private sessions are physiotherapist-led. Call or WhatsApp +91 97023 68612 to book.',
+      'A 45-minute one-to-one Pilates session at R3BOOT is ₹2,000. Group Pilates classes at R3BOOT Dadar are ₹700 for a trial class, and ₹14,400 for 12 sessions in a month (₹1,200 per session). Sessions run Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 1:00 PM to 9:00 PM. Private sessions are physiotherapist-led. Call or WhatsApp +91 97023 68612 to book.',
   },
   {
     question: 'Does R3BOOT offer group Pilates classes in Dadar?',

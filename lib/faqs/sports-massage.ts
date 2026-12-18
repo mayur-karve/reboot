@@ -22,7 +22,7 @@ export const sportsMassageFaqs = [
   {
     question: 'What are the sports massage hours at R3BOOT?',
     answer:
-      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 2:00 PM to 9:00 PM. Evening and weekend slots suit post-workout and after-office recovery.',
+      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 1:00 PM to 9:00 PM. Evening and weekend slots suit post-workout and after-office recovery.',
   },
   {
     question: 'What is the difference between sports massage and regular spa massage?',

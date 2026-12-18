@@ -508,7 +508,7 @@ export default function IceBathMumbaiPage() {
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>Mon–Tue–Thu–Fri–Sat: 8:00 AM – 9:00 PM &nbsp;|&nbsp; Wed: 8:00 AM – 4:00 PM &nbsp;|&nbsp; Sun: 2:00 PM – 9:00 PM</span>
+                  <span>Mon–Tue–Thu–Fri–Sat: 8:00 AM – 9:00 PM &nbsp;|&nbsp; Wed: 8:00 AM – 4:00 PM &nbsp;|&nbsp; Sun: 1:00 PM – 9:00 PM</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>

@@ -37,7 +37,7 @@ export const contrastTherapyMumbaiFaqs = [
   {
     question: 'What are the operational hours for sauna and ice bath at R3BOOT?',
     answer:
-      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 2:00 PM to 9:00 PM. Late evening slots work well for post-workout and after-office recovery.',
+      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 1:00 PM to 9:00 PM. Late evening slots work well for post-workout and after-office recovery.',
   },
   {
     question: 'How cold is the ice bath, and how long do sessions last for beginners?',

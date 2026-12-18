@@ -433,7 +433,7 @@ export default function PhysiotherapyBackPainMumbaiPage() {
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>Mon–Sat: 8:00 AM – 9:00 PM &nbsp;|&nbsp; Sun: 2:00 PM – 9:00 PM</span>
+                  <span>Mon–Sat: 8:00 AM – 9:00 PM (Wed till 4:00 PM) &nbsp;|&nbsp; Sun: 1:00 PM – 9:00 PM</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>

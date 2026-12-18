@@ -27,7 +27,7 @@ export const pilatesLowerParelFaqs = [
   {
     question: 'What are Pilates hours at R3BOOT Lower Parel?',
     answer:
-      'Mon, Tue, Thu–Sat: 7:15 AM – 9:00 PM. Wednesday: 7:15 AM – 3:30 PM. Sunday: 3:30 PM – 9:00 PM (appointment only). Pilates is by appointment — early evening slots suit office schedules.',
+      'Monday to Saturday: 7:15 AM – 9:00 PM. Closed on Sunday. Pilates is by appointment - early evening slots suit office schedules.',
   },
   {
     question: 'Do you offer reformer Pilates in Lower Parel?',

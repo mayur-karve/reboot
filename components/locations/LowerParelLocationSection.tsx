@@ -1,9 +1,8 @@
 import { MapPin, Clock, Navigation, Train } from 'lucide-react'
 
 const HOURS = [
-  { days: 'Mon, Tue, Thu–Sat', time: '7:15 AM – 9:00 PM' },
-  { days: 'Wednesday', time: '7:15 AM – 3:30 PM' },
-  { days: 'Sunday', time: '3:30 PM – 9:00 PM (appointment only)' },
+  { days: 'Monday – Saturday', time: '7:15 AM – 9:00 PM' },
+  { days: 'Sunday', time: 'Closed' },
 ]
 
 const MAP_EMBED =

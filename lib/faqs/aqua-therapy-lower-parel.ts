@@ -12,7 +12,7 @@ export const aquaTherapyLowerParelFaqs = [
   {
     question: 'Can I get aqua therapy before or after work if I am based in Lower Parel?',
     answer:
-      'R3BOOT runs sessions Monday to Saturday with structured appointment slots that work around professional schedules. Lower Parel to Dadar is 5-10 minutes, which makes pre-work, lunch-break, and post-work sessions viable. Sunday hours run from 2:00 PM to 9:00 PM. Call +91 97023 68612 to check current availability.',
+      'R3BOOT runs sessions Monday to Saturday with structured appointment slots that work around professional schedules. Lower Parel to Dadar is 5-10 minutes, which makes pre-work, lunch-break, and post-work sessions viable. Sunday hours run from 1:00 PM to 9:00 PM (Wednesday until 4:00 PM). Call +91 97023 68612 to check current availability.',
   },
   {
     question: 'Is aqua therapy good for post-surgery recovery near Lower Parel?',

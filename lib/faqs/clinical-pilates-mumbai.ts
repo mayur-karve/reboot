@@ -27,7 +27,7 @@ export const clinicalPilatesMumbaiFaqs = [
   {
     question: 'What are the Pilates hours at R3BOOT?',
     answer:
-      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 2:00 PM to 9:00 PM. Early morning, evening, and weekend slots are available for working professionals and athletes.',
+      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 1:00 PM to 9:00 PM. Early morning, evening, and weekend slots are available for working professionals and athletes.',
   },
   {
     question: 'What should I expect in my first Pilates session at R3BOOT?',

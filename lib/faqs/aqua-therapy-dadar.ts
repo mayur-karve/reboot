@@ -27,6 +27,6 @@ export const aquaTherapyDadarFaqs = [
   {
     question: 'Do I need to book in advance for aqua therapy at R3BOOT Dadar?',
     answer:
-      'Yes, all aqua therapy sessions at R3BOOT are by appointment. Sessions run Monday to Saturday with Sunday hours from 2:00 PM to 9:00 PM. Book by calling +91 97023 68612 or via WhatsApp. Same-day appointments are sometimes available depending on availability.',
+      'Yes, all aqua therapy sessions at R3BOOT are by appointment. Sessions run Monday to Saturday with Wednesday until 4:00 PM and Sunday hours from 1:00 PM to 9:00 PM. Book by calling +91 97023 68612 or via WhatsApp. Same-day appointments are sometimes available depending on availability.',
   },
 ]

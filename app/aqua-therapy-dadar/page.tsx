@@ -151,7 +151,8 @@ export default function AquaTherapyDadarPage() {
                 <p className="text-white/50 text-xs mb-8">Minutes from Dadar station (Central + Western lines)</p>
                 <div className="space-y-2 text-white/60 text-sm mb-8">
                   <p>Mon - Sat: by appointment</p>
-                  <p>Sunday: 2:00 PM - 9:00 PM</p>
+                  <p>Wednesday: 8:00 AM - 4:00 PM</p>
+                  <p>Sunday: 1:00 PM - 9:00 PM</p>
                 </div>
                 <a
                   href="tel:+919702368612"

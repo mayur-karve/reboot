@@ -32,9 +32,7 @@ export default function LowerParelBusinessSchema() {
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI',
     openingHoursSpecification: [
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Thursday', 'Friday', 'Saturday'], opens: '07:15', closes: '21:00' },
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Wednesday'], opens: '07:15', closes: '15:30' },
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Sunday'], opens: '15:30', closes: '21:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '07:15', closes: '21:00' },
     ],
     areaServed: [
       { '@type': 'Place', name: 'Lower Parel' },
