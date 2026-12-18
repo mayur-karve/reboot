@@ -41,6 +41,13 @@ export const STICKY_PRESETS = {
     tiers: [{ label: '45 min session', price: '₹2,000', featured: true }],
     note: 'Physio-led. One-to-one, not a group class.',
   },
+  pilatesDadar: {
+    tiers: [
+      { label: 'Group trial', price: '₹700' },
+      { label: '1:1 45 min', price: '₹2,000', featured: true },
+    ],
+    note: 'Private physio-led sessions and group classes at Dadar.',
+  },
   aqua: {
     tiers: [{ label: '45 min session', price: '₹2,000', featured: true }],
     note: 'Supervised aqua treadmill.',
@@ -69,6 +76,7 @@ const PATH_PRESETS: { test: (path: string) => boolean; key: PresetKey }[] = [
   },
   { test: (p) => p.includes('aqua-therapy'), key: 'aqua' },
   { test: (p) => p.includes('athlete-screening'), key: 'screening' },
+  { test: (p) => p === '/services/clinical-pilates' || p === '/clinical-pilates-dadar', key: 'pilatesDadar' },
   { test: (p) => p.includes('pilates') || p.includes('reformer'), key: 'pilates' },
   {
     test: (p) =>

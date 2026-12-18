@@ -80,7 +80,7 @@ type ComparisonSectionProps = {
 export function ComparisonSection({
   title,
   subtitle,
-  leftColumnLabel = 'Group Pilates Class',
+  leftColumnLabel = 'Fitness Pilates Class',
   rightColumnLabel = 'Pilates',
   rightColumnMobileLabel,
   rows = DEFAULT_ROWS,
@@ -95,12 +95,12 @@ export function ComparisonSection({
   const resolvedTitle =
     title ?? (
       <>
-        Pilates is more than <span className="text-[#7B5FCA]">a group class.</span>
+        Pilates is more than <span className="text-[#7B5FCA]">a fitness class.</span>
       </>
     )
   const resolvedSubtitle =
     subtitle ??
-    'A group class follows a fixed sequence for everyone in the room. Pilates starts with your diagnosis and progresses on objective clinical markers.'
+    'A generic fitness class follows a fixed sequence for everyone in the room. Pilates starts with your diagnosis and progresses on objective clinical markers.'
 
   return (
     <section className="py-10 md:py-16 lg:py-28 bg-[#F8F9FA] dark:bg-[#09090E]">
@@ -120,7 +120,7 @@ export function ComparisonSection({
           <div className="grid grid-cols-2">
             <div className="flex items-center justify-center px-2 py-3 border-b border-gray-100 dark:border-white/[0.07]">
               <span className="text-gray-500 dark:text-white/45 font-black text-[10px] tracking-wide uppercase text-center leading-tight">
-                Group Class
+                Fitness Class
               </span>
             </div>
             <div className="flex items-center justify-center px-2 py-3 border-b border-[#7B5FCA]/30 bg-[rgba(123,95,202,0.06)]">

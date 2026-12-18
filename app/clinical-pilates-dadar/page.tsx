@@ -1,3 +1,4 @@
+import { GroupPilatesPricing } from '@/app/services/clinical-pilates/GroupPilatesPricing'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
@@ -78,7 +79,7 @@ export default function ClinicalPilatesDadarPage() {
                   R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, five minutes walk from Dadar
                   Central Line station. Pilates here is delivered by Dr. Hiral Parikh (BPT, 17 years) and
                   Dr. Vaishali Vijay Rauniyar (BPT, 4+ years, certified Dry Needling and Aquatic Rehabilitation). Every program starts
-                  with a physiotherapy assessment. Reformer and mat-based sessions available. One-to-one, no classes.
+                  with a physiotherapy assessment. Reformer and mat-based sessions available. One-to-one sessions and group classes available.
                   Clients from Dadar, Matunga, Sion, Parel, and Shivaji Park walk here because no equivalent
                   physiotherapy-led Pilates exists in the same catchment area.
                 </p>
@@ -127,6 +128,8 @@ export default function ClinicalPilatesDadarPage() {
           </div>
         </div>
       </section>
+
+      <GroupPilatesPricing />
 
       {/* ─── DADAR CONTEXT ─── */}
       <section className="py-20 bg-[#F8F9FA] dark:bg-[#0D0D0D]">
