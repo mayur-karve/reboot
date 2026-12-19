@@ -12,12 +12,12 @@ export const clinicalPilatesMumbaiFaqs = [
   {
     question: 'How much do reformer Pilates or Pilates sessions cost in Mumbai at R3BOOT?',
     answer:
-      'A 45-minute one-to-one, physiotherapist-led Pilates or reformer session at R3BOOT is ₹2,000. Group Pilates classes at R3BOOT Dadar are ₹700 for a trial class, and ₹14,400 for 12 sessions in a month (₹1,200 per session). Call or WhatsApp +91 97023 68612 to book.',
+      'A group Pilates class at R3BOOT Dadar is ₹1,200. A 45-minute one-to-one, physiotherapist-led Pilates or reformer session is ₹2,000. A group trial class is ₹700, and that trial is for the group class only. A month of 12 group classes is ₹14,400. Call or WhatsApp +91 97023 68612 to book.',
   },
   {
     question: 'Does R3BOOT offer group Pilates classes in Dadar?',
     answer:
-      'Yes. Group Pilates classes at R3BOOT Dadar are ₹700 for a trial class, and ₹14,400 for 12 sessions in a month (₹1,200 per session). Call or WhatsApp +91 97023 68612 to book.',
+      'Yes. Group Pilates at R3BOOT Dadar is a class of up to four people, led by a certified Pilates instructor. A group class is ₹1,200. You can come in for a group trial at ₹700. One-to-one sessions with a physiotherapist are ₹2,000 and are separate from the group class. Call or WhatsApp +91 97023 68612 to book.',
   },
   {
     question: 'How do I book a Pilates session at R3BOOT Dadar?',
