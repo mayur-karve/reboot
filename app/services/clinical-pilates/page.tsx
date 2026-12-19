@@ -14,12 +14,13 @@ import { TestimonialsCarousel } from './TestimonialsCarousel'
 import { LocationSection } from './LocationSection'
 import { PainPointsSection } from './PainPointsSection'
 import { ComparisonSection } from './ComparisonSection'
+import { GroupPilatesPricing } from './GroupPilatesPricing'
 import { ClipboardCheck, Target, Dumbbell, Stethoscope, TrendingUp, Activity, Zap, Trophy, Clock, User } from 'lucide-react'
 
 export const metadata: Metadata = {
     title: 'Pilates in Mumbai | Spine & Core Rehab at R3BOOT Dadar',
     description:
-        'Pilates by certified physiotherapists at R3BOOT Dadar, Mumbai. Reformer and mat-based programs for back pain, scoliosis, post-surgery rehab, and athletic performance.',
+        'Pilates at R3BOOT Dadar, Mumbai: physio-led 1:1 sessions and group classes. Reformer and mat-based programs for back pain, scoliosis, post-surgery rehab, and athletic performance.',
     keywords: [
         'pilates mumbai',
         'pilates dadar',
@@ -344,7 +345,7 @@ export default function ClinicalPilatesPage() {
                                     { icon: Clock, value: '45–60 Min', label: 'Session Length' },
                                     { icon: User, value: 'Physio-Led', label: 'Delivered By' },
                                     { icon: Target, value: 'Diagnosis-Led', label: 'Program Design' },
-                                    { icon: ClipboardCheck, value: '1:1', label: 'Session Format' },
+                                    { icon: ClipboardCheck, value: '1:1 / Group', label: 'Session Format' },
                                 ].map((stat, i) => {
                                     const StatIcon = stat.icon
                                     return (
@@ -529,6 +530,9 @@ export default function ClinicalPilatesPage() {
                 </div>
             </section>
 
+            {/* ─── GROUP CLASSES ─── */}
+            <GroupPilatesPricing />
+
             {/* ─── TEAM ─── */}
             <TeamSectionDemo />
 
@@ -627,7 +631,7 @@ export default function ClinicalPilatesPage() {
                                 <span className="text-[#A78BFA]">Pain less.</span>
                             </h2>
                             <p className="text-white/55 text-[13px] leading-relaxed mb-5">
-                                Pilates at R3BOOT starts with an assessment, not a class signup. Your first session tells us what you need.
+                                Pilates at R3BOOT starts with an assessment. Your first session tells us what you need.
                             </p>
                             <div className="flex flex-col gap-3">
                                 <a
@@ -667,7 +671,7 @@ export default function ClinicalPilatesPage() {
                         <span className="text-white/45">Pain Less.</span>
                     </h2>
                     <p className="text-lg text-white/65 mb-10 max-w-xl mx-auto leading-relaxed">
-                        Pilates at R3BOOT starts with an assessment, not a class signup. Your first session tells us what you need. Everything after is built around that.
+                        Pilates at R3BOOT starts with an assessment. Your first session tells us what you need. Everything after is built around that.
                     </p>
                     <div className="flex flex-row gap-4 justify-center">
                         <a

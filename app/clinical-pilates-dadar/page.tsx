@@ -1,3 +1,4 @@
+import { GroupPilatesPricing } from '@/app/services/clinical-pilates/GroupPilatesPricing'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
@@ -78,7 +79,7 @@ export default function ClinicalPilatesDadarPage() {
                   R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, five minutes walk from Dadar
                   Central Line station. Pilates here is delivered by Dr. Hiral Parikh (BPT, 17 years) and
                   Dr. Vaishali Vijay Rauniyar (BPT, 4+ years, certified Dry Needling and Aquatic Rehabilitation). Every program starts
-                  with a physiotherapy assessment. Reformer and mat-based sessions available. One-to-one, no classes.
+                  with a physiotherapy assessment. Reformer and mat-based sessions available. One-to-one sessions and group classes available.
                   Clients from Dadar, Matunga, Sion, Parel, and Shivaji Park walk here because no equivalent
                   physiotherapy-led Pilates exists in the same catchment area.
                 </p>
@@ -118,7 +119,6 @@ export default function ClinicalPilatesDadarPage() {
                   <p className="text-white/70 text-sm">Swami Gyan Jivandas Marg</p>
                   <p className="text-white/70 text-sm">Dadar East, Mumbai – 400 014</p>
                   <p className="text-white/50 text-sm mt-3">Mon–Sat: 8:00 AM – 9:00 PM (Wed till 4:00 PM) · Sun: 1:00 PM – 9:00 PM</p>
-                  <p className="text-white/50 text-sm">Sunday: by appointment</p>
                 </div>
                 <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">Call to Book</a>
                 <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-base">WhatsApp Us</a>
@@ -127,6 +127,8 @@ export default function ClinicalPilatesDadarPage() {
           </div>
         </div>
       </section>
+
+      <GroupPilatesPricing />
 
       {/* ─── DADAR CONTEXT ─── */}
       <section className="py-20 bg-[#F8F9FA] dark:bg-[#0D0D0D]">

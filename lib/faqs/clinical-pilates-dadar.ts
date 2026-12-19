@@ -7,12 +7,12 @@ export const clinicalPilatesDadarFaqs = [
   {
     question: 'What makes R3BOOT\'s Pilates in Dadar different from a regular Pilates studio?',
     answer:
-      'R3BOOT is a physiotherapy and sports recovery centre, not a Pilates studio. Pilates at R3BOOT is delivered by qualified physiotherapists Dr. Hiral Parikh and Dr. Vaishali Vijay Rauniyar. Every program starts with a physiotherapy assessment. Exercises are prescribed based on your diagnosis, not adapted from a class. No group classes, this is one-to-one clinical work.',
+      'R3BOOT is a physiotherapy and sports recovery centre, not a Pilates studio. Pilates at R3BOOT is delivered by qualified physiotherapists Dr. Hiral Parikh and Dr. Vaishali Vijay Rauniyar. Every private program starts with a physiotherapy assessment. Exercises are prescribed based on your diagnosis, not adapted from a class. Private sessions are one-to-one clinical work. Group classes are offered separately.',
   },
   {
     question: 'Do I need a referral to start Pilates in Dadar at R3BOOT?',
     answer:
-      'No referral needed. You can book directly. Bring any relevant medical reports, imaging, or surgical notes if you have them. Your first session includes a full physiotherapy assessment before any exercise begins.',
+      'No referral needed. You can book directly. Bring any relevant medical reports, imaging, or surgical notes if you have them. Your first private session includes a full physiotherapy assessment before any exercise begins.',
   },
   {
     question: 'Can I combine Pilates with physiotherapy or sports massage at R3BOOT in Dadar?',
@@ -22,6 +22,11 @@ export const clinicalPilatesDadarFaqs = [
   {
     question: 'How do I find out the session fee for Pilates in Dadar at R3BOOT?',
     answer:
-      'A 45-minute Pilates session at R3BOOT is ₹2,000. Sessions run Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 1:00 PM to 9:00 PM. All sessions are physiotherapist-led. Call or WhatsApp +91 97023 68612 to book.',
+      'A group Pilates class at R3BOOT Dadar is ₹1,200. A 45-minute one-to-one Pilates session is ₹2,000. A group trial class is ₹700, and that trial is for the group class only. Sessions run Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 1:00 PM to 9:00 PM. Private sessions are physiotherapist-led. Call or WhatsApp +91 97023 68612 to book.',
+  },
+  {
+    question: 'Does R3BOOT offer group Pilates classes in Dadar?',
+    answer:
+      'Yes. Group Pilates at R3BOOT Dadar is a class of up to four people, led by a certified Pilates instructor. A group class is ₹1,200. You can come in for a group trial at ₹700. One-to-one sessions with a physiotherapist are ₹2,000 and are separate from the group class. Call or WhatsApp +91 97023 68612 to book.',
   },
 ]
