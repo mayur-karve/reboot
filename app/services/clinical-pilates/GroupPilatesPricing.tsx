@@ -1,6 +1,18 @@
 const plans = [
-    { label: 'Trial Class', price: '₹700', note: 'One group class, to try before you commit.', cta: 'Book a Trial', text: 'Hi, I would like to book a group Pilates trial class at R3BOOT Dadar.' },
-    { label: '12 Sessions / Month', price: '₹14,400', note: '₹1,200 per session.', cta: 'Ask About This Plan', text: 'Hi, I would like to know about the 12-session group Pilates plan at R3BOOT Dadar.' },
+    {
+        label: 'Group class',
+        price: '₹1,200',
+        note: 'Per session. A class of up to four people, led by a certified Pilates instructor.',
+        cta: 'Book a Group Class',
+        text: 'Hi, I would like to book a group Pilates class at R3BOOT Dadar.',
+    },
+    {
+        label: 'One-to-one',
+        price: '₹2,000',
+        note: '45-minute session with a physiotherapist. Private, not a group class.',
+        cta: 'Book 1:1',
+        text: 'Hi, I would like to book a one-to-one Pilates session at R3BOOT.',
+    },
 ]
 
 export function GroupPilatesPricing() {
@@ -14,8 +26,8 @@ export function GroupPilatesPricing() {
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-4">
                         Group Pilates <span className="text-[#513394] dark:text-[#8B5CF6]">Classes</span>
                     </h2>
-                    <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed">
-                        Along with one-to-one sessions, R3BOOT now runs group Pilates classes at our Dadar centre.
+                    <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed max-w-2xl mx-auto">
+                        Group Pilates at R3BOOT Dadar is a small class of up to four people, led by a certified Pilates instructor. A group class is ₹1,200. A one-to-one session with a physiotherapist is ₹2,000. These are separate options.
                     </p>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -35,6 +47,22 @@ export function GroupPilatesPricing() {
                         </div>
                     ))}
                 </div>
+                <div className="mt-6 rounded-3xl border border-gray-100 dark:border-white/[0.08] bg-[#F8F9FA] dark:bg-white/[0.04] px-6 py-5 text-center">
+                    <p className="text-gray-700 dark:text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Want to try the group class first? Come in for a group trial at ₹700. That trial is for the group class only, not for a one-to-one session.
+                    </p>
+                    <a
+                        href={`https://wa.me/919702368612?text=${encodeURIComponent('Hi, I would like to book a group Pilates trial class at R3BOOT Dadar.')}`}
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
+                        className="inline-block mt-4 text-sm font-black text-[#513394] dark:text-[#A78BFA] hover:underline"
+                    >
+                        Book a group trial
+                    </a>
+                </div>
+                <p className="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">
+                    A month of 12 group classes is ₹14,400, which is ₹1,200 a class.
+                </p>
             </div>
         </section>
     )

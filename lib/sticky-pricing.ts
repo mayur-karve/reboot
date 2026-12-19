@@ -43,10 +43,10 @@ export const STICKY_PRESETS = {
   },
   pilatesDadar: {
     tiers: [
-      { label: 'Group trial', price: '₹700' },
-      { label: '1:1 45 min', price: '₹2,000', featured: true },
+      { label: 'Group', price: '₹1,200' },
+      { label: '1:1', price: '₹2,000', featured: true },
     ],
-    note: 'Private physio-led sessions and group classes at Dadar.',
+    note: 'Group trial ₹700. Classes of up to 4 at Dadar.',
   },
   aqua: {
     tiers: [{ label: '45 min session', price: '₹2,000', featured: true }],
