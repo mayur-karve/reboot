@@ -36,6 +36,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     title,
     metaDescription,
     "thumbnail": mainImage.asset->url,
+    "thumbnailAlt": mainImage.alt,
     excerpt,
     "date": publishedAt,
     "author": author->name,
@@ -55,7 +56,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
         openGraph: {
             title: headline,
             description: post.metaDescription || post.excerpt,
-            images: [post.thumbnail].filter(Boolean),
+            images: post.thumbnail ? [{ url: post.thumbnail, alt: post.thumbnailAlt || post.title }] : [],
             type: 'article',
             publishedTime: post.date,
             authors: [post.author],
@@ -107,7 +108,7 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
                 {post.mainImage && (
                     <Image
                         src={urlFor(post.mainImage).width(1920).quality(85).auto('format').url()} unoptimized
-                        alt={post.title}
+                        alt={post.mainImage?.alt || post.title}
                         fill
                         sizes="100vw"
                         className="object-cover"

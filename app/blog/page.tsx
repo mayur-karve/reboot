@@ -36,7 +36,7 @@ export default async function BlogPage() {
                                     {blog.mainImage?.asset ? (
                                         <Image
                                             src={urlFor(blog.mainImage).width(800).quality(85).auto('format').url()} unoptimized
-                                            alt={blog.title}
+                                            alt={blog.mainImage?.alt || blog.title}
                                             fill
                                             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                                             className="object-cover group-hover:scale-110 transition-transform duration-700"

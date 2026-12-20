@@ -15,7 +15,7 @@ export type BlogListPost = {
   _id: string
   title: string
   slug: string
-  mainImage?: { asset?: { _ref?: string } } | null
+  mainImage?: { asset?: { _ref?: string }; alt?: string } | null
   excerpt?: string | null
   publishedAt?: string | null
   author?: string | null
