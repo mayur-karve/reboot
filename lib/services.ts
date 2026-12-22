@@ -122,13 +122,13 @@ export const services: Service[] = [
             "Improved cardiovascular health (Increases HR)",
             "Promotes relaxation by releasing endorphins",
             "Causes Vasodilation – increases blood flow",
-            "Detoxification through sweating",
+            "Helps you relax and sleep better after hard training",
             "Anti-aging (reduced wrinkles)"
         ],
         process: [
             { title: "Preparation", description: "Preparing the body for rapid temperature changes." },
             { title: "Hot Phase, Infrared Sauna", description: "Infrared sauna: vasodilation phase to increase circulation and relax muscles." },
-            { title: "Cold Phase, Ice Bath", description: "Ice bath: vasoconstriction phase to reduce inflammation and flush toxins." },
+            { title: "Cold Phase, Ice Bath", description: "Ice bath: vasoconstriction phase to ease muscle soreness and swelling." },
             { title: "Recovery", description: "Allowing the body to return to homeostatic balance." }
         ],
         image: "https://res.cloudinary.com/dj7bot2uc/image/upload/v1785287448/Contrast_bton9w.webp",

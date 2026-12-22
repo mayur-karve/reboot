@@ -389,7 +389,7 @@ export default function AboutPage() {
                             <div className="space-y-4">
                                 {[
                                     { title: "Aqua Therapy & Contrast Bathing", desc: "Regulate blood flow and reduce muscle soreness." },
-                                    { title: "Infrared Sauna & Heat Exposure", desc: "Cellular repair and detoxification for deeper recovery." },
+                                    { title: "Infrared Sauna & Heat Exposure", desc: "Heat to relax tight muscles and support recovery between sessions." },
                                     { title: "Pneumatic Compression", desc: "Dynamic compression to flush out metabolic waste." },
                                     { title: "Sports Massage", desc: "Targeted soft-tissue work to support recovery and reduce muscle tension between training." }
                                 ].map((feature, i) => (
