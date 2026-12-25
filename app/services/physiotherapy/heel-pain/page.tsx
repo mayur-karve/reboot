@@ -39,7 +39,9 @@ const WA_HREF = `https://wa.me/919702368612?text=${encodeURIComponent(
     'Hi R3BOOT, I would like to book a physiotherapy assessment for heel pain.',
 )}`
 // Placeholder hero: the physio studio photo. No heel-specific photos exist yet. Swap for a dedicated heel hero when it is shot.
-const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png'
+const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1798224202/Plantar_Fasciitis_gsp3dh.webp'
+const HERO_ALT = "Physiotherapist holding a client's foot, with the painful heel highlighted, at R3BOOT Mumbai"
+const STUDIO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png'
 // Title: "plantar fasciitis treatment" (~1,600/mo in Mumbai) plus "heel pain treatment" (~480/mo). 58 characters.
 const TITLE = 'Heel Pain & Plantar Fasciitis Treatment in Mumbai | R3BOOT'
 // Description: the first-step morning heel pain hook, what happens in session one, price, both clinics. 148 characters.
@@ -58,48 +60,49 @@ export const metadata: Metadata = {
     },
 }
 
-// Placeholder cause images: every card reuses the physio studio photo until heel-specific shots exist. Replace each one.
+// Placeholder cause images: cards 2 to 6 reuse the physio studio photo until heel-specific shots exist. Replace each one.
 const painPoints: PainPoint[] = [
     {
         title: 'Plantar fasciitis (policeman\'s heel)',
         description:
             'The most common cause. The thick band of tissue under your foot gets irritated where it joins the heel bone. It hurts most with the first steps in the morning or after sitting, then often eases as you walk, and returns after long standing.',
-        image: HERO_IMAGE,
-        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
+        image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1798224597/Plantar_Fasciitis_1_sjaabj.webp',
+        alt: 'Illustration of plantar fasciitis: the band of tissue under the foot, inflamed where it joins the heel bone',
+        portrait: true,
     },
     {
         title: 'Achilles tendon pain (tendinopathy)',
         description:
             'Pain at the back of the heel or a few centimetres above it, where the calf tendon works hardest. It is often stiff first thing in the morning and sore with stairs, hills or running. Tendons need gradual, progressive loading to settle, not just rest.',
-        image: HERO_IMAGE,
+        image: STUDIO_IMAGE,
         alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Heel fat pad irritation',
         description:
             'The cushion of fat under the heel bone gets bruised or thinned, often from hard floors, barefoot walking or heel striking. The ache sits in the centre of the heel and is worse on hard surfaces, unlike plantar fasciitis, which is more on the inner side.',
-        image: HERO_IMAGE,
+        image: STUDIO_IMAGE,
         alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Heel pain that is not plantar fasciitis',
         description:
             'Burning or tingling on the inner heel can come from an irritated nerve (Baxter\'s nerve). Pain that keeps building with every step, especially after a jump in running or walking, can be a heel stress fracture. Both need a different plan, so the assessment checks for them first.',
-        image: HERO_IMAGE,
+        image: STUDIO_IMAGE,
         alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Sudden jumps in training or standing',
         description:
             'Not a separate cause, but the most common trigger. A new running plan, a walking challenge, a weekend of long standing or a job on your feet all day can load the heel faster than it can adapt. Adjusting that load is often what decides how fast you recover.',
-        image: HERO_IMAGE,
+        image: STUDIO_IMAGE,
         alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Footwear and tight calves',
         description:
             'Flat chappals, worn-out shoes or a sudden switch to minimal shoes change how much strain reaches the heel. Tight, weak calves add to it, because the calf, Achilles and the tissue under the foot work as one chain. Both are checked and addressed in your plan.',
-        image: HERO_IMAGE,
+        image: STUDIO_IMAGE,
         alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
 ]
@@ -267,10 +270,10 @@ export default function HeelPainPhysiotherapyPage() {
                     <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%]">
                         <Image
                             src={HERO_IMAGE}
-                            alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
+                            alt={HERO_ALT}
                             fill
                             className="object-cover"
-                            style={{ objectPosition: 'center 50%' }}
+                            style={{ objectPosition: '100% 50%' }}
                             sizes="(min-width: 1280px) 54vw, 58vw"
                             priority
                         />
@@ -320,7 +323,7 @@ export default function HeelPainPhysiotherapyPage() {
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl">
                         <Image
                             src={HERO_IMAGE}
-                            alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
+                            alt={HERO_ALT}
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}

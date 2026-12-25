@@ -109,7 +109,7 @@ export default function AquaTherapyMumbaiPage() {
                   ))}
                   <span className="text-white font-bold text-[13px] ml-1">5.0</span>
                 </div>
-                <p className="text-white/40 text-[12px]">500+ Happy Clients</p>
+                <p className="text-white/40 text-[12px]">1,000+ Patients Treated</p>
               </div>
             </div>
 
@@ -212,7 +212,7 @@ export default function AquaTherapyMumbaiPage() {
                 </div>
                 <span className="text-white font-bold text-sm">5.0</span>
               </div>
-              <p className="text-white/40 text-xs">500+ Happy Clients</p>
+              <p className="text-white/40 text-xs">1,000+ Patients Treated</p>
             </div>
           </div>
 

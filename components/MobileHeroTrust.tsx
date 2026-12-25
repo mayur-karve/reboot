@@ -44,7 +44,7 @@ export function MobileHeroTrust({ items }: { items: TrustBadgeItem[] }) {
             </div>
             <span className="text-gray-900 dark:text-white font-black text-xl">5.0</span>
           </div>
-          <span className="text-gray-500 dark:text-gray-400 text-xs font-medium">500+ happy clients</span>
+          <span className="text-gray-500 dark:text-gray-400 text-xs font-medium">1,000+ patients treated</span>
         </div>
       </div>
 
