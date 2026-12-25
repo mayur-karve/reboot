@@ -145,8 +145,8 @@ export default function AquaTherapyDadarPage() {
                 <h3 className="text-xl font-black mb-4">DADAR LOCATION</h3>
                 <p className="text-white/70 text-sm mb-2 leading-relaxed">
                   Palai Plaza, 203<br />
-                  Swami Gyan Jivandas Marg<br />
-                  Dadar East - 400 014
+                  Swami Gyanjivandas Road<br />
+                  Dadar East - 400014
                 </p>
                 <p className="text-white/50 text-xs mb-8">Minutes from Dadar station (Central + Western lines)</p>
                 <div className="space-y-2 text-white/60 text-sm mb-8">

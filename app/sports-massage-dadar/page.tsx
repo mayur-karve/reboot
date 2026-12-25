@@ -83,7 +83,7 @@ export default function SportsMassageDadarPage() {
                   train seriously, run at Shivaji Park, squat heavy, or carry chronic desk tension from a Nariman
                   Point or BKC office, a relaxation massage does not fix the problem. It masks it for 48 hours.
                   R3BOOT is the only clinical sports recovery centre in Dadar East. Located at Palai Plaza,
-                  Swami Gyan Jivandas Marg, five minutes from Dadar Central Line station, every session
+                  Swami Gyanjivandas Road, five minutes from Dadar Central Line station, every session
                   starts with a therapist who assesses your body before touching it.
                 </p>
                 <p>
@@ -125,8 +125,8 @@ export default function SportsMassageDadarPage() {
                 </h3>
                 <div className="mb-8 space-y-3">
                   <p className="text-white/70 text-sm font-medium">Palai Plaza, 203</p>
-                  <p className="text-white/70 text-sm font-medium">Swami Gyan Jivandas Marg</p>
-                  <p className="text-white/70 text-sm font-medium">Dadar East, Mumbai – 400 014</p>
+                  <p className="text-white/70 text-sm font-medium">Swami Gyanjivandas Road</p>
+                  <p className="text-white/70 text-sm font-medium">Dadar East, Mumbai 400014</p>
                   <p className="text-white/60 text-sm mt-4">Mon–Sat: 8:00 AM – 9:00 PM (Wed till 4:00 PM) · Sun: 1:00 PM – 9:00 PM</p>
                 </div>
                 <h4 className="text-lg font-black mb-6 text-white/80">CLIENT PROFILE //</h4>
@@ -204,7 +204,7 @@ export default function SportsMassageDadarPage() {
                 WhatsApp Us
               </a>
             </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI – 400 014</p>
+            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI 400014</p>
           </div>
         </div>
       </section>

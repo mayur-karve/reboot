@@ -49,6 +49,6 @@ export const sportsInjuriesFaqs = [
   {
     question: 'Where can I find sports physiotherapy near me in Dadar or Worli?',
     answer:
-      'R3BOOT has two clinics. Dadar East is at 203, Palai Plaza, Swami Gyan Jivandas Marg, Mumbai 400014, about 5 minutes from Dadar station (East exit). Lower Parel is at A-303, Lodha Signet, Senapati Bapat Marg, Mumbai 400013, convenient for Worli and Prabhadevi. Book by calling or WhatsApping +91 97023 68612. No referral needed.',
+      'R3BOOT has two clinics. Dadar East is at Palai Plaza, 203, Swami Gyanjivandas Road, Mumbai 400014, about 5 minutes from Dadar station (East exit). Lower Parel is at Lodha Signet, A-303, Senapati Bapat Marg, Mumbai 400013, convenient for Worli and Prabhadevi. Book by calling or WhatsApping +91 97023 68612. No referral needed.',
   },
 ]

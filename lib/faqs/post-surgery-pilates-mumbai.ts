@@ -22,6 +22,6 @@ export const postSurgeryPilatesFaqs = [
   {
     question: 'Where do I book post-surgical Pilates in Mumbai?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. Five minutes from Dadar station (Central Line). Call +91 97023 68612 or WhatsApp us. Bring your surgical discharge summary and post-op protocol to your first session.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. Five minutes from Dadar station (Central Line). Call +91 97023 68612 or WhatsApp us. Bring your surgical discharge summary and post-op protocol to your first session.',
   },
 ]

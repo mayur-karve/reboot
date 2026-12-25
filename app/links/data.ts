@@ -147,7 +147,7 @@ export const linktreeData = {
       name: 'Dadar East',
       area: 'Flagship',
       address:
-        'Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai, Maharashtra 400014',
+        'Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai, Maharashtra 400014',
       lat: 19.0165524,
       lng: 72.8433525,
       phone: '+919702368612',
@@ -160,8 +160,8 @@ export const linktreeData = {
       area: 'New',
       address:
         'Lodha Signet, A-303, Senapati Bapat Marg, Prabhadevi, Mumbai, Maharashtra 400013',
-      lat: 19.0031084,
-      lng: 72.8267492,
+      lat: 19.0031784,
+      lng: 72.8293508,
       phone: '+919702368612',
       mapsEmbedUrl:
         'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.65!2d72.8267492!3d19.0031084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cfd8a9695041%3A0xdbf9dddd1b76b6c!2sR3boot%20%7C%20Integrated%20Recovery%20Center!5e0!3m2!1sen!2sin!4v1736966800001',

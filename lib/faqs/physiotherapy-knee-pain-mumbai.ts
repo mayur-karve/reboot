@@ -37,6 +37,6 @@ export const kneePainPhysiotherapyFaqs = [
   {
     question: 'Where is R3BOOT and how do I reach you from Dadar or Lower Parel?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Patients from Lower Parel, Worli, and Parel typically reach us in 10–15 minutes by train or auto. Bandra and Sion are 15–20 minutes.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Patients from Lower Parel, Worli, and Parel typically reach us in 10–15 minutes by train or auto. Bandra and Sion are 15–20 minutes.',
   },
 ]

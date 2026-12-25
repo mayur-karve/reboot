@@ -12,7 +12,7 @@ export const aquaTherapyFaqs = [
   {
     question: 'Where is R3BOOT aqua therapy located in Mumbai?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Andheri, South Mumbai, and across the city for aquatic physiotherapy.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Andheri, South Mumbai, and across the city for aquatic physiotherapy.',
   },
   {
     question: 'How much does an aqua therapy session cost in Mumbai at R3BOOT?',

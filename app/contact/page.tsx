@@ -225,7 +225,7 @@ export default function ContactPage() {
                                         <p>
                                             <span className="block text-sm font-bold text-gray-900 dark:text-white mb-1">Dadar East</span>
                                             R3boot Activelife Pvt Ltd, Palai Plaza, 203,<br />
-                                            Swami Gyan Jivandas Marg, Dadar East,<br />
+                                            Swami Gyanjivandas Road, Dadar East,<br />
                                             Mumbai, Maharashtra 400014
                                         </p>
                                         <p>

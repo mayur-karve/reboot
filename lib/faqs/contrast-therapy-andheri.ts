@@ -12,7 +12,7 @@ export const contrastTherapyAndheriFaqs = [
   {
     question: 'How do I reach R3BOOT from Andheri?',
     answer:
-      'Take the Western Line to Dadar (approximately 20–25 min from Andheri station), then a short auto or walk to Palai Plaza on Swami Gyan Jivandas Marg. By road from Andheri West or East, allow 30–40 min depending on traffic.',
+      'Take the Western Line to Dadar (approximately 20–25 min from Andheri station), then a short auto or walk to Palai Plaza on Swami Gyanjivandas Road. By road from Andheri West or East, allow 30–40 min depending on traffic.',
   },
   {
     question: 'How much does contrast therapy cost?',

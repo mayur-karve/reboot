@@ -12,7 +12,7 @@ export const clinicalPilatesBandraFaqs = [
   {
     question: 'How do I get to R3BOOT from Bandra?',
     answer:
-      'By train: Bandra station (Western Line) to Dadar station, 8 minutes, then 5 minutes to the clinic. By road: 15–20 minutes depending on traffic. Address: Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014.',
+      'By train: Bandra station (Western Line) to Dadar station, 8 minutes, then 5 minutes to the clinic. By road: 15–20 minutes depending on traffic. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
   },
   {
     question: 'What conditions do Bandra clients come for Pilates at R3BOOT?',

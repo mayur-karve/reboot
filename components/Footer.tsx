@@ -68,7 +68,7 @@ const GROUPS: FooterGroup[] = [
 ];
 
 const CLINICS = [
-  { name: 'Dadar East', address: 'Palai Plaza, 203, Swami Gyan Jivandas Marg, Mumbai 400014' },
+  { name: 'Dadar East', address: 'Palai Plaza, 203, Swami Gyanjivandas Road, Mumbai 400014' },
   { name: 'Lower Parel', address: 'Lodha Signet, A-303, Senapati Bapat Marg, Mumbai 400013' },
 ];
 

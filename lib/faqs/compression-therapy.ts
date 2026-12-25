@@ -7,7 +7,7 @@ export const compressionTherapyFaqs = [
   {
     question: 'Where can I get Normatec compression therapy in Mumbai?',
     answer:
-      'R3BOOT in Dadar East offers Normatec 3 Full Body sessions with legs, hips, and arms attachments. Address: Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients visit from Bandra, Lower Parel, Worli, Andheri, and across Mumbai.',
+      'R3BOOT in Dadar East offers Normatec 3 Full Body sessions with legs, hips, and arms attachments. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients visit from Bandra, Lower Parel, Worli, Andheri, and across Mumbai.',
   },
   {
     question: 'How much does a Normatec compression session cost in Mumbai at R3BOOT?',

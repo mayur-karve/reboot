@@ -12,7 +12,7 @@ export const aquaTherapyWorliFaqs = [
   {
     question: 'How do I get from Worli to R3BOOT for aqua therapy?',
     answer:
-      'By road: Worli to Dadar East is approximately 10 to 15 minutes via Annie Besant Road or Senapati Bapat Marg. By train: Mahalaxmi station (near Worli) to Dadar is 2 stops on the Central line, approximately 6 minutes, followed by a short auto or cab to R3BOOT. R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East.',
+      'By road: Worli to Dadar East is approximately 10 to 15 minutes via Annie Besant Road or Senapati Bapat Marg. By train: Mahalaxmi station (near Worli) to Dadar is 2 stops on the Central line, approximately 6 minutes, followed by a short auto or cab to R3BOOT. R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East.',
   },
   {
     question: 'Is aqua therapy at R3BOOT suitable for Worli professionals with sports injuries?',

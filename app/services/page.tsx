@@ -123,7 +123,7 @@ export default function ServicesPage() {
                             Ready to <span className="text-white/50">R3BOOT</span> your body?
                         </h2>
                         <p className="text-xl text-white/70 mb-12 leading-relaxed font-medium">
-                            Join over 50,000+ happy clients who have found their way back to peak performance through our specialized services.
+                            Join 1,000+ happy clients who have found their way back to peak performance through our specialized services.
                         </p>
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
                             <a

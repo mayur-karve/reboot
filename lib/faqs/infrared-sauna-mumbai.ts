@@ -2,7 +2,7 @@ export const infraredSaunaMumbaiFaqs = [
   {
     question: 'Where can I find an infrared sauna in Mumbai?',
     answer:
-      'R3BOOT in Dadar East offers infrared sauna as part of a physiotherapy-supervised contrast therapy protocol, not a standalone spa sauna. Sessions pair Red Light Sauna at 70°C with supervised ice bath at 6–8°C in a structured Day or Night Cycle. Address: 203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014.',
+      'R3BOOT in Dadar East offers infrared sauna as part of a physiotherapy-supervised contrast therapy protocol, not a standalone spa sauna. Sessions pair Red Light Sauna at 70°C with supervised ice bath at 6–8°C in a structured Day or Night Cycle. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
   },
   {
     question: 'Is there a sauna near me in Dadar or central Mumbai?',

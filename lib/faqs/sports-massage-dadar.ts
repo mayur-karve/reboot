@@ -2,7 +2,7 @@ export const sportsMassageDadarFaqs = [
   {
     question: 'Where exactly is R3BOOT in Dadar?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. Five minutes from Dadar railway station on the Central Line. Parking is available nearby.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. Five minutes from Dadar railway station on the Central Line. Parking is available nearby.',
   },
   {
     question: 'Who comes for sports massage at R3BOOT in Dadar?',

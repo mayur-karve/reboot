@@ -7,7 +7,7 @@ const HOURS = [
 
 const MAP_EMBED =
   'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.65!2d72.8267492!3d19.0031084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cfd8a9695041%3A0xdbf9dddd1b76b6c!2sR3boot%20%7C%20Integrated%20Recovery%20Center!5e0!3m2!1sen!2sin!4v1736966800001'
-const DIRECTIONS_URL = 'https://www.google.com/maps/search/?api=1&query=19.0031084,72.8267492'
+const DIRECTIONS_URL = 'https://www.google.com/maps/search/?api=1&query=19.0031784,72.8293508'
 
 type LowerParelLocationSectionProps = {
   /** Optional note under hours, e.g. Pilates booking nuance */

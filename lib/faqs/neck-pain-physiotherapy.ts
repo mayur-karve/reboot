@@ -47,6 +47,6 @@ export const neckPainFaqs = [
   {
     question: 'Where are your clinics for neck pain physiotherapy?',
     answer:
-      'R3BOOT Dadar is at 203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar station (East exit). R3BOOT Lower Parel is at Lodha Signet, A-303, Senapati Bapat Marg, Mumbai 400013. Book by calling or WhatsApping +91 97023 68612. No referral needed.',
+      'R3BOOT Dadar is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station (East exit). R3BOOT Lower Parel is at Lodha Signet, A-303, Senapati Bapat Marg, Mumbai 400013. Book by calling or WhatsApping +91 97023 68612. No referral needed.',
   },
 ]

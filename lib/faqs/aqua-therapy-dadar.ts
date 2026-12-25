@@ -2,7 +2,7 @@ export const aquaTherapyDadarFaqs = [
   {
     question: 'Is there aqua therapy in Dadar?',
     answer:
-      'Yes. R3BOOT is located at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East. Our aqua treadmill is on-site and sessions are supervised by our physiotherapy team. You do not need to travel across the city - the aqua treadmill is in Dadar. Call +91 97023 68612 to book.',
+      'Yes. R3BOOT is located at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East. Our aqua treadmill is on-site and sessions are supervised by our physiotherapy team. You do not need to travel across the city - the aqua treadmill is in Dadar. Call +91 97023 68612 to book.',
   },
   {
     question: 'How close is R3BOOT to Dadar station?',

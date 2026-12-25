@@ -32,6 +32,6 @@ export const backPainPhysiotherapyFaqs = [
   {
     question: 'Where is R3BOOT located and how do I book?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. 5 minutes from Dadar railway station (East exit). Book by calling +91 97023 68612 or WhatsApp the same number. No referral needed.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Book by calling +91 97023 68612 or WhatsApp the same number. No referral needed.',
   },
 ]

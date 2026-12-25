@@ -2,12 +2,12 @@ export const coldPlungeMumbaiFaqs = [
   {
     question: 'Where can I do a cold plunge in Mumbai?',
     answer:
-      'R3BOOT in Dadar East offers supervised cold plunge (ice bath) as part of a clinical contrast therapy protocol. Unlike unsupervised gym cold plunge tanks, every session includes health intake, breathing guidance, and physiotherapist monitoring. Located at 203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014.',
+      'R3BOOT in Dadar East offers supervised cold plunge (ice bath) as part of a clinical contrast therapy protocol. Unlike unsupervised gym cold plunge tanks, every session includes health intake, breathing guidance, and physiotherapist monitoring. Located at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
   },
   {
     question: 'Is cold plunge near me available in Dadar or central Mumbai?',
     answer:
-      'Yes. R3BOOT in Dadar East serves clients searching "cold plunge near me" from Dadar, Bandra, Lower Parel, Worli, and Parel. We are on Swami Gyan Jivandas Marg, accessible from Dadar station (Central and Western Lines). Book via +91 97023 68612.',
+      'Yes. R3BOOT in Dadar East serves clients searching "cold plunge near me" from Dadar, Bandra, Lower Parel, Worli, and Parel. We are on Swami Gyanjivandas Road, accessible from Dadar station (Central and Western Lines). Book via +91 97023 68612.',
   },
   {
     question: 'What is the difference between cold plunge and ice bath?',

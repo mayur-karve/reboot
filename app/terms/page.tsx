@@ -197,7 +197,7 @@ export default function TermsOfService() {
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm md:text-base">
                             <div>
                                 <p className="font-bold text-[#513394] dark:text-[#A78BFA] mb-2">Address</p>
-                                <p>R3boot Activelife Pvt Ltd<br />Palai Plaza, Office No. 203,<br />Swami Gyan Jivandas Marg,<br />Dadar East, Mumbai 400014</p>
+                                <p>R3boot Activelife Pvt Ltd<br />Palai Plaza, 203,<br />Swami Gyanjivandas Road,<br />Dadar East, Mumbai 400014</p>
                             </div>
                             <div>
                                 <p className="font-bold text-[#513394] dark:text-[#A78BFA] mb-2">Contact Details</p>

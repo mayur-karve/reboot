@@ -65,8 +65,8 @@ export default function HomepageCopyFooter() {
                 physiotherapy, contrast therapy, aqua rehab, and sports recovery under one roof.
               </p>
               <div className="space-y-2 text-sm text-white/70">
-                <p>Palai Plaza, 203, Swami Gyan Jivandas Marg</p>
-                <p>Dadar East, Mumbai - 400 014</p>
+                <p>Palai Plaza, 203, Swami Gyanjivandas Road</p>
+                <p>Dadar East, Mumbai 400014</p>
                 <p className="pt-2">
                   <a href="tel:+919702368612" className="font-semibold text-white transition-colors hover:text-[#A78BFA]">
                     +91 9702368612

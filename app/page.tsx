@@ -59,7 +59,13 @@ export default function Home() {
         <GoogleReviewsSection />
         <TeamCarousel />
         <HomeBlog />
-        <FAQSection faqs={homepageFaqs} showMap />
+        <FAQSection
+          faqs={homepageFaqs}
+          locations={[
+            { name: 'Dadar East', query: 'R3BOOT Dadar - Integrated Recovery Centre, Palai Plaza, Mumbai 400014' },
+            { name: 'Lower Parel', query: 'R3BOOT Lower Parel - Integrated Recovery Centre, Lodha Signet, Mumbai 400013' },
+          ]}
+        />
       </main>
     </div>
   )

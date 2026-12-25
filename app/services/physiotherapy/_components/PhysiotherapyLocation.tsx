@@ -34,7 +34,7 @@ export function PhysiotherapyLocation() {
               </div>
               <div className="pt-1.5">
                 <p className="text-white font-bold text-[15px] leading-snug">
-                  Palai Plaza, 203, Swami Gyan Jivandas Marg
+                  Palai Plaza, 203, Swami Gyanjivandas Road
                 </p>
                 <p className="text-white/45 text-[14px] leading-snug">
                   Dadar East, Mumbai, Maharashtra 400014

@@ -144,8 +144,8 @@ export default function AquaTherapyLowerParelPage() {
                   <p>Central line: 1 stop to Dadar station</p>
                   <p className="text-white/40 text-xs pt-2">
                     Palai Plaza, 203<br />
-                    Swami Gyan Jivandas Marg<br />
-                    Dadar East - 400 014
+                    Swami Gyanjivandas Road<br />
+                    Dadar East - 400014
                   </p>
                 </div>
                 <a

@@ -22,6 +22,6 @@ export const backPainSportsMassageFaqs = [
   {
     question: 'How do I get to R3BOOT from other parts of Mumbai?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. Five minutes from Dadar railway station (Central Line) and well-connected from Parel, Matunga, Sion, Worli, Lower Parel, and Bandra by road.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. Five minutes from Dadar railway station (Central Line) and well-connected from Parel, Matunga, Sion, Worli, Lower Parel, and Bandra by road.',
   },
 ]

@@ -504,7 +504,7 @@ export default function IceBathMumbaiPage() {
               <div className="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014</span>
+                  <span>Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>

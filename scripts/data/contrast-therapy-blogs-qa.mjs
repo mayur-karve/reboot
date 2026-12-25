@@ -201,7 +201,7 @@ export const CONTRAST_BLOG_QA_UPDATES = [
         type: 'snippet',
         question: 'Where can you get contrast bath therapy in Mumbai?',
         snippet:
-          'Contrast bath therapy in Mumbai is available at R3BOOT Recovery Centre, Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, five minutes from Dadar Central Line station. Sessions are physiotherapist-supervised, not walk-in spa contrast showers.',
+          'Contrast bath therapy in Mumbai is available at R3BOOT Recovery Centre, Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, five minutes from Dadar Central Line station. Sessions are physiotherapist-supervised, not walk-in spa contrast showers.',
         paragraphs: [
           'First-time clients complete a health screen before entering either phase. Book via WhatsApp or call +91 97023 68612. If you are comparing options, look for supervised clinical contrast with precise temperatures, intake before immersion, and a qualified clinician present throughout, not a gym cold tub with no health check.',
         ],

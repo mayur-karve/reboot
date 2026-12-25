@@ -129,7 +129,7 @@ export default function ClinicalPilatesBandraPage() {
                 </div>
                 <div className="border-t border-white/10 pt-6 mb-6">
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-2">ADDRESS</p>
-                  <p className="text-white/80 font-medium text-sm leading-relaxed">Palai Plaza, 203<br />Swami Gyan Jivandas Marg<br />Dadar East – 400 014</p>
+                  <p className="text-white/80 font-medium text-sm leading-relaxed">Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East 400014</p>
                 </div>
                 <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">Call to Book</a>
                 <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-base">WhatsApp Us</a>
@@ -162,8 +162,8 @@ export default function ClinicalPilatesBandraPage() {
             </p>
             <p>
               R3BOOT in Dadar East is eight minutes by train from Bandra station, Bandra to Dadar on the
-              Western or Central Line is a short commute. The facility at Palai Plaza, Swami Gyan Jivandas
-              Marg, Dadar East offers the combination of physiotherapist-led Pilates (Dr. Hiral Parikh,
+              Western or Central Line is a short commute. The facility at Palai Plaza, Swami Gyanjivandas
+              Road, Dadar East offers the combination of physiotherapist-led Pilates (Dr. Hiral Parikh,
               Dr. Vaishali Vijay Rauniyar), reformer and mat sessions, and an integrated recovery stack, sports massage, ice bath, contrast therapy, unavailable in a single Bandra location.
               Sessions are one-to-one, 45–60 minutes, assessment-led.
             </p>
@@ -187,7 +187,7 @@ export default function ClinicalPilatesBandraPage() {
               <a href="tel:+919702368612" className="w-full sm:w-auto bg-white text-[#513394] font-black px-10 py-5 rounded-full transition-all hover:scale-105 shadow-2xl text-lg tracking-wide">Call to Book</a>
               <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="w-full sm:w-auto border-2 border-white/30 text-white font-bold px-10 py-5 rounded-full transition-all hover:bg-white/10 text-lg tracking-wide">WhatsApp Us</a>
             </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI – 400 014</p>
+            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI 400014</p>
           </div>
         </div>
       </section>

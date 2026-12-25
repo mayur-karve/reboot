@@ -413,7 +413,7 @@ export const DRAFT_POSTS = [
       { type: 'h2', text: 'Book recovery in Mumbai' },
       {
         type: 'p',
-        text: 'Dadar East is the flagship: Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East. Lower Parel / Prabhadevi is at Lodha Signet, A-303, Senapati Bapat Marg, on the Western line from Goregaon. Both sites run physiotherapy, sports massage, and contrast therapy. Aqua therapy is Dadar only.',
+        text: 'Dadar East is the flagship: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East. Lower Parel / Prabhadevi is at Lodha Signet, A-303, Senapati Bapat Marg, on the Western line from Goregaon. Both sites run physiotherapy, sports massage, and contrast therapy. Aqua therapy is Dadar only.',
       },
       {
         type: 'rich',

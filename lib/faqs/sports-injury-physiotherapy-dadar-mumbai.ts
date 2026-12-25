@@ -32,6 +32,6 @@ export const sportsInjuryPhysiotherapyFaqs = [
   {
     question: 'Where is R3BOOT and how do I reach you from Dadar or Shivaji Park?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Runners from Shivaji Park are within 10 minutes on foot or by auto. Athletes from Bandra, Worli, Sion, Parel, and Lower Parel typically reach us in 15–20 minutes by train or road.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Runners from Shivaji Park are within 10 minutes on foot or by auto. Athletes from Bandra, Worli, Sion, Parel, and Lower Parel typically reach us in 15–20 minutes by train or road.',
   },
 ]

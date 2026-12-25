@@ -34,7 +34,7 @@ export default function AquaTherapyLocationInfo() {
                   R3BOOT | Integrated Recovery Center
                 </p>
                 <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
-                  Palai Plaza, 203, Swami Gyan Jivandas Marg<br />
+                  Palai Plaza, 203, Swami Gyanjivandas Road<br />
                   Dadar East, Mumbai, Maharashtra 400014
                 </p>
                 <div className="mt-5 pt-5 border-t border-gray-100 dark:border-white/10 space-y-2">
