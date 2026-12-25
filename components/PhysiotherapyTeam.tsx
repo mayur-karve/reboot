@@ -16,6 +16,12 @@ const teamMembers = [
         image: "/images/trainer2/Trainers/Dr. Vaishali Vijay Rauniyar.webp",
         bio: "Dr. Vaishali Vijay Rauniyar brings 4+ years of clinical experience across sports and orthopaedic rehabilitation. Her dual certification in Dry Needling and Aquatic Rehabilitation gives patients access to treatment approaches most physiotherapy clinics in Mumbai do not offer."
     },
+    {
+        name: "Rutvi Shah",
+        role: "Physiotherapist",
+        image: "/images/trainer2/Trainers/Rutvi Shah.webp",
+        bio: "Physiotherapist at R3BOOT, delivering assessment-led, one-to-one physiotherapy."
+    },
 ];
 
 export default function PhysiotherapyTeam() {
@@ -32,7 +38,7 @@ export default function PhysiotherapyTeam() {
                     </h2>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-x-8 md:gap-y-16 max-w-3xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-x-8 md:gap-y-16 max-w-5xl mx-auto">
                     {teamMembers.map((member, index) => (
                         <motion.div
                             key={index}

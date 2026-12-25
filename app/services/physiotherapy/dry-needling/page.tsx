@@ -36,8 +36,7 @@ const PHONE = '+919702368612'
 const WA_HREF = `https://wa.me/919702368612?text=${encodeURIComponent(
     'Hi R3BOOT, I would like to book a physiotherapy assessment and ask about dry needling.',
 )}`
-// Placeholder hero: the generic physio studio photo. Swap for a real dry needling shot when it is taken.
-const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png'
+const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1798220619/services_physiotherapy_dry-needling_jflgbu.png'
 // Title: "dry needling" ~260/mo in Mumbai. Singular "a Certified Physio": llms.txt lists one physio certified in dry needling. 53 characters.
 const TITLE = 'Dry Needling in Mumbai by a Certified Physio | R3BOOT'
 // Description: the problem in the patient's words, who does it, that it sits inside a normal session, price, both clinics.
@@ -63,36 +62,42 @@ const painPoints: PainPoint[] = [
         description:
             'Desk work and long phone use load the muscles between the neck and shoulder blades until they stay tight and tender. Dry needling can ease that tension for a few days, which makes posture and strength work easier to do. On its own it rarely holds.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348414/06_knot-between-the-shoulder-blades_stefk1.webp',
+        alt: "Person reaching for a sore knot between the shoulder blades",
     },
     {
         title: 'Shoulder pain with trigger points',
         description:
             'Tender spots in the shoulder blade and rotator cuff muscles often add to shoulder pain, including in frozen shoulder and rotator cuff problems. Needling these can reduce pain short-term so you can move and strengthen the shoulder. It does not replace treating the joint or tendon itself.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794349051/02-rotator-cuff-tendon-pain_odhthp.webp',
+        alt: "Person holding a painful shoulder",
     },
     {
         title: 'Lower back and buttock pain',
         description:
             'When guarded, overworked back or buttock muscles are part of the pain, dry needling can help them relax. It is used alongside movement and strength work, after we have checked the disc, joints and nerve. It is not a treatment for the disc or nerve on its own.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348409/02_back-caught-when-bending_erhkya.webp',
+        alt: "Woman bending forward and holding her lower back in pain",
     },
     {
         title: 'Tennis elbow and forearm pain',
         description:
             'Gripping, typing and racquet sports overload the forearm muscles that attach at the elbow. Needling the tight forearm muscles can ease pain for a while. Tendon loading exercises are what change tennis elbow over time, so they stay the main treatment.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794349421/06-racquet-and-bowling-overuse_mluqmw.webp',
+        alt: "Badminton player holding a sore elbow",
     },
     {
         title: 'Calf, heel and running tightness',
         description:
             'Runners often carry tight, tender calves that feed into Achilles and heel pain. Dry needling can reduce that tightness so calf strengthening and a sensible running plan feel easier. We also look at training load and footwear, since the tightness is usually a result, not the cause.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794349418/04-running-overuse-shin-achilles_cxdkam.webp',
+        alt: "Runner holding a sore calf on the road",
     },
     {
         title: 'Sports muscle tightness slowing your rehab',
         description:
             'After a strain or during a heavy training block, a muscle can stay guarded and painful enough to hold back your exercises. Short-term relief from needling can help you get through the rehab work that rebuilds the muscle. It is a helper for the plan, not the plan.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794349419/05-gym-and-lifting-strains_tllryi.webp',
+        alt: "Lifter holding his lower back beside a loaded barbell",
     },
 ]
 
@@ -247,14 +252,14 @@ export default function DryNeedlingPage() {
             {/* ─── DESKTOP HERO ─── */}
             <section className="hidden md:flex flex-col bg-black overflow-hidden pt-20 lg:pt-24" style={{ minHeight: '88vh' }}>
                 <div className="relative flex flex-1 flex-col">
-                    {/* Portrait photo sits on the right; text stays on solid black at left. */}
+                    {/* Photo sits on the right; text stays on solid black at left. */}
                     <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%]">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy treatment room at R3BOOT, Mumbai, where dry needling sessions take place"
+                            alt="Dry needling at R3BOOT Mumbai: gloved hands guiding a fine needle into a forearm"
                             fill
                             className="object-cover"
-                            style={{ objectPosition: 'center 50%' }}
+                            style={{ objectPosition: '92% 50%' }}
                             sizes="(min-width: 1280px) 54vw, 58vw"
                             priority
                         />
@@ -304,7 +309,7 @@ export default function DryNeedlingPage() {
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy treatment room at R3BOOT, Mumbai, where dry needling sessions take place"
+                            alt="Dry needling at R3BOOT Mumbai: gloved hands guiding a fine needle into a forearm"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -467,10 +472,10 @@ export default function DryNeedlingPage() {
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 md:gap-10 lg:gap-24 items-start max-w-7xl mx-auto">
                         <div className="relative rounded-2xl sm:rounded-[2.5rem] overflow-hidden aspect-video md:aspect-[4/5] w-full shadow-xl md:shadow-2xl mb-6 md:mb-0 lg:sticky lg:top-28">
                             <Image
-                                src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png"
-                                alt="Physiotherapy treatment room at R3BOOT, Mumbai"
+                                src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1798220288/_services_physiotherapy_dry-needling_ejwr90.webp"
+                                alt="Physiotherapist in gloves placing a dry needle into a client's forearm at R3BOOT Mumbai"
                                 fill
-                                className="object-cover"
+                                className="object-cover object-[center_20%] md:object-center"
                                 sizes="(max-width: 1024px) 100vw, 50vw"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/25" />

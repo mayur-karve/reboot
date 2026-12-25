@@ -44,7 +44,7 @@ const WA_HREF = `https://wa.me/919702368612?text=${encodeURIComponent(
 // Interim: the knee assessment photo used on the knee pain page (knee and hip being tested on the table).
 const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794344044/KNEE_PAIN_MOBILE_nem40t.webp'
 const HERO_ALT =
-    "R3BOOT physiotherapist bending a patient's knee and hip on the treatment table to test knee movement, with Pilates reformers in the clinic behind"
+    "R3BOOT physiotherapist holding a patient's raised leg on the treatment table to test movement"
 // Cause-card images. Only the first (outer knee) is truly ITBS-specific; see TODO image notes per card.
 const ITB_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794349671/06-itb-outer-knee-pain_zpwaub.webp'
 const HIP_CONTROL_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794344384/KNEE_PAIN_2_azmots.webp'
@@ -73,6 +73,7 @@ const painPoints: PainPoint[] = [
             'Pain that shows up in November or December when long runs jump for the Tata Mumbai Marathon. The tissue under the band at the outer knee gets pressed on repeatedly, and it has not had time to adapt to the new volume. Most runners say it starts at about the same distance every run.',
         // TODO image: runner at Marine Drive or Shivaji Park holding the outer side of the knee mid-run.
         image: ITB_IMAGE,
+        alt: "Runner holding the outer side of a painful knee",
     },
     {
         title: 'Weak hip abductors and glutes',
@@ -80,6 +81,7 @@ const painPoints: PainPoint[] = [
             'When the hip muscles on the side of the pelvis tire, the thigh drifts inward and the knee collapses slightly with every stride. That lateral knee position is what loads the outer knee. A single-leg squat in clinic usually shows it straight away.',
         // TODO image: physio watching a patient do a single-leg squat from the front, knee drifting inward.
         image: HIP_CONTROL_IMAGE,
+        alt: "Patient doing a single-leg balance test while an R3BOOT physiotherapist takes notes",
     },
     {
         title: 'Crossover gait, low cadence and overstriding',
@@ -87,6 +89,7 @@ const painPoints: PainPoint[] = [
             'Feet landing on or across the midline, long strides and a slow step rate all send more force through the outer knee. Slightly raising your cadence, often 5 to 10 percent, is one of the cheapest changes we make, and it shortens the stride without any equipment.',
         // TODO image: treadmill gait analysis from behind, feet crossing the midline, physio with a tablet.
         image: ITB_IMAGE,
+        alt: "Runner holding the outer side of a painful knee",
     },
     {
         title: 'Camber, downhill and always running one way',
@@ -94,6 +97,7 @@ const painPoints: PainPoint[] = [
             'A sloped road tilts one leg lower every step, long downhills load the knee at the exact bend where ITBS hurts, and looping a track the same direction every session loads one side far more. Sea-link approaches, flyover ramps and curved paths all do this.',
         // TODO image: runner on a sloped road or flyover ramp, one leg visibly lower.
         image: ITB_IMAGE,
+        alt: "Runner holding the outer side of a painful knee",
     },
     {
         title: 'Cyclists: saddle too high, cleats toed in',
@@ -101,6 +105,7 @@ const painPoints: PainPoint[] = [
             'A saddle set too high keeps the knee working through the painful bend range for thousands of pedal strokes. Cleats that point the toe inward add twist. If your pain starts at the same point in every ride, bike set-up is a real suspect.',
         // TODO image: cyclist on a trainer, physio checking saddle height and knee angle from the side.
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist holding a patient's raised leg on the treatment table to test movement",
     },
     {
         title: 'Sahyadri trekkers: long downhills',
@@ -108,6 +113,7 @@ const painPoints: PainPoint[] = [
             'On the way down from Rajmachi, Kalsubai or Harishchandragad, the knee bends under load thousands of times. Outer knee pain that appears on descents, or only on the second day of a trek, is a classic pattern. Poles, shorter steps and step-down strength help.',
         // TODO image: trekker descending a rocky trail with poles, knee flexed.
         image: ITB_IMAGE,
+        alt: "Runner holding the outer side of a painful knee",
     },
 ]
 

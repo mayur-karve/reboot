@@ -1,3 +1,5 @@
+import { reviews, type Review } from '@/lib/reviews'
+import { ReviewAvatar } from '@/components/ReviewAvatar'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -78,17 +80,9 @@ const FAQS: Record<string, { q: string; a: string }[]> = {
   ],
 }
 
-const TESTIMONIALS: Record<string, { name: string; quote: string; avatar: string }[]> = {
-  'contrast-therapy': [
-    { name: 'Chandrakant Chande', avatar: '/images/Customer_Review/Namrata Doshi.png', quote: 'The team navigated me through the entire contrast therapy experience with great insights. My body feels lighter and better. Highly recommend for anyone looking for good recovery and rehabilitation.' },
-    { name: 'Dharmesh Thakkar', avatar: '/images/Customer_Review/Sonal Malik.png', quote: 'The ice water treatment helped relieve my body stiffness tremendously. The sauna session left me completely rejuvenated. Spotless facility, professional team.' },
-    { name: 'Namrata Doshi', avatar: '/images/Customer_Review/Namrata Doshi.png', quote: 'Highly professional and genuinely caring. Facilities are clean, modern, and well-equipped. Highly recommend R3BOOT to everyone.' },
-  ],
-  '_default': [
-    { name: 'Namrata Doshi', avatar: '/images/Customer_Review/Namrata Doshi.png', quote: 'Highly professional and genuinely caring team. From the assessment to the recovery plan, everything was clearly explained and tailored to my needs.' },
-    { name: 'Sonal Malik', avatar: '/images/Customer_Review/Sonal Malik.png', quote: 'Sessions were highly personalised with clear focus on my specific problem areas. I have already noticed better posture and reduced stiffness. Highly recommend.' },
-    { name: 'JugalKishore Shah', avatar: '/images/Customer_Review/JugalKishore Shah.png', quote: 'Excellent concept executed very professionally. The standard of services is high. Keep it up.' },
-  ],
+const TESTIMONIALS: Record<string, Review[]> = {
+  'contrast-therapy': reviews.contrast.slice(0, 3),
+  '_default': reviews.mixed.slice(0, 3),
 }
 
 const TEAM = [
@@ -105,6 +99,13 @@ const TEAM = [
     credentials: ['4+ yrs experience', 'Dry Needling Certified', 'Aquatic Rehab Certified', 'Sports & Orthopaedic Rehab'],
     image: '/images/trainer2/Trainers/Dr. Vaishali Vijay Rauniyar.webp',
     bio: 'Dual-certified in Dry Needling and Aquatic Rehabilitation - treatment approaches most Mumbai clinics do not offer.',
+  },
+  {
+    name: 'Rutvi Shah',
+    role: 'Physiotherapist',
+    credentials: [],
+    image: '/images/trainer2/Trainers/Rutvi Shah.webp',
+    bio: 'Physiotherapist at R3BOOT, delivering assessment-led, one-to-one physiotherapy.',
   },
 ]
 
@@ -453,7 +454,7 @@ export default async function ServiceDemoPage({ params }: PageProps) {
             Treated by certified<br />specialists, not general staff
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {TEAM.map(member => (
               <div
                 key={member.name}
@@ -523,7 +524,7 @@ export default async function ServiceDemoPage({ params }: PageProps) {
                 </p>
                 <div className="flex items-center gap-3 pt-4" style={{ borderTop: '1px solid #EDE6F8' }}>
                   <div className="relative w-9 h-9 rounded-full overflow-hidden shrink-0">
-                    <Image src={t.avatar} alt={t.name} fill className="object-cover" />
+                    <ReviewAvatar name={t.name} src={t.avatar} />
                   </div>
                   <span className="font-bold text-sm" style={{ color: '#1A1818' }}>{t.name}</span>
                 </div>

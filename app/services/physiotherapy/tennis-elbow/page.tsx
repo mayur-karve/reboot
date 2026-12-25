@@ -64,36 +64,42 @@ const painPoints: PainPoint[] = [
         description:
             'The classic cause. The tendon that lifts the wrist attaches to the outside of the elbow, and repeated gripping or backhands overload it faster than it can adapt. Common in badminton, pickleball and tennis players, and in anyone who suddenly does more gripping than usual.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Mouse and keyboard load at the desk',
         description:
             'Hours of mouse work keep the wrist lifted and the forearm muscles switched on with little rest. Over weeks this can be enough to irritate the tendon, especially with a high desk or a mouse set far from the body. Workstation changes often matter as much as the exercises.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Gym pulling and grip work',
         description:
             'Rows, pull-ups, deadlifts and heavy carries all ask a lot of the forearm. A jump in volume, a new grip or thick handles can tip the tendon over. Most lifters can keep training with changed grips and loads while the tendon is rebuilt.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Golfer\'s elbow on the inside',
         description:
             'The same overload problem in the tendons on the inside of the elbow, which bend the wrist and grip. Seen in cricketers, golfers, climbers and lifters. It is treated with a similar loading approach aimed at a different muscle group.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Nerve irritation from the neck or forearm',
         description:
             'An irritated nerve root in the neck, or the radial nerve where it passes through the forearm (radial tunnel), can cause pain that feels like tennis elbow. Clues include tingling, aching that spreads, or pain that changes with neck movement. The assessment checks the neck and nerve before treating the tendon.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Elbow pain that is not tendon pain',
         description:
             'A joint or ligament injury after a fall, an elbow that clicks or locks, or arthritis in the joint can all hurt in the same area. These need a different plan, and sometimes a doctor and a scan first, so we rule them out early.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
 ]
 
@@ -259,7 +265,7 @@ export default function TennisElbowPhysiotherapyPage() {
                     <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%]">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy studio at R3BOOT, Mumbai, where tennis elbow is assessed and treated"
+                            alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -312,7 +318,7 @@ export default function TennisElbowPhysiotherapyPage() {
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy studio at R3BOOT, Mumbai, where tennis elbow is assessed and treated"
+                            alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -473,7 +479,7 @@ export default function TennisElbowPhysiotherapyPage() {
                         <div className="relative rounded-2xl sm:rounded-[2.5rem] overflow-hidden aspect-video md:aspect-[4/5] w-full shadow-xl md:shadow-2xl mb-6 md:mb-0 lg:sticky lg:top-28">
                             <Image
                                 src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png"
-                                alt="Physiotherapy treatment room at R3BOOT, Mumbai"
+                                alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                                 fill
                                 className="object-cover"
                                 sizes="(max-width: 1024px) 100vw, 50vw"

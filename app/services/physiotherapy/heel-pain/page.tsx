@@ -65,36 +65,42 @@ const painPoints: PainPoint[] = [
         description:
             'The most common cause. The thick band of tissue under your foot gets irritated where it joins the heel bone. It hurts most with the first steps in the morning or after sitting, then often eases as you walk, and returns after long standing.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Achilles tendon pain (tendinopathy)',
         description:
             'Pain at the back of the heel or a few centimetres above it, where the calf tendon works hardest. It is often stiff first thing in the morning and sore with stairs, hills or running. Tendons need gradual, progressive loading to settle, not just rest.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Heel fat pad irritation',
         description:
             'The cushion of fat under the heel bone gets bruised or thinned, often from hard floors, barefoot walking or heel striking. The ache sits in the centre of the heel and is worse on hard surfaces, unlike plantar fasciitis, which is more on the inner side.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Heel pain that is not plantar fasciitis',
         description:
             'Burning or tingling on the inner heel can come from an irritated nerve (Baxter\'s nerve). Pain that keeps building with every step, especially after a jump in running or walking, can be a heel stress fracture. Both need a different plan, so the assessment checks for them first.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Sudden jumps in training or standing',
         description:
             'Not a separate cause, but the most common trigger. A new running plan, a walking challenge, a weekend of long standing or a job on your feet all day can load the heel faster than it can adapt. Adjusting that load is often what decides how fast you recover.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
     {
         title: 'Footwear and tight calves',
         description:
             'Flat chappals, worn-out shoes or a sudden switch to minimal shoes change how much strain reaches the heel. Tight, weak calves add to it, because the calf, Achilles and the tissue under the foot work as one chain. Both are checked and addressed in your plan.',
         image: HERO_IMAGE,
+        alt: "R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai",
     },
 ]
 
@@ -261,7 +267,7 @@ export default function HeelPainPhysiotherapyPage() {
                     <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%]">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy studio at R3BOOT, Mumbai, where heel pain and plantar fasciitis are assessed and treated"
+                            alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -314,7 +320,7 @@ export default function HeelPainPhysiotherapyPage() {
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy studio at R3BOOT, Mumbai, where heel pain and plantar fasciitis are assessed and treated"
+                            alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -475,7 +481,7 @@ export default function HeelPainPhysiotherapyPage() {
                         <div className="relative rounded-2xl sm:rounded-[2.5rem] overflow-hidden aspect-video md:aspect-[4/5] w-full shadow-xl md:shadow-2xl mb-6 md:mb-0 lg:sticky lg:top-28">
                             <Image
                                 src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png"
-                                alt="Physiotherapy treatment room at R3BOOT, Mumbai, used for heel pain and plantar fasciitis rehab"
+                                alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                                 fill
                                 className="object-cover"
                                 sizes="(max-width: 1024px) 100vw, 50vw"

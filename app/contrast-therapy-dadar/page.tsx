@@ -1,3 +1,4 @@
+import { reviews } from '@/lib/reviews'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
@@ -59,36 +60,7 @@ function PhoneIcon({ className }: { className?: string }) {
   )
 }
 
-const testimonials = [
-  {
-    name: 'Chandrakant Chande',
-    meta: 'Local Guide · 24 reviews',
-    ago: '2 months ago',
-    avatar: '/images/Customer_Review/Namrata Doshi.png',
-    quote: 'Reboot team was wonderful. Navigated me through the entire contrast therapy experience with great insights. My body also feels lighter and better. Would definitely recommend this place for someone looking for good recovery.',
-  },
-  {
-    name: 'Dharmesh Thakkar',
-    meta: 'Google User · 8 reviews',
-    ago: '3 months ago',
-    avatar: '/images/Customer_Review/Sonal Malik.png',
-    quote: 'The deep tissue massage, cupping therapy, and ice water treatment helped relieve my body stiffness tremendously, while the sauna session left me feeling completely rejuvenated. Professional and well-equipped.',
-  },
-  {
-    name: 'Namrata Doshi',
-    meta: 'Local Guide · 12 reviews',
-    ago: '1 month ago',
-    avatar: '/images/Customer_Review/Namrata Doshi.png',
-    quote: 'The team is highly professional, knowledgeable, and genuinely caring. From the initial assessment to the recovery plan, everything was clearly explained and tailored to my needs. Highly recommend R3BOOT.',
-  },
-  {
-    name: 'Sonal Malik',
-    meta: 'Google User · 6 reviews',
-    ago: '4 months ago',
-    avatar: '/images/Customer_Review/Sonal Malik.png',
-    quote: 'The Pilates sessions were highly personalized, with clear focus on alignment and core strength. I have already noticed better posture and reduced stiffness. Highly recommend for anyone serious about long-term physical wellness.',
-  },
-]
+const testimonials = reviews.contrast
 
 export default function ContrastTherapyDadarPage() {
   return (

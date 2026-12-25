@@ -1,3 +1,5 @@
+import { ReviewAvatar } from '@/components/ReviewAvatar'
+import { reviews } from '@/lib/reviews'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
@@ -61,56 +63,7 @@ const heroSlides = [
   },
 ]
 
-const testimonials = [
-  {
-    name: 'Deepali Chheda',
-    meta: 'Google User · 6 reviews',
-    ago: '2 weeks ago',
-    avatar: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1790237107/Deepali_chedda_adzub2.png',
-    quote:
-      'As a runner, recovery is just as important as training. Physiotherapist Vaishali’s thorough assessment, along with Pooja’s guidance, built a plan around my schedule with sports massage and contrast every alternate week. Recovery isn’t only for when you’re hurting — it’s how you stay strong.',
-  },
-  {
-    name: 'Bhavesh Chheda',
-    meta: 'Local Guide · 66 reviews',
-    ago: '3 weeks ago',
-    avatar: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1790237107/Bhavesh_chedda_i4tzrw.png',
-    quote:
-      'With disc compression between L4-L5, I started rehab on my doctor’s advice. The physiotherapist explained which exercises relieve the muscle and how to build strength gradually. Contrast therapy and reformer Pilates have done wonders. The regime continues.',
-  },
-  {
-    name: 'Ryan Shah',
-    meta: 'Google User · 6 reviews',
-    ago: '3 weeks ago',
-    avatar: '/images/Customer_Review/Ryan Shah.svg',
-    quote:
-      'Post-football recovery session here — sports massage plus contrast therapy. Properly done, staff know what they’re doing, and I walked out feeling significantly looser than I went in. Good addition to Lower Parel.',
-  },
-  {
-    name: 'Raghuram Sathyanarayanan',
-    meta: 'Google User · 5 reviews',
-    ago: '3 weeks ago',
-    avatar: '/images/Customer_Review/Raghuram Sathyanarayanan.svg',
-    quote:
-      'Amazing contrast therapy. Feeling light after the session. The physiotherapist is very helpful too. Do try it.',
-  },
-  {
-    name: 'Sony Patel',
-    meta: 'Google User · 1 review',
-    ago: 'Yesterday',
-    avatar: '/images/Customer_Review/Sony Patel.svg',
-    quote:
-      'Highly recommend! Went in with intense post-workout muscle soreness and left feeling completely relaxed. The therapist was an absolute expert. Sports massage and cupping completely released all my tension. Will definitely be back!',
-  },
-  {
-    name: 'Nikeey Shah',
-    meta: 'Google User · 3 reviews',
-    ago: '3 weeks ago',
-    avatar: '/images/Customer_Review/Nikeey Shah.svg',
-    quote:
-      'Amazing experience! I got sports cupping massage for my shoulders after heavy weight lifting and felt an immediate release of tension and better mobility. Totally worth it for the relief.',
-  },
-]
+const testimonials = reviews.physioLowerParel
 
 const patientSpecific = [
   {
@@ -618,7 +571,7 @@ export default function PhysiotherapyLowerParelPage() {
               </blockquote>
               <div className="flex items-center gap-3 mt-auto">
                 <div className="relative w-10 h-10 rounded-full overflow-hidden shrink-0">
-                  <Image src={r.avatar} alt={r.name} fill className="object-cover" />
+                  <ReviewAvatar name={r.name} src={r.avatar} />
                 </div>
                 <div>
                   <p className="text-gray-900 dark:text-white font-bold text-sm leading-tight">{r.name}</p>

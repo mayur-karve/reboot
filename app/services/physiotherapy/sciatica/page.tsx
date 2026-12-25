@@ -65,36 +65,42 @@ const painPoints: PainPoint[] = [
         description:
             'The most common cause. A lower back disc, usually at L4-L5 or L5-S1, irritates the nerve root next to it. Often worse sitting, bending or coughing, and usually eases with the right positions and graded loading.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348410/03_disc-pain-worse-sitting-or-bending_fenmhh.webp',
+        alt: "Person holding their lower back, with the painful spot highlighted in red",
     },
     {
         title: 'Narrowing around the nerve (stenosis)',
         description:
             'More common after 50. Age-related changes narrow the space the nerve runs through. Legs ache or tire when walking or standing and ease when you sit or lean forward. Strength and walking tolerance improve with a structured plan.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348413/05_morning-stiffness_u05v9s.webp',
+        alt: "Person sitting on a bed in the morning holding a stiff lower back",
     },
     {
         title: 'Deep buttock muscle irritating the nerve',
         description:
             'Sometimes called piriformis syndrome. Pain sits deep in one buttock and travels down the leg, worse with long sitting or driving. Back tests are often normal. Hip strength work and hands-on treatment of the buttock muscles help.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348410/04_sciatica-pain-down-the-leg_jzbwrg.webp',
+        alt: "Person holding the back of the thigh, where sciatica pain often travels",
     },
     {
         title: 'Vertebra slip (spondylolisthesis)',
         description:
             'One vertebra shifts slightly forward on the one below. In young cricketers and dancers it can follow a stress fracture. Pain is often worse arching back. Core and hip control work is the base of treatment.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348409/02_back-caught-when-bending_erhkya.webp',
+        alt: "Woman bending forward and holding her lower back in pain",
     },
     {
         title: 'Sitting load and desk work',
         description:
             'Not a separate cause, but the most common thing keeping sciatica going. Eight hours seated plus a long commute keeps pressure on an irritated disc and nerve. Small changes to sitting time and position often decide how fast you recover.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348409/01_ache-after-desk-work_ectai2.webp',
+        alt: "Person at a desk pressing both hands into an aching lower back",
     },
     {
         title: 'Pain that looks like sciatica but is not',
         description:
             'A tight or strained hamstring, a hip joint problem or the sacroiliac joint can all send pain down the back of the leg. Treating the wrong one wastes weeks, so the assessment checks the nerve first.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348414/06_knot-between-the-shoulder-blades_stefk1.webp',
+        alt: "Person reaching for a sore knot between the shoulder blades",
     },
 ]
 
@@ -258,7 +264,7 @@ export default function SciaticaPhysiotherapyPage() {
                     <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%]">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapist testing a patient's leg for sciatica at R3BOOT, Mumbai"
+                            alt="Person holding the back of the thigh, where sciatica pain often travels"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -311,7 +317,7 @@ export default function SciaticaPhysiotherapyPage() {
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapist testing a patient's leg for sciatica at R3BOOT, Mumbai"
+                            alt="Person holding the back of the thigh, where sciatica pain often travels"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -472,7 +478,7 @@ export default function SciaticaPhysiotherapyPage() {
                         <div className="relative rounded-2xl sm:rounded-[2.5rem] overflow-hidden aspect-video md:aspect-[4/5] w-full shadow-xl md:shadow-2xl mb-6 md:mb-0 lg:sticky lg:top-28">
                             <Image
                                 src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png"
-                                alt="Sciatica physiotherapy treatment room at R3BOOT, Mumbai"
+                                alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                                 fill
                                 className="object-cover"
                                 sizes="(max-width: 1024px) 100vw, 50vw"

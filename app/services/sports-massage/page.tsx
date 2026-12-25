@@ -1,3 +1,5 @@
+import { ReviewAvatar } from '@/components/ReviewAvatar'
+import { reviews } from '@/lib/reviews'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
@@ -115,56 +117,7 @@ const heroSlides = [
   },
 ]
 
-const testimonials = [
-  {
-    name: 'Chandrakant Chande',
-    meta: 'Local Guide · 24 reviews',
-    ago: '2 months ago',
-    avatar: '/images/Customer_Review/Namrata Doshi.png',
-    quote:
-      'Reboot team was wonderful. Navigated me through the entire contrast therapy experience with great insights. My body also feels lighter and better. Would definitely recommend this place for someone looking for good recovery.',
-  },
-  {
-    name: 'Dharmesh Thakkar',
-    meta: 'Google User · 8 reviews',
-    ago: '3 months ago',
-    avatar: '/images/Customer_Review/Sonal Malik.png',
-    quote:
-      'The deep tissue massage, cupping therapy, and ice water treatment helped relieve my body stiffness tremendously, while the sauna session left me feeling completely rejuvenated. Professional and well-equipped.',
-  },
-  {
-    name: 'Namrata Doshi',
-    meta: 'Local Guide · 12 reviews',
-    ago: '1 month ago',
-    avatar: '/images/Customer_Review/Namrata Doshi.png',
-    quote:
-      'The team is highly professional, knowledgeable, and genuinely caring. From the initial assessment to the recovery plan, everything was clearly explained and tailored to my needs. Highly recommend R3BOOT.',
-  },
-  {
-    name: 'Sonal Malik',
-    meta: 'Google User · 6 reviews',
-    ago: '4 months ago',
-    avatar: '/images/Customer_Review/Sonal Malik.png',
-    quote:
-      'The Pilates sessions were highly personalized, with clear focus on alignment and core strength. I have already noticed better posture and reduced stiffness. Highly recommend for anyone serious about long-term physical wellness.',
-  },
-  {
-    name: 'JugalKishore Shah',
-    meta: 'Google User · 3 reviews',
-    ago: '5 months ago',
-    avatar: '/images/Customer_Review/JugalKishore Shah.png',
-    quote:
-      'Excellent idea brought into reality. People will love to take benefit of it. Very professionally done. Keep it up and maintain high standard of services.',
-  },
-  {
-    name: 'Arjun',
-    meta: 'Google User · 5 reviews',
-    ago: '1 month ago',
-    avatar: '/images/Customer_Review/Arjun.png',
-    quote:
-      'Wonderful experience. It is one of those places you actually wait to visit again because the first time was so amazing. Highly recommended!',
-  },
-]
+const testimonials = reviews.massage
 
 function PhoneIcon({ className }: { className?: string }) {
   return (
@@ -826,7 +779,7 @@ export default function SportsMassagePage() {
 
               <div className="flex items-center gap-3 mb-3">
                 <div className="relative w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-                  <Image src={r.avatar} alt={r.name} fill className="object-cover" />
+                  <ReviewAvatar name={r.name} src={r.avatar} />
                 </div>
                 <div>
                   <p className="text-gray-900 dark:text-white font-bold text-[15px] leading-tight">{r.name}</p>

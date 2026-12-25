@@ -39,8 +39,8 @@ const PHONE = '+919702368612'
 const WA_HREF = `https://wa.me/919702368612?text=${encodeURIComponent(
     'Hi R3BOOT, I would like to book a physiotherapy assessment for wrist or thumb pain.',
 )}`
-// Placeholder hero: the generic physio studio photo. Swap for a wrist/thumb assessment shot when it is taken.
-const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png'
+const HERO_IMAGE = 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1798221258/services_physiotherapy_wrist-pain_nkuz5c.png'
+const CAUSE_IMAGE_BASE = 'https://res.cloudinary.com/dj7bot2uc/image/upload'
 // Title: "de quervain tenosynovitis treatment" (~1,000/mo, low competition) leads; "carpal tunnel syndrome treatment" (~590/mo) is covered in body, FAQ and schema. 55 characters.
 const TITLE = "De Quervain's & Wrist Pain Treatment in Mumbai | R3BOOT"
 // Description: the symptom in the patient's words, what happens in session one, price, both clinics. 144 characters.
@@ -59,43 +59,54 @@ export const metadata: Metadata = {
     },
 }
 
-// Placeholder cause images: all six use the generic studio photo. Replace with wrist/thumb-specific shots.
 const painPoints: PainPoint[] = [
     {
         title: "De Quervain's tenosynovitis",
         description:
             "Two tendons that move the thumb run through a narrow tunnel on the thumb side of the wrist. When they are overloaded, gripping, pinching and lifting with the thumb spread hurt, and the area can swell. Common in new parents lifting a baby and in heavy phone users, and it usually settles with load changes, splint advice and graded tendon work.",
-        image: HERO_IMAGE,
+        image: `${CAUSE_IMAGE_BASE}/v1798222376/De_Quervain_s_tenosynovitis_d4yo2i.webp`,
+        alt: "Illustration of De Quervain's tenosynovitis: thumb tendons squeezed in a tunnel on the thumb side of the wrist",
+        portrait: true,
     },
     {
         title: 'Carpal tunnel syndrome',
         description:
             'The median nerve is squeezed where it passes through the wrist. It brings tingling, numbness or pins and needles in the thumb, index and middle fingers, often worse at night, when driving or when holding a phone. Mild to moderate cases often improve with night splint advice, nerve gliding and changes to wrist position.',
-        image: HERO_IMAGE,
+        image: `${CAUSE_IMAGE_BASE}/v1798222347/Carpal_tunnel_syndrome_igno8k.webp`,
+        alt: 'Illustration of carpal tunnel syndrome: the median nerve compressed under a band at the wrist',
+        portrait: true,
     },
     {
         title: 'Tendon overload from typing or lifting',
         description:
             'Long hours on a keyboard and mouse, or heavy pressing and gripping in the gym, can load the wrist tendons faster than they adapt. Pain builds during or after the activity and eases with rest. Adjusting the setup and building tendon capacity step by step is the base of treatment.',
-        image: HERO_IMAGE,
+        image: `${CAUSE_IMAGE_BASE}/v1798222357/Tendon_overload_from_typing_or_lifting_ef4pbm.webp`,
+        alt: 'Illustration of irritated wrist tendons, with insets of typing and lifting a dumbbell',
+        portrait: true,
     },
     {
         title: 'Thumb base (CMC) arthritis',
         description:
             'Wear in the joint where the thumb meets the wrist, more common after 50. Opening jars, turning keys and pinching ache at the base of the thumb. Physiotherapy does not reverse joint changes, but strength, joint protection habits and splint advice often reduce pain and keep the hand working.',
-        image: HERO_IMAGE,
+        image: `${CAUSE_IMAGE_BASE}/f_webp,q_auto/v1798222460/Thumb_base_CMC_arthritis_gyorth.png`,
+        alt: 'Illustration of arthritis at the CMC joint, where the base of the thumb meets the wrist',
+        portrait: true,
     },
     {
         title: 'A nerve in the neck mimicking wrist pain',
         description:
             'An irritated nerve root in the neck can send tingling or pain into the hand and look like carpal tunnel. Clues are neck stiffness, symptoms that change when you move your neck, or tingling that runs above the wrist into the forearm. The assessment checks the neck before blaming the wrist.',
-        image: HERO_IMAGE,
+        image: `${CAUSE_IMAGE_BASE}/v1798222340/A_nerve_in_the_neck_mimicking_wrist_pain_tf8oaj.webp`,
+        alt: 'Illustration of an irritated neck nerve sending pain down the arm into the wrist',
+        portrait: true,
     },
     {
         title: 'Not a tendon problem at all',
         description:
             'A ganglion cyst, a ligament injury or a bone injury after a fall can all cause wrist pain. A fall onto an outstretched hand with pain at the base of the thumb needs an X-ray, as a scaphoid fracture is easy to miss. We screen for these and refer you when imaging or a doctor is needed.',
-        image: HERO_IMAGE,
+        image: `${CAUSE_IMAGE_BASE}/v1798222365/Not_a_tendon_problem_at_all_rqspdw.webp`,
+        alt: 'Illustration of other causes of wrist pain: a ganglion cyst, a ligament injury and a fracture on X-ray',
+        portrait: true,
     },
 ]
 
@@ -261,10 +272,10 @@ export default function WristPainPhysiotherapyPage() {
                     <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%]">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy studio at R3BOOT, Mumbai, where wrist and thumb assessments take place"
+                            alt="Physiotherapist assessing a client's wrist and hand at R3BOOT Mumbai"
                             fill
                             className="object-cover"
-                            style={{ objectPosition: 'center 50%' }}
+                            style={{ objectPosition: '100% 50%' }}
                             sizes="(min-width: 1280px) 54vw, 58vw"
                             priority
                         />
@@ -314,7 +325,7 @@ export default function WristPainPhysiotherapyPage() {
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl">
                         <Image
                             src={HERO_IMAGE}
-                            alt="Physiotherapy studio at R3BOOT, Mumbai, where wrist and thumb assessments take place"
+                            alt="Physiotherapist assessing a client's wrist and hand at R3BOOT Mumbai"
                             fill
                             className="object-cover"
                             style={{ objectPosition: 'center 50%' }}
@@ -475,7 +486,7 @@ export default function WristPainPhysiotherapyPage() {
                         <div className="relative rounded-2xl sm:rounded-[2.5rem] overflow-hidden aspect-video md:aspect-[4/5] w-full shadow-xl md:shadow-2xl mb-6 md:mb-0 lg:sticky lg:top-28">
                             <Image
                                 src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1785857717/Physio_Studio_V1_zw15cj.png"
-                                alt="Physiotherapy treatment room at R3BOOT, Mumbai"
+                                alt="R3BOOT physiotherapist using an elbow to release a client's back muscles in Mumbai"
                                 fill
                                 className="object-cover"
                                 sizes="(max-width: 1024px) 100vw, 50vw"

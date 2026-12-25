@@ -1,3 +1,4 @@
+import { reviews } from '@/lib/reviews'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
@@ -61,36 +62,42 @@ const painPoints: PainPoint[] = [
         description:
             'Laptop at chin height and a phone in the hand keep the upper traps and the muscles at the base of the skull holding your head forward for hours. Those two spots plus the upper back are where deep work usually starts. Pain or tingling into the arm needs a physiotherapist first.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348880/01-screen-neck-from-desk-work_z3lfzt.webp',
+        alt: "Man at a laptop rubbing a stiff neck",
     },
     {
         title: 'The knot between your shoulder blades',
         description:
             'A burning band under the shoulder blade that stretching never reaches. It is often the mid-back muscles overstretched by rounded shoulders, so pressing the knot alone is not enough. We free the tight chest in front as well.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348414/06_knot-between-the-shoulder-blades_stefk1.webp',
+        alt: "Person reaching for a sore knot between the shoulder blades",
     },
     {
         title: 'Lower back and hips after long sitting or commutes',
         description:
             'A long train or car commute keeps the hip flexors short and the glutes switched off, and the lower back takes the load. We work the hips and lower back together. Pain that shoots down the leg is a different problem and belongs with a physiotherapist.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348409/01_ache-after-desk-work_ectai2.webp',
+        alt: "Person at a desk pressing both hands into an aching lower back",
     },
     {
         title: 'Lifting and carrying at home',
         description:
             'Carrying a child on one hip, or lifting toddlers, buckets and bags, overloads one side of the lower back, shoulder and neck. Tightness on one side only is common. Tell us which side at the start so the work is not spread evenly.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348409/02_back-caught-when-bending_erhkya.webp',
+        alt: "Woman bending forward and holding her lower back in pain",
     },
     {
         title: 'Shoulder tight from a heavy bag or driving',
         description:
             'A laptop bag on one shoulder, or hours at the wheel with arms forward, shortens the chest and the front of the shoulder. Deep work can release that. If you cannot lift the arm, or the pain wakes you at night, see a physiotherapist before booking.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785856298/image_2_V2_idovyw.webp',
+        alt: "Man holding a sore shoulder, with the painful area highlighted in red",
     },
     {
         title: 'A spa massage that felt great and changed nothing',
         description:
             'Pressure set by preference and a standard routine usually relaxes you for a day or two. If the same spot is tight again by Wednesday, it was never assessed or worked on specifically. That gap is what deep tissue in a clinic is for.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785856300/image-7_bpblht.webp',
+        alt: "Man sitting on a Pilates reformer holding his lower back",
     },
 ]
 
@@ -298,35 +305,7 @@ const relatedServices = [
     },
 ]
 
-const testimonials: Testimonial[] = [
-    {
-        name: 'Dharmesh Thakkar',
-        meta: 'Google User · 8 reviews',
-        ago: '3 months ago',
-        quote: 'The deep tissue massage, cupping therapy, and ice water treatment helped relieve my body stiffness tremendously, while the sauna session left me feeling completely rejuvenated. Professional and well-equipped.',
-    },
-    {
-        name: 'Namrata Doshi',
-        meta: 'Local Guide · 12 reviews',
-        ago: '1 month ago',
-        avatar: '/images/Customer_Review/Namrata Doshi.png',
-        quote: 'The team is highly professional, knowledgeable, and genuinely caring. From the initial assessment to the recovery plan, everything was clearly explained and tailored to my needs. Highly recommend R3BOOT.',
-    },
-    {
-        name: 'Arjun',
-        meta: 'Google User · 5 reviews',
-        ago: '1 month ago',
-        avatar: '/images/Customer_Review/Arjun.png',
-        quote: 'Wonderful experience. It is one of those places you actually wait to visit again because the first time was so amazing. Highly recommended!',
-    },
-    {
-        name: 'JugalKishore Shah',
-        meta: 'Google User · 3 reviews',
-        ago: '5 months ago',
-        avatar: '/images/Customer_Review/JugalKishore Shah.png',
-        quote: 'Excellent idea brought into reality. People will love to take benefit of it. Very professionally done. Keep it up and maintain high standard of services.',
-    },
-]
+const testimonials: Testimonial[] = reviews.deepTissue
 
 const massageTeam: TeamMember[] = [
     {

@@ -1,3 +1,4 @@
+import { reviews } from '@/lib/reviews'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
@@ -80,18 +81,21 @@ const painPoints: PainPoint[] = [
             'Rows, pull-ups and deadlifts leave the lats and upper traps locked, and a foam roller only reaches the surface. Cups lift the tissue instead of pressing into it, which is why lifters often feel it let go where hands alone struggle.',
         // PLACEHOLDER: shows the shoulder. Better: a lifter holding the upper back or lat after a pull session.
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785856298/image_2_V2_idovyw.webp',
+        alt: "Man holding a sore shoulder, with the painful area highlighted in red",
     },
     {
         title: 'A knot between the shoulder blades',
         description:
             'The classic laptop-week knot, worse after a long Mumbai commute. Cupping over the upper back is one of the most common places we use it, usually after hands-on work has found the tightest spot.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1794348414/06_knot-between-the-shoulder-blades_stefk1.webp',
+        alt: "Person reaching for a sore knot between the shoulder blades",
     },
     {
         title: 'Neck and shoulders stuck after a desk day',
         description:
             'Neck and shoulder pain is where the research on cupping is strongest, and still only for short-term relief. We use it to make the area easier to move, then work on why it keeps tightening.',
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785856299/image-4_q31xrd.webp',
+        alt: "Man stretching his shoulder beside a desk while a trainer watches",
     },
     {
         title: 'Heavy legs from running or cricket',
@@ -99,6 +103,7 @@ const painPoints: PainPoint[] = [
             'Tight calves and hamstrings after Marine Drive long runs, marathon blocks or a weekend of nets at Shivaji Park. Cups can be left on or glided along the muscle, and we can move your ankle or knee with cups on.',
         // PLACEHOLDER: shows the cupping photo. Better: a runner or cricketer with cups on the calf or hamstring.
         image: HERO_IMAGE,
+        alt: "Dry cupping cups on a client's upper back at R3BOOT Mumbai",
     },
     {
         title: 'Tight lower back and outer hips',
@@ -106,6 +111,7 @@ const painPoints: PainPoint[] = [
             'After long runs, squats or hours of sitting, the glutes, outer hip and lower back can feel like one block. We only use cups here once the spine is cleared for massage, and not if the pain is sharp or travels down the leg.',
         // PLACEHOLDER: shows hand on lower back. Better: lifter or runner with a cupped glute or outer thigh.
         image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785856300/image-7_bpblht.webp',
+        alt: "Man sitting on a Pilates reformer holding his lower back",
     },
     {
         title: 'You saw the marks on Phelps and wondered',
@@ -113,6 +119,7 @@ const painPoints: PainPoint[] = [
             'Round marks became famous at the 2016 Rio Olympics. Curiosity is a fair reason to ask, and so is asking what it can and cannot do. We will tell you honestly, and we will also tell you when it is not worth doing.',
         // PLACEHOLDER: same cupping photo as above. Better: close-up of faded cupping marks on a back, no face.
         image: HERO_IMAGE,
+        alt: "Dry cupping cups on a client's upper back at R3BOOT Mumbai",
     },
 ]
 
@@ -292,38 +299,7 @@ const relatedReads = [
 
 // Real Google reviews already used on /services/sports-massage. The cupping one comes first.
 // Avatars are left out where the repo avatar does not belong to the reviewer.
-const testimonials = [
-    {
-        name: 'Dharmesh Thakkar',
-        meta: 'Google User · 8 reviews',
-        ago: '3 months ago',
-        quote:
-            'The deep tissue massage, cupping therapy, and ice water treatment helped relieve my body stiffness tremendously, while the sauna session left me feeling completely rejuvenated. Professional and well-equipped.',
-    },
-    {
-        name: 'Namrata Doshi',
-        meta: 'Local Guide · 12 reviews',
-        ago: '1 month ago',
-        avatar: '/images/Customer_Review/Namrata Doshi.png',
-        quote:
-            'The team is highly professional, knowledgeable, and genuinely caring. From the initial assessment to the recovery plan, everything was clearly explained and tailored to my needs. Highly recommend R3BOOT.',
-    },
-    {
-        name: 'Chandrakant Chande',
-        meta: 'Local Guide · 24 reviews',
-        ago: '2 months ago',
-        quote:
-            'Reboot team was wonderful. Navigated me through the entire contrast therapy experience with great insights. My body also feels lighter and better. Would definitely recommend this place for someone looking for good recovery.',
-    },
-    {
-        name: 'Arjun',
-        meta: 'Google User · 5 reviews',
-        ago: '1 month ago',
-        avatar: '/images/Customer_Review/Arjun.png',
-        quote:
-            'Wonderful experience. It is one of those places you actually wait to visit again because the first time was so amazing. Highly recommended!',
-    },
-]
+const testimonials = reviews.cupping
 
 function PhoneIcon({ className }: { className?: string }) {
     return (
@@ -642,12 +618,11 @@ export default function CuppingTherapyPage() {
 
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 md:gap-10 lg:gap-24 items-start max-w-7xl mx-auto">
                         <div className="relative rounded-2xl sm:rounded-[2.5rem] overflow-hidden aspect-video md:aspect-[4/5] w-full shadow-xl md:shadow-2xl mb-6 md:mb-0 lg:sticky lg:top-28">
-                            {/* PLACEHOLDER: shared sports massage hero. Better: a real R3BOOT treatment-room shot with cups on a calf or back. */}
                             <Image
-                                src="/images/hero/r3boot-sports-massage.png"
-                                alt="Sports massage treatment room at R3BOOT Dadar, Mumbai"
+                                src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1798220059/_services_sports-massage_cupping-therapy_bt2c8d.webp"
+                                alt="Dry cupping cups placed on both thighs during a session at R3BOOT Mumbai"
                                 fill
-                                className="object-cover"
+                                className="object-cover object-[center_70%]"
                                 sizes="(max-width: 1024px) 100vw, 50vw"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/25" />

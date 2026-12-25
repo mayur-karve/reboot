@@ -6,11 +6,12 @@ import Image from 'next/image'
 type TeamMember = {
   name: string
   role: string
-  credentials: string
-  experience: string
+  /** Leave out anything not confirmed: the slide hides it. */
+  credentials?: string
+  experience?: string
   description: string
   image: string
-  stats: {
+  stats?: {
     years: string
     rating: string
   }
@@ -36,6 +37,12 @@ const members: TeamMember[] = [
       'When your screening flags a finding that needs hands-on treatment, the same clinical team carries it straight into rehab, no handoff, no repeated history.',
     image: '/images/trainer2/Trainers/Vaishali_rawat.webp',
     stats: { years: '4+', rating: '5.0 ★' },
+  },
+  {
+    name: 'Rutvi Shah',
+    role: 'Physiotherapist',
+    description: 'Physiotherapist at R3BOOT, delivering assessment-led, one-to-one physiotherapy.',
+    image: '/images/trainer2/Trainers/Rutvi Shah.webp',
   },
 ]
 
@@ -88,37 +95,43 @@ function TeamSlide({ member }: { member: TeamMember }) {
         <h3 className="text-white font-extrabold text-3xl lg:text-[40px] xl:text-[44px] leading-[1.08] tracking-tight mb-4">
           {member.name}
         </h3>
-        <p className="text-white/50 text-[15px] lg:text-base leading-snug mb-6">
-          {member.credentials}
-          <span className="text-white/30 mx-2">|</span>
-          {member.experience}
-        </p>
+        {(member.credentials || member.experience) && (
+          <p className="text-white/50 text-[15px] lg:text-base leading-snug mb-6">
+            {member.credentials}
+            {member.credentials && member.experience && <span className="text-white/30 mx-2">|</span>}
+            {member.experience}
+          </p>
+        )}
         <p className="text-white/50 text-[15px] lg:text-base leading-relaxed max-w-lg mb-8">
           {member.description}
         </p>
 
         <div className="flex gap-3">
-          <StatCard
-            icon={
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-              </svg>
-            }
-            value={member.stats.years}
-            label="Years Experience"
-          />
-          <StatCard
-            icon={
-              <svg className="w-4 h-4" viewBox="0 0 48 48">
-                <path fill="#4285F4" d="M44.5 20H24v8.5h11.8C34.7 33.9 30 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z" />
-                <path fill="#34A853" d="M6.3 14.7l7 5.1C15 16.1 19.1 13 24 13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 16.3 2 9.6 7.3 6.3 14.7z" />
-                <path fill="#FBBC05" d="M24 46c5.6 0 10.5-1.9 14.4-5l-6.7-5.5C29.6 37 26.9 38 24 38c-5.9 0-10.9-4-12.7-9.5l-7 5.4C7.5 41.8 15.2 46 24 46z" />
-                <path fill="#EA4335" d="M44.5 20H24v8.5h11.8c-.8 2.4-2.3 4.4-4.3 5.8l6.7 5.5C42.1 36.4 45 30.7 45 24c0-1.3-.2-2.7-.5-4z" />
-              </svg>
-            }
-            value={member.stats.rating}
-            label="Google Rating"
-          />
+          {member.stats && (
+            <>
+              <StatCard
+                icon={
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                }
+                value={member.stats.years}
+                label="Years Experience"
+              />
+              <StatCard
+                icon={
+                  <svg className="w-4 h-4" viewBox="0 0 48 48">
+                    <path fill="#4285F4" d="M44.5 20H24v8.5h11.8C34.7 33.9 30 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z" />
+                    <path fill="#34A853" d="M6.3 14.7l7 5.1C15 16.1 19.1 13 24 13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 16.3 2 9.6 7.3 6.3 14.7z" />
+                    <path fill="#FBBC05" d="M24 46c5.6 0 10.5-1.9 14.4-5l-6.7-5.5C29.6 37 26.9 38 24 38c-5.9 0-10.9-4-12.7-9.5l-7 5.4C7.5 41.8 15.2 46 24 46z" />
+                    <path fill="#EA4335" d="M44.5 20H24v8.5h11.8c-.8 2.4-2.3 4.4-4.3 5.8l6.7 5.5C42.1 36.4 45 30.7 45 24c0-1.3-.2-2.7-.5-4z" />
+                  </svg>
+                }
+                value={member.stats.rating}
+                label="Google Rating"
+              />
+            </>
+          )}
         </div>
       </div>
     </div>
@@ -275,12 +288,14 @@ function TeamMobileSection() {
                 </svg>
                 <span className="text-white/70 text-[13px]">{member.role}</span>
               </div>
-              <div className="flex items-center gap-1.5">
-                <svg className="w-3.5 h-3.5 text-[#A78BFA] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                </svg>
-                <span className="text-white/70 text-[13px]">{member.experience}</span>
-              </div>
+              {member.experience && (
+                <div className="flex items-center gap-1.5">
+                  <svg className="w-3.5 h-3.5 text-[#A78BFA] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                  </svg>
+                  <span className="text-white/70 text-[13px]">{member.experience}</span>
+                </div>
+              )}
             </div>
           </div>
         </div>
