@@ -22,6 +22,6 @@ export const clinicalPilatesWorliFaqs = [
   {
     question: 'How do I book and what should I bring?',
     answer:
-      'Call +91 97023 68612 or WhatsApp R3BOOT to book. Address: Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. First session includes a full physiotherapy assessment, bring imaging reports, surgical discharge summaries, or physiotherapy notes if you have them.',
+      'Call +91 97023 68612 or WhatsApp R3BOOT to book. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. First session includes a full physiotherapy assessment, bring imaging reports, surgical discharge summaries, or physiotherapy notes if you have them.',
   },
 ]

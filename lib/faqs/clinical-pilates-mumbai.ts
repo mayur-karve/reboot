@@ -7,7 +7,7 @@ export const clinicalPilatesMumbaiFaqs = [
   {
     question: 'Where is R3BOOT Pilates located in Mumbai?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Parel, Matunga, Sion, Andheri, and South Mumbai.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Parel, Matunga, Sion, Andheri, and South Mumbai.',
   },
   {
     question: 'How much do reformer Pilates or Pilates sessions cost in Mumbai at R3BOOT?',

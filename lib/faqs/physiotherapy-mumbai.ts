@@ -37,6 +37,6 @@ export const physiotherapyMumbaiFaqs = [
   {
     question: 'Where is R3BOOT physiotherapy clinic in Mumbai?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Patients travel from Bandra, Worli, Lower Parel, Sion, Matunga, BKC, Parel, and Shivaji Park, most within 15–20 minutes by train or road. Book by calling or WhatsApp on +91 97023 68612.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. 5 minutes from Dadar railway station (East exit). Patients travel from Bandra, Worli, Lower Parel, Sion, Matunga, BKC, Parel, and Shivaji Park, most within 15–20 minutes by train or road. Book by calling or WhatsApp on +91 97023 68612.',
   },
 ]

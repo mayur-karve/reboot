@@ -37,6 +37,6 @@ export const shoulderPainPhysiotherapyFaqs = [
   {
     question: 'Where is R3BOOT and how do I book shoulder physiotherapy?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar railway station (East exit). Book on +91 97023 68612 by call or WhatsApp. No referral needed. First session is 60 minutes.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar railway station (East exit). Book on +91 97023 68612 by call or WhatsApp. No referral needed. First session is 60 minutes.',
   },
 ]

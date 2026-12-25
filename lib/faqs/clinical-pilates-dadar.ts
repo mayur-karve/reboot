@@ -2,7 +2,7 @@ export const clinicalPilatesDadarFaqs = [
   {
     question: 'Where exactly is R3BOOT\'s Pilates clinic in Dadar?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. Five minutes from Dadar station on the Central Line. Both Dadar East and Dadar West clients reach us easily, Shivaji Park is a 7-minute walk.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. Five minutes from Dadar station on the Central Line. Both Dadar East and Dadar West clients reach us easily, Shivaji Park is a 7-minute walk.',
   },
   {
     question: 'What makes R3BOOT\'s Pilates in Dadar different from a regular Pilates studio?',

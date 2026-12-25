@@ -2,7 +2,7 @@ export const iceBathMumbaiFaqs = [
   {
     question: 'Where can I do an ice bath in Mumbai?',
     answer:
-      'R3BOOT in Dadar East offers supervised cold immersion as part of a clinical contrast therapy protocol. Unlike gym cold plunge tanks, our ice bath is supervised by physiotherapists who conduct a health intake, guide your breathing, and monitor your response through every session. We are located at 203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014.',
+      'R3BOOT in Dadar East offers supervised cold immersion as part of a clinical contrast therapy protocol. Unlike gym cold plunge tanks, our ice bath is supervised by physiotherapists who conduct a health intake, guide your breathing, and monitor your response through every session. We are located at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
   },
   {
     question: 'Is ice bath available in Dadar?',

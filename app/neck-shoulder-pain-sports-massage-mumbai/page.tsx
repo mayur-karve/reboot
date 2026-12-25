@@ -196,7 +196,7 @@ export default function NeckShoulderPainSportsMassageMumbaiPage() {
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 <div>
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">ADDRESS</p>
-                  <p className="text-white font-bold leading-relaxed">Palai Plaza, 203<br />Swami Gyan Jivandas Marg<br />Dadar East, Mumbai – 400 014</p>
+                  <p className="text-white font-bold leading-relaxed">Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East, Mumbai 400014</p>
                 </div>
                 <div>
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">HOURS</p>

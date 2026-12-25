@@ -206,8 +206,8 @@ export default function KneePainSportsMassageMumbaiPage() {
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">ADDRESS</p>
                   <p className="text-white font-bold leading-relaxed">
                     Palai Plaza, 203<br />
-                    Swami Gyan Jivandas Marg<br />
-                    Dadar East, Mumbai – 400 014
+                    Swami Gyanjivandas Road<br />
+                    Dadar East, Mumbai 400014
                   </p>
                 </div>
                 <div>

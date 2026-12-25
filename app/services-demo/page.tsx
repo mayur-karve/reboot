@@ -30,7 +30,7 @@ const META: Record<string, { duration: string; forWho: string; popular?: boolean
 // ─── Stats ────────────────────────────────────────────────────────────────────
 
 const STATS = [
-  { value: '50,000+', label: 'Recoveries' },
+  { value: '1,000+', label: 'Patients treated' },
   { value: '6',       label: 'Therapies' },
   { value: '5★',      label: 'Google Rating' },
   { value: '7 Days',  label: 'Open Every Week' },

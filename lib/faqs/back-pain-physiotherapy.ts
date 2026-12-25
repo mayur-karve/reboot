@@ -45,6 +45,6 @@ export const backPainFaqs = [
   {
     question: 'Where are your clinics and how do I book?',
     answer:
-      'R3BOOT Dadar is at 203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar station (East exit). R3BOOT Lower Parel is at Lodha Signet, Lower Parel / Prabhadevi. Book by calling or WhatsApping +91 97023 68612. No referral needed.',
+      'R3BOOT Dadar is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station (East exit). R3BOOT Lower Parel is at Lodha Signet, Lower Parel / Prabhadevi. Book by calling or WhatsApping +91 97023 68612. No referral needed.',
   },
 ]

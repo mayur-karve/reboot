@@ -22,6 +22,6 @@ export const kneePainSportsMassageFaqs = [
   {
     question: 'Where is R3BOOT located?',
     answer:
-      'Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. Five minutes from Dadar station (Central Line). Easily reachable from Bandra, Lower Parel, Worli, Parel, Sion, and Matunga.',
+      'Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. Five minutes from Dadar station (Central Line). Easily reachable from Bandra, Lower Parel, Worli, Parel, Sion, and Matunga.',
   },
 ]

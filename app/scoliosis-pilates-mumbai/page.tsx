@@ -199,7 +199,7 @@ export default function ScoliosisPilatesMumbaiPage() {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               <div>
                 <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">ADDRESS</p>
-                <p className="text-white font-bold leading-relaxed">Palai Plaza, 203<br />Swami Gyan Jivandas Marg<br />Dadar East, Mumbai – 400 014</p>
+                <p className="text-white font-bold leading-relaxed">Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East, Mumbai 400014</p>
               </div>
               <div>
                 <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">HOURS</p>
@@ -231,7 +231,7 @@ export default function ScoliosisPilatesMumbaiPage() {
               <a href="tel:+919702368612" className="w-full sm:w-auto bg-white text-[#513394] font-black px-10 py-5 rounded-full transition-all hover:scale-105 shadow-2xl text-lg tracking-wide">Call to Book</a>
               <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="w-full sm:w-auto border-2 border-white/30 text-white font-bold px-10 py-5 rounded-full transition-all hover:bg-white/10 text-lg tracking-wide">WhatsApp Us</a>
             </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI – 400 014</p>
+            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI 400014</p>
           </div>
         </div>
       </section>

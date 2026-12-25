@@ -22,6 +22,6 @@ export const sportsMassageLowerParelFaqs = [
   {
     question: 'How do I book and where is R3BOOT?',
     answer:
-      'Call +91 97023 68612 or WhatsApp us. Address: Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014. On the Central Line from Lower Parel station.',
+      'Call +91 97023 68612 or WhatsApp us. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. On the Central Line from Lower Parel station.',
   },
 ]

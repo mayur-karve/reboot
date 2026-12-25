@@ -426,7 +426,7 @@ export default function SportsInjuryPhysiotherapyDadarPage() {
               <div className="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>203, Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014</span>
+                  <span>Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
@@ -577,7 +577,7 @@ export default function SportsInjuryPhysiotherapyDadarPage() {
               Dr. Hiral Parikh and Dr. Vaishali Rauniyar, sport-specific rehab from day one.
             </p>
             <p className="text-white/40 mb-8 sm:mb-12 text-sm font-bold tracking-widest">
-              203, Palai Plaza, Dadar East, Mumbai 400014, 5 min from Dadar station
+              Palai Plaza, 203, Dadar East, Mumbai 400014, 5 min from Dadar station
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
               <a

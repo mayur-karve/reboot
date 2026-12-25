@@ -76,7 +76,7 @@ export default function ClinicalPilatesDadarPage() {
                   instructor-led fitness Pilates. Neither is the same as Pilates supervised by a physiotherapist.
                 </p>
                 <p>
-                  R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, five minutes walk from Dadar
+                  R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, five minutes walk from Dadar
                   Central Line station. Pilates here is delivered by Dr. Hiral Parikh (BPT, 17 years) and
                   Dr. Vaishali Vijay Rauniyar (BPT, 4+ years, certified Dry Needling and Aquatic Rehabilitation). Every program starts
                   with a physiotherapy assessment. Reformer and mat-based sessions available. One-to-one sessions and group classes available.
@@ -116,8 +116,8 @@ export default function ClinicalPilatesDadarPage() {
                 </h3>
                 <div className="mb-6 space-y-2">
                   <p className="text-white/70 text-sm">Palai Plaza, 203</p>
-                  <p className="text-white/70 text-sm">Swami Gyan Jivandas Marg</p>
-                  <p className="text-white/70 text-sm">Dadar East, Mumbai – 400 014</p>
+                  <p className="text-white/70 text-sm">Swami Gyanjivandas Road</p>
+                  <p className="text-white/70 text-sm">Dadar East, Mumbai 400014</p>
                   <p className="text-white/50 text-sm mt-3">Mon–Sat: 8:00 AM – 9:00 PM (Wed till 4:00 PM) · Sun: 1:00 PM – 9:00 PM</p>
                 </div>
                 <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">Call to Book</a>
@@ -158,7 +158,7 @@ export default function ClinicalPilatesDadarPage() {
               therapy, infrared sauna, and sports massage in the same visit. For a Shivaji Park runner
               recovering from IT band syndrome while rebuilding hip stability through Pilates, this
               matters. No other facility in Dadar offers this combination. Physiotherapy, sports massage,
-              and Pilates are all under one roof at Palai Plaza, 203, Swami Gyan Jivandas Marg,
+              and Pilates are all under one roof at Palai Plaza, 203, Swami Gyanjivandas Road,
               Dadar East, Mumbai, five minutes from Dadar Central Line station.
             </p>
           </div>
@@ -181,7 +181,7 @@ export default function ClinicalPilatesDadarPage() {
               <a href="tel:+919702368612" className="w-full sm:w-auto bg-white text-[#513394] font-black px-10 py-5 rounded-full transition-all hover:scale-105 shadow-2xl text-lg tracking-wide">Call to Book</a>
               <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="w-full sm:w-auto border-2 border-white/30 text-white font-bold px-10 py-5 rounded-full transition-all hover:bg-white/10 text-lg tracking-wide">WhatsApp Us</a>
             </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI – 400 014</p>
+            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI 400014</p>
           </div>
         </div>
       </section>

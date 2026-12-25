@@ -235,7 +235,7 @@ export default function BackPainSportsMassageMumbaiPage() {
                 Not a Spa. A <span className="text-[#513394] dark:text-[#8B5CF6]">Clinical Sports Clinic</span> in Dadar East.
               </h2>
               <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed max-w-3xl mx-auto">
-                R3BOOT is at Palai Plaza, Swami Gyan Jivandas Marg, Dadar East, 5 minutes from Dadar Central Line station.
+                R3BOOT is at Palai Plaza, Swami Gyanjivandas Road, Dadar East, 5 minutes from Dadar Central Line station.
                 Unlike relaxation spas in Mumbai, every session begins with assessment: what muscle group is tight, what movement
                 pattern is loading the spine wrong, what needs to change. Clients come from Parel, Matunga, Lower Parel, Worli,
                 Sion, and Bandra for clinical sports massage done right.
@@ -247,8 +247,8 @@ export default function BackPainSportsMassageMumbaiPage() {
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">ADDRESS</p>
                   <p className="text-white font-bold leading-relaxed">
                     Palai Plaza, 203<br />
-                    Swami Gyan Jivandas Marg<br />
-                    Dadar East, Mumbai – 400 014
+                    Swami Gyanjivandas Road<br />
+                    Dadar East, Mumbai 400014
                   </p>
                 </div>
                 <div>

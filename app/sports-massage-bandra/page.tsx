@@ -137,7 +137,7 @@ export default function SportsMassageBandraPage() {
                 </div>
                 <div className="border-t border-white/10 pt-6 mb-8">
                   <p className="text-xs font-black tracking-[0.25em] text-white/40 uppercase mb-3">ADDRESS</p>
-                  <p className="text-white/80 font-medium text-sm leading-relaxed">Palai Plaza, 203<br />Swami Gyan Jivandas Marg<br />Dadar East – 400 014</p>
+                  <p className="text-white/80 font-medium text-sm leading-relaxed">Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East 400014</p>
                 </div>
                 <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">
                   Call to Book
@@ -173,7 +173,7 @@ export default function SportsMassageBandraPage() {
                 WhatsApp Us
               </a>
             </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI – 400 014</p>
+            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI 400014</p>
           </div>
         </div>
       </section>

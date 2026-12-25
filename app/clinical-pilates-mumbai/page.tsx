@@ -621,7 +621,7 @@ export default function ClinicalPilatesMumbaiPage() {
                 WhatsApp Us
               </a>
             </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI, 400 014</p>
+            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI, 400014</p>
           </div>
         </div>
       </section>

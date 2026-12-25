@@ -7,7 +7,7 @@ export const aquaTherapyAndheriFaqs = [
   {
     question: 'How do I get from Andheri to R3BOOT for aqua therapy?',
     answer:
-      'By train: Andheri station to Dadar on the Western line is approximately 20 to 25 minutes. R3BOOT is a short auto or cab ride from Dadar station. By road: Andheri to Dadar East via the Western Express Highway is approximately 30 to 35 minutes outside of peak traffic. R3BOOT is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East.',
+      'By train: Andheri station to Dadar on the Western line is approximately 20 to 25 minutes. R3BOOT is a short auto or cab ride from Dadar station. By road: Andheri to Dadar East via the Western Express Highway is approximately 30 to 35 minutes outside of peak traffic. R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East.',
   },
   {
     question: 'Is the trip from Andheri to Dadar worth it for aqua therapy?',

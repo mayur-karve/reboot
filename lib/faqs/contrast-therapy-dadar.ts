@@ -2,7 +2,7 @@ export const contrastTherapyDadarFaqs = [
   {
     question: 'Is contrast therapy available in Dadar?',
     answer:
-      'Yes. R3BOOT is located in Dadar East at Palai Plaza, 203, Swami Gyan Jivandas Marg, Mumbai\'s physio-supervised contrast therapy centre. Sessions alternate infrared sauna (70°C) and supervised ice bath (6–8°C) in a structured Day or Night Cycle protocol. Call +91 97023 68612 to book.',
+      'Yes. R3BOOT is located in Dadar East at Palai Plaza, 203, Swami Gyanjivandas Road, Mumbai\'s physio-supervised contrast therapy centre. Sessions alternate infrared sauna (70°C) and supervised ice bath (6–8°C) in a structured Day or Night Cycle protocol. Call +91 97023 68612 to book.',
   },
   {
     question: 'How do I book contrast therapy near Dadar station?',

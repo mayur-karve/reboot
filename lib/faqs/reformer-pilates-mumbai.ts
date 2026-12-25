@@ -27,7 +27,7 @@ export const reformerPilatesMumbaiFaqs = [
   {
     question: 'Where can I do reformer Pilates in Mumbai at R3BOOT?',
     answer:
-      'Reformer Pilates is at Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Parel, Andheri, and South Mumbai.',
+      'Reformer Pilates is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Parel, Andheri, and South Mumbai.',
   },
   {
     question: 'How do I book a reformer Pilates session at R3BOOT?',

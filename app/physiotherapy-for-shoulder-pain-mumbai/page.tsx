@@ -781,7 +781,7 @@ export default function PhysiotherapyShoulderPainMumbaiPage() {
               frozen shoulder, or gym overload.
             </p>
             <p className="text-white/40 mb-8 sm:mb-12 text-sm font-bold tracking-widest">
-              203, Palai Plaza, Dadar East, Mumbai 400014
+              Palai Plaza, 203, Dadar East, Mumbai 400014
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
               <a

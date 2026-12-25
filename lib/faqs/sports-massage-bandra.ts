@@ -22,6 +22,6 @@ export const sportsMassageBandraFaqs = [
   {
     question: 'How do I book sports massage at R3BOOT coming from Bandra?',
     answer:
-      'Call +91 97023 68612 or WhatsApp us. Address: Palai Plaza, 203, Swami Gyan Jivandas Marg, Dadar East, Mumbai – 400 014.',
+      'Call +91 97023 68612 or WhatsApp us. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
   },
 ]

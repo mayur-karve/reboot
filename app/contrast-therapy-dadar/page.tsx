@@ -46,7 +46,7 @@ const heroSlides = [
 ]
 
 const localPoints = [
-  { title: 'Minutes from Dadar station', body: 'On Swami Gyan Jivandas Marg, a short walk or auto ride from both Central and Western lines.' },
+  { title: 'Minutes from Dadar station', body: 'On Swami Gyanjivandas Road, a short walk or auto ride from both Central and Western lines.' },
   { title: 'Physio-supervised, always', body: 'Health intake and breathing guidance before every ice bath, not a self-serve cold dip.' },
   { title: 'Day or Night Cycle', body: 'Ends cold for energy, or ends hot for deep recovery and sleep, your physiotherapist decides.' },
   { title: 'Stack with other services', body: 'Combine with sports massage or physiotherapy in one visit, same building.' },
@@ -102,7 +102,7 @@ export default function ContrastTherapyDadarPage() {
             Contrast Therapy<br />in <span className="text-[#A78BFA]">Dadar, Mumbai</span>
           </h1>
           <p className="text-[17px] text-white/55 max-w-lg leading-relaxed mb-8">
-            R3BOOT sits on Swami Gyan Jivandas Marg, minutes from Dadar station. Infrared sauna, supervised ice bath, physio-led recovery on your doorstep.
+            R3BOOT sits on Swami Gyanjivandas Road, minutes from Dadar station. Infrared sauna, supervised ice bath, physio-led recovery on your doorstep.
           </p>
           <div className="flex items-center gap-4">
             <a
@@ -138,7 +138,7 @@ export default function ContrastTherapyDadarPage() {
             <span className="text-[#513394] dark:text-[#A78BFA]">Dadar</span>
           </h2>
           <p className="text-base text-gray-500 dark:text-gray-400 leading-relaxed mb-6">
-            R3BOOT sits on Swami Gyan Jivandas Marg, minutes from Dadar station. Infrared sauna, supervised ice bath, physio-led recovery on your doorstep.
+            R3BOOT sits on Swami Gyanjivandas Road, minutes from Dadar station. Infrared sauna, supervised ice bath, physio-led recovery on your doorstep.
           </p>
         </div>
       </section>
@@ -157,7 +157,7 @@ export default function ContrastTherapyDadarPage() {
                 <span className="text-[#7B5FCA]">recovery centre.</span>
               </h2>
               <p className="text-white/45 text-base leading-relaxed mb-4">
-                R3BOOT sits on Swami Gyan Jivandas Marg in Dadar East, minutes from Dadar station on both Central and Western lines. If you live or train in Dadar, Shivaji Park, Matunga, or Parel, contrast therapy is not a cross-city trip. It is local.
+                R3BOOT sits on Swami Gyanjivandas Road in Dadar East, minutes from Dadar station on both Central and Western lines. If you live or train in Dadar, Shivaji Park, Matunga, or Parel, contrast therapy is not a cross-city trip. It is local.
               </p>
               <p className="text-white/45 text-base leading-relaxed">
                 Sessions alternate infrared sauna and supervised ice bath. Your physiotherapist selects a Day Cycle (ends cold, energises) or Night Cycle (ends hot, deep recovery and sleep) based on your schedule, runs a health intake, and teaches breathing before cold immersion.
@@ -181,7 +181,7 @@ export default function ContrastTherapyDadarPage() {
               <div className="rounded-3xl border border-white/[0.08] bg-[#16161e] p-8">
                 <h3 className="text-white font-black text-lg mb-6 tracking-wide">DADAR LOCATION</h3>
                 <p className="text-white/70 text-sm mb-2 leading-relaxed">
-                  Palai Plaza, 203<br />Swami Gyan Jivandas Marg<br />Dadar East, Mumbai 400014
+                  Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East, Mumbai 400014
                 </p>
                 <p className="text-white/40 text-sm mb-8">Near Dadar station · Parking available</p>
                 <div className="flex flex-col gap-3">
@@ -249,7 +249,7 @@ export default function ContrastTherapyDadarPage() {
             <span className="text-white/45">Dadar</span>
           </h2>
           <p className="text-lg text-white/65 mb-10 max-w-xl mx-auto leading-relaxed">
-            Palai Plaza, Swami Gyan Jivandas Marg. Open Monday to Saturday. A short walk from Dadar station.
+            Palai Plaza, Swami Gyanjivandas Road. Open Monday to Saturday. A short walk from Dadar station.
           </p>
           <div className="flex flex-row gap-4 justify-center">
             <a

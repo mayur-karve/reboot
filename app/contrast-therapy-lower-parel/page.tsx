@@ -97,7 +97,7 @@ export default function ContrastTherapyLowerParelPage() {
               <div className="bg-[#1A1A1A] p-10 rounded-[3rem] text-white shadow-2xl">
                 <h3 className="text-xl font-black mb-3">FROM LOWER PAREL</h3>
                 <p className="text-white/70 text-sm mb-6">10–15 min by road · 15–20 min from BKC</p>
-                <p className="text-white/80 text-sm mb-8 leading-relaxed">Palai Plaza, 203<br />Swami Gyan Jivandas Marg<br />Dadar East – 400 014</p>
+                <p className="text-white/80 text-sm mb-8 leading-relaxed">Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East 400014</p>
                 <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl mb-3">Call to Book</a>
                 <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl">WhatsApp Us</a>
               </div>
