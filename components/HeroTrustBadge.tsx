@@ -198,7 +198,7 @@ export const googleReviewsBadge: TrustBadgeItem = {
   icon: 'google',
   value: '5.0',
   label: 'Google Reviews',
-  description: '500+ Happy Clients',
+  description: '1,000+ Patients Treated',
   stars: true,
 }
 
