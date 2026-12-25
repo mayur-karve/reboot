@@ -1,12 +1,13 @@
 'use client'
 
-import Image from 'next/image'
+import { ReviewAvatar } from '@/components/ReviewAvatar'
 
 export type Testimonial = {
   name: string
   meta: string
   ago: string
-  avatar: string
+  /** Only the reviewer\'s own photo. Leave out when you do not have it. */
+  avatar?: string
   quote: string
   rating?: number
 }
@@ -55,12 +56,7 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
 
       <div className="flex items-center gap-3 mb-3">
         <div className="relative w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-          {testimonial.avatar.endsWith('.svg') ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={testimonial.avatar} alt={testimonial.name} className="h-full w-full object-cover" />
-          ) : (
-            <Image src={testimonial.avatar} alt={testimonial.name} fill className="object-cover" />
-          )}
+          <ReviewAvatar name={testimonial.name} src={testimonial.avatar} />
         </div>
         <div>
           <p className="text-white font-bold text-[15px] leading-tight">{testimonial.name}</p>

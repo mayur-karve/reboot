@@ -43,6 +43,14 @@ const coaches: Coach[] = [
     description: "4+ years of clinical experience in sports and orthopedic rehabilitation. Certified in Dry Needling and Aquatic Rehabilitation, she designs personalized plans for efficient recovery."
   },
   {
+    id: "rutvi",
+    name: "Rutvi Shah",
+    role: "Physiotherapist",
+    specialty: "Physiotherapy",
+    imageSrc: "/images/trainer2/Trainers/Rutvi Shah.webp",
+    description: "Physiotherapist at R3BOOT, delivering assessment-led, one-to-one physiotherapy."
+  },
+  {
     id: "diyan",
     name: "Diyan Kubadia",
     role: "Performance Lead",

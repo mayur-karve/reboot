@@ -103,12 +103,23 @@ export default function HomeCopyNavbar() {
 
           {/* Center: logo */}
           <Link href="/" className="flex items-center justify-center">
+            {/* CSS picks the logo, not JS, so it is always right for the theme. */}
+            {shouldBeSolid && (
+              <Image
+                src="/images/r3boot-logo-black.png"
+                alt="R3BOOT Logo"
+                width={406}
+                height={132}
+                className="h-[44px] w-auto -my-[5px] dark:hidden"
+                priority
+              />
+            )}
             <Image
-              src={shouldBeSolid ? '/images/r3boot-logo-navbar-v2.png' : '/images/r3boot-logo-white-purple.png'}
+              src="/images/r3boot-logo-white-purple.png"
               alt="R3BOOT Logo"
               width={160}
               height={52}
-              className={`h-[34px] w-auto transition-all duration-300 ${shouldBeSolid && theme === 'light' ? 'brightness-0' : ''}`}
+              className={`h-[34px] w-auto ${shouldBeSolid ? 'hidden dark:block' : ''}`}
               priority
             />
           </Link>

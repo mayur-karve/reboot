@@ -1,105 +1,12 @@
 'use client'
 
-import Image from 'next/image'
+import { ReviewAvatar } from '@/components/ReviewAvatar'
+import { reviews } from '@/lib/reviews'
 import { motion } from 'framer-motion'
 import { TestimonialsCarousel, type Testimonial } from './TestimonialsCarousel'
 import { Reveal, easeOut } from '@/components/motion/Reveal'
 
-export const googleReviews: Testimonial[] = [
-  {
-    name: 'Vishal Kadam',
-    meta: 'Local Guide · 10 reviews',
-    ago: '3 days ago',
-    avatar: '/images/Customer_Review/Vishal Kadam.svg',
-    rating: 5,
-    quote:
-      'An outstanding recovery center with a compassionate and knowledgeable team. The staff genuinely cares about every individual, and the supportive environment makes a real difference. Highly recommend R3boot | Integrated Recovery Center to anyone looking for quality recovery services',
-  },
-  {
-    name: 'Chirag Kenia',
-    meta: 'Local Guide · 39 reviews',
-    ago: '5 days ago',
-    avatar: '/images/Customer_Review/Chirag Kenia.svg',
-    rating: 5,
-    quote:
-      'R3boot, thank you so much the session was very good. Thanks for arranging staff with experience relevant to the requirment and not just a masseuse. Amazing facilities and good care for cleanness and hygiene.',
-  },
-  {
-    name: 'Yogesh Bhatte',
-    meta: 'Local Guide · 20 reviews',
-    ago: '1 week ago',
-    avatar: '/images/Customer_Review/Yogesh Bhatte.svg',
-    rating: 5,
-    quote:
-      'R3boot offers an outstanding wellness experience. The Pilates sessions are expertly guided, and the contrast therapy is a fantastic addition for recovery and relaxation. The studio is clean, modern, and welcoming, with a team that genuinely cares about your wellbeing. I always leave feeling stronger, refreshed, and re-energized. Highly recommend!',
-  },
-  {
-    name: 'Sonia Chhoda',
-    meta: 'Local Guide · 53 reviews',
-    ago: '1 week ago',
-    avatar: '/images/Customer_Review/Sonia Chhoda.svg',
-    rating: 4,
-    quote:
-      'Got the sports massage done .. very happy with the masseuse and with the overall experience - dry cupping and oil massage. The center is very clean and neat too. Looking forward to try the other therapies here.',
-  },
-  {
-    name: 'Hemant Kadam',
-    meta: 'Local Guide · 6 reviews',
-    ago: '3 weeks ago',
-    avatar: '/images/Customer_Review/Hemant Kadam.svg',
-    rating: 5,
-    quote:
-      "I had an appointment at R3boot for a sports massage, and the experience exceeded my expectations. The therapist was extremely knowledgeable and skilled. Before starting, he took the time to assess my condition and understand where I was experiencing tightness and discomfort. Based on his assessment, he recommended adding cupping therapy to the session. It turned out to be one of the best decisions—I felt a noticeable difference in my muscle tightness, mobility, and overall recovery afterward. What I appreciated most was that the recommendation felt personalized rather than routine. The therapist clearly knew what he was doing and explained everything along the way. If you're looking for a place that genuinely focuses on recovery and has highly skilled therapists, I would 100% recommend R3boot. I'll definitely be coming back for future recovery sessions!",
-  },
-  {
-    name: 'Chandrakant Chande',
-    meta: 'Local Guide · 24 reviews',
-    ago: '2 months ago',
-    avatar: '/images/Customer_Review/Namrata Doshi.png',
-    rating: 5,
-    quote: 'Reboot team was wonderful. Navigated me through the entire contrast therapy experience with great insights. My body also feels lighter and better. Would definitely recommend this place for someone looking for good recovery.',
-  },
-  {
-    name: 'Dharmesh Thakkar',
-    meta: 'Google User · 8 reviews',
-    ago: '3 months ago',
-    avatar: '/images/Customer_Review/Sonal Malik.png',
-    rating: 5,
-    quote: 'The deep tissue massage, cupping therapy, and ice water treatment helped relieve my body stiffness tremendously, while the sauna session left me feeling completely rejuvenated. Professional and well-equipped.',
-  },
-  {
-    name: 'Namrata Doshi',
-    meta: 'Local Guide · 12 reviews',
-    ago: '1 month ago',
-    avatar: '/images/Customer_Review/Namrata Doshi.png',
-    rating: 5,
-    quote: 'The team is highly professional, knowledgeable, and genuinely caring. From the initial assessment to the recovery plan, everything was clearly explained and tailored to my needs. Highly recommend R3BOOT.',
-  },
-  {
-    name: 'Sonal Malik',
-    meta: 'Google User · 6 reviews',
-    ago: '4 months ago',
-    avatar: '/images/Customer_Review/Sonal Malik.png',
-    rating: 5,
-    quote: 'The Pilates sessions were highly personalized, with clear focus on alignment and core strength. I have already noticed better posture and reduced stiffness. Highly recommend for anyone serious about long-term physical wellness.',
-  },
-  {
-    name: 'JugalKishore Shah',
-    meta: 'Google User · 3 reviews',
-    ago: '5 months ago',
-    avatar: '/images/Customer_Review/JugalKishore Shah.png',
-    rating: 5,
-    quote: 'Excellent idea brought into reality. People will love to take benefit of it. Very professionally done. Keep it up and maintain high standard of services.',
-  },
-  {
-    name: 'Arjun',
-    meta: 'Google User · 5 reviews',
-    ago: '1 month ago',
-    avatar: '/images/Customer_Review/Arjun.png',
-    rating: 5,
-    quote: 'Wonderful experience. It is one of those places you actually wait to visit again because the first time was so amazing. Highly recommended!',
-  },
-]
+export const googleReviews: Testimonial[] = reviews.aqua
 
 function GoogleLogo({ className }: { className?: string }) {
   return (
@@ -143,12 +50,7 @@ function MobileReviewCard({ review }: { review: Testimonial }) {
 
       <div className="flex items-center gap-3 mb-3">
         <div className="relative w-11 h-11 rounded-full overflow-hidden flex-shrink-0">
-          {review.avatar.endsWith('.svg') ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={review.avatar} alt={review.name} className="h-full w-full object-cover" />
-          ) : (
-            <Image src={review.avatar} alt={review.name} fill className="object-cover" />
-          )}
+          <ReviewAvatar name={review.name} src={review.avatar} />
         </div>
         <div>
           <p className="text-white font-bold text-[15px] leading-tight">{review.name}</p>

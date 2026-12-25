@@ -1,12 +1,13 @@
 "use client";
 
-import Image from "next/image";
+import { ReviewAvatar } from '@/components/ReviewAvatar'
 import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 
 type Testimonial = {
   name: string;
-  avatar: string;
+  /** Only the reviewer\'s own photo. Leave out when you do not have it. */
+  avatar?: string;
   quote: string;
 };
 
@@ -23,8 +24,7 @@ const ALL_REVIEWS: Testimonial[] = [
   },
   {
     name: "Chandrakant Chande",
-    avatar: "/images/Customer_Review/Namrata Doshi.png",
-    quote: "Reboot team was wonderful. Navigated me through the entire contrast therapy experience with great insights. My body also feels lighter and better. Would definately recommend this place for someone looking for a good recovery and rehabilitation place. Team and entire set up is fantastic. Our entire set up is fantastic."
+    quote: "Reboot team was wonderful. Navigated me through the entire contrast therapy experience with great insights. My body also feels lighter and better. Would definately recommend this place for someone looking for a good recovery and rehabilitation place. Team and entire set up is fantastic."
   },
   {
     name: "JugalKishore Shah",
@@ -33,7 +33,6 @@ const ALL_REVIEWS: Testimonial[] = [
   },
   {
     name: "Dharmesh Thakkar",
-    avatar: "/images/Customer_Review/Sonal Malik.png",
     quote: "I had an amazing experience at R3boot. The deep tissue massage, cupping therapy, and ice water treatment helped relieve my body stiffness tremendously, while the red sauna session left me feeling completely rejuvenated. The facility is spotless, well-equipped, and thoughtfully designed for total recovery. The team is professional, courteous, and clearly knows their craft."
   },
   {
@@ -73,13 +72,9 @@ function Row({ items, direction }: { items: Testimonial[]; direction: "left" | "
           >
             <blockquote className="text-gray-700 dark:text-gray-300 text-[13px] sm:text-[14px] leading-relaxed line-clamp-6 italic">&quot;{t.quote}&quot;</blockquote>
             <figcaption className="mt-4 flex items-center gap-3">
-              <Image
-                src={t.avatar}
-                alt={t.name}
-                width={40}
-                height={40}
-                className="h-10 w-10 rounded-full object-cover border border-gray-100 dark:border-white/10"
-              />
+              <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-gray-100 dark:border-white/10">
+                <ReviewAvatar name={t.name} src={t.avatar} />
+              </div>
               <div>
                 <div className="text-sm font-semibold text-gray-900 dark:text-white">{t.name}</div>
                 <div className="flex gap-0.5 text-yellow-400 mt-0.5">

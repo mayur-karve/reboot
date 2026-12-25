@@ -1,9 +1,10 @@
+import { REVIEW_TOTAL_LABEL } from '@/lib/reviews'
 import Image from 'next/image'
 
 const AVATARS = [
-  { src: '/images/Customer_Review/Namrata Doshi.png', alt: 'Namrata' },
-  { src: '/images/Customer_Review/Sonal Malik.png', alt: 'Sonal' },
-  { src: '/images/Customer_Review/JugalKishore Shah.png', alt: 'Jugal' },
+  { src: '/images/Customer_Review/Namrata Doshi.png', alt: 'Namrata Doshi, R3BOOT client' },
+  { src: '/images/Customer_Review/Sonal Malik.png', alt: 'Sonal Malik, R3BOOT client' },
+  { src: '/images/Customer_Review/JugalKishore Shah.png', alt: 'JugalKishore Shah, R3BOOT client' },
 ] as const
 
 const STAR_PATH =
@@ -28,14 +29,14 @@ export function HeroReviewProof({ quote, author, onDark = false, className = '' 
   return (
     <figure className={`max-w-[520px] ${className}`}>
       <div className="flex items-center gap-3.5">
-        <div className="flex items-center shrink-0" aria-hidden>
+        <div className="flex items-center shrink-0">
           {AVATARS.map((av, i) => (
             <div
               key={av.alt}
               className={`relative w-9 h-9 rounded-full border-2 ${ring} overflow-hidden shrink-0 ${i > 0 ? '-ml-2.5' : ''}`}
               style={{ zIndex: 3 - i }}
             >
-              <Image src={av.src} alt="" fill sizes="36px" className="object-cover" />
+              <Image src={av.src} alt={av.alt} fill sizes="36px" className="object-cover" />
             </div>
           ))}
         </div>
@@ -52,9 +53,9 @@ export function HeroReviewProof({ quote, author, onDark = false, className = '' 
           </div>
           <div className={`flex items-center gap-1.5 text-[12px] ${muted}`}>
             <span className="relative w-3.5 h-3.5 shrink-0">
-              <Image src="/images/GOOGLE_LOGO.webp" alt="" fill sizes="14px" className="object-contain" />
+              <Image src="/images/GOOGLE_LOGO.webp" alt="Google logo" fill sizes="14px" className="object-contain" />
             </span>
-            <span>Rated 5.0 on Google by 500+ patients</span>
+            <span>Rated 5.0 on Google from {REVIEW_TOTAL_LABEL} reviews</span>
           </div>
         </div>
       </div>

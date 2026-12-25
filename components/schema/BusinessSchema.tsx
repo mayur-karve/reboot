@@ -1,3 +1,4 @@
+import { REVIEW_COUNTS } from '@/lib/reviews'
 import { DADAR_ALTERNATE_NAMES } from '@/lib/brand'
 
 const SITE_URL = 'https://www.r3boot.in'
@@ -60,7 +61,7 @@ export default function BusinessSchema() {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '5.0',
-      reviewCount: '80',
+      reviewCount: String(REVIEW_COUNTS.dadar),
       bestRating: '5',
       worstRating: '1',
     },

@@ -14,12 +14,18 @@ Physiotherapy facts: 45-minute sessions, ₹2,000 per session. The first session
 
 ## Condition Pages
 
-- [Physiotherapy for Back Pain](https://www.r3boot.in/services/physiotherapy/back-pain): Lower back pain, sciatica, slipped disc, upper back pain. Causes, warning signs, first visit, typical session ranges.
+- [Physiotherapy for Back Pain](https://www.r3boot.in/services/physiotherapy/back-pain): Lower back pain, slipped disc, upper back pain. Causes, warning signs, first visit, typical session ranges.
+- [Sciatica Treatment](https://www.r3boot.in/services/physiotherapy/sciatica): Leg pain, tingling or numbness from the back. Disc, stenosis, deep buttock causes, nerve testing, red flags, typical recovery of 6 to 12 weeks.
 - [Physiotherapy for Neck Pain](https://www.r3boot.in/services/physiotherapy/neck-pain): Desk neck, cervical spondylosis, arm tingling (cervical radiculopathy), neck headaches, whiplash.
 - [Physiotherapy for Knee Pain](https://www.r3boot.in/services/physiotherapy/knee-pain): Runner's knee, knee osteoarthritis, ligament sprains including ACL, meniscus and tendon pain.
 - [Physiotherapy for Shoulder Pain](https://www.r3boot.in/services/physiotherapy/shoulder-pain): Frozen shoulder, rotator cuff pain and tears, shoulder impingement.
 - [Sports Injury Physiotherapy](https://www.r3boot.in/services/physiotherapy/sports-injuries): Sprains, strains, pulled hamstrings, overuse injuries and return-to-sport testing.
 - [Post-Surgery Physiotherapy](https://www.r3boot.in/services/physiotherapy/post-surgery): Rehab after ACL reconstruction, knee and hip replacement, spine and shoulder surgery, following the surgeon's protocol.
+- [Heel Pain and Plantar Fasciitis](https://www.r3boot.in/services/physiotherapy/heel-pain): Plantar fasciitis, Achilles tendon pain, heel fat pad pain. Loading-based treatment, red flags, typical recovery.
+- [Wrist and Thumb Pain](https://www.r3boot.in/services/physiotherapy/wrist-pain): De Quervain's tenosynovitis, carpal tunnel syndrome, thumb base arthritis, typing and phone strain.
+- [Tennis Elbow](https://www.r3boot.in/services/physiotherapy/tennis-elbow): Outer elbow pain from gripping, racket sports, gym and desk work. Also golfer's elbow.
+- [Dry Needling](https://www.r3boot.in/services/physiotherapy/dry-needling): Dry needling by a certified physiotherapist, always as part of a physiotherapy session. Not charged separately.
+- [IT Band Syndrome](https://www.r3boot.in/services/physiotherapy/it-band-syndrome): Outer knee pain in runners, cyclists and trekkers. Hip strength, cadence and load plan instead of rest, foam rolling explained, typical recovery of 4 to 8 weeks.
 - [Aqua Therapy for Knee Pain](https://www.r3boot.in/aqua-therapy-for-knee-pain-mumbai): Aqua treadmill treatment for knee osteoarthritis, ACL recovery and joint pain.
 
 ## Recovery and Other Services
@@ -28,6 +34,8 @@ Physiotherapy facts: 45-minute sessions, ₹2,000 per session. The first session
 - [Ice Bath Mumbai](https://www.r3boot.in/ice-bath-mumbai): Supervised cold immersion for muscle recovery.
 - [Aqua Therapy Mumbai](https://www.r3boot.in/services/aqua-therapy): Aqua treadmill rehabilitation for knee pain, arthritis and post-surgical recovery.
 - [Sports Massage Mumbai](https://www.r3boot.in/services/sports-massage): Performance-driven sports massage for athletes.
+- [Cupping Therapy Mumbai](https://www.r3boot.in/services/sports-massage/cupping-therapy): Dry cupping (static and moving) inside a 60-minute sports massage at Dadar East. Not Hijama: no cuts, no blood. No separate fee.
+- [Deep Tissue Massage Mumbai](https://www.r3boot.in/services/sports-massage/deep-tissue-massage): Assessment-first deep tissue massage for desk, commute and chronic neck, upper back and lower back tightness at Dadar East. Clinic, not a spa.
 - [Pilates Mumbai](https://www.r3boot.in/services/clinical-pilates): Physiotherapy-led Pilates for rehabilitation and core strength. Group classes at Dadar are ₹1,200 a session, up to four people, led by a certified Pilates instructor. A group trial is ₹700. One-to-one sessions are ₹2,000.
 
 ## Practitioners

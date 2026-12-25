@@ -402,7 +402,7 @@ export default function PhysiotherapyMumbaiPage() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
               {[
                 {
                   name: 'Dr. Hiral Parikh',
@@ -416,14 +416,24 @@ export default function PhysiotherapyMumbaiPage() {
                   experience: '4+ years clinical experience',
                   specialties: ['Dry needling', 'Aquatic rehabilitation', 'Sports injury rehab', 'Women\'s health physiotherapy'],
                 },
+                {
+                  name: 'Rutvi Shah',
+                  credentials: 'Physiotherapist',
+                  experience: '',
+                  specialties: ['Assessment-led physiotherapy', 'One-to-one sessions'],
+                },
               ].map((doc, idx) => (
                 <div key={idx} className="bg-white dark:bg-white/5 p-6 sm:p-8 md:p-10 rounded-[2.5rem] border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-xl transition-all duration-500 group">
                   <div className="w-14 h-14 rounded-2xl bg-[#513394]/10 dark:bg-[#8B5CF6]/20 flex items-center justify-center text-[#513394] dark:text-[#A78BFA] font-black mb-6 group-hover:bg-[#513394] group-hover:text-white transition-all text-xl">
-                    {idx === 0 ? 'HP' : 'VR'}
+                    {['HP', 'VR', 'RS'][idx]}
                   </div>
                   <h3 className="text-xl sm:text-2xl font-black text-gray-900 dark:text-white mb-1">{doc.name}</h3>
                   <p className="text-[#513394] dark:text-[#A78BFA] font-bold text-sm mb-1">{doc.credentials}</p>
-                  <p className="text-gray-500 dark:text-gray-400 text-sm mb-5">{doc.experience}</p>
+                  {doc.experience ? (
+                    <p className="text-gray-500 dark:text-gray-400 text-sm mb-5">{doc.experience}</p>
+                  ) : (
+                    <div className="mb-5" />
+                  )}
                   <ul className="space-y-2">
                     {doc.specialties.map((s, i) => (
                       <li key={i} className="flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400">

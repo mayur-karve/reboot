@@ -247,7 +247,7 @@ export default function Hero() {
                 <span className="text-white font-bold text-sm ml-1">5.0</span>
               </div>
               <span className="text-white/60 text-xs font-medium mt-0.5 group-hover:text-white/80 transition-colors">
-                150+ Google Reviews
+                240+ Google Reviews
               </span>
             </div>
           </motion.a>

@@ -3,7 +3,15 @@
 import { useState } from 'react'
 import Image from 'next/image'
 
-export type PainPoint = { title: string; description: string; image: string }
+export type PainPoint = {
+  title: string
+  description: string
+  image: string
+  /** Falls back to the title. */
+  alt?: string
+  /** 4:5 illustration: shown uncropped on mobile instead of 16:9. */
+  portrait?: boolean
+}
 
 const POINTS: PainPoint[] = [
   {
@@ -81,7 +89,7 @@ export function PainPointsSection({
                 >
                   <Image
                     src={pt.image}
-                    alt={pt.title}
+                    alt={pt.alt ?? pt.title}
                     fill
                     className="object-cover object-center"
                     sizes="(max-width: 1280px) 42vw, 560px"
@@ -90,33 +98,40 @@ export function PainPointsSection({
                 </div>
               ))}
 
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/35 pointer-events-none" />
-              <div className="absolute inset-0 bg-gradient-to-r from-black/25 to-transparent pointer-events-none" />
+              {/* Portrait illustrations stay clear: the accordion already shows the same text. */}
+              {!points[active].portrait && (
+                <>
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/35 pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-black/25 to-transparent pointer-events-none" />
+                </>
+              )}
 
               <div className="absolute top-5 left-5 z-10 flex items-center gap-1.5 bg-black/50 backdrop-blur-sm border border-white/[0.12] rounded-full px-3.5 py-1.5">
                 <span className="text-[#A78BFA] font-black text-[14px] leading-none">{pad(active + 1)}</span>
                 <span className="text-white/35 text-[13px] font-medium leading-none">/ {pad(points.length)}</span>
               </div>
 
-              <div className="absolute bottom-0 left-0 right-0 z-10 p-8">
-                <h3 className="text-white font-black text-[1.75rem] xl:text-[2rem] leading-tight mb-2.5">
-                  {points[active].title}
-                </h3>
-                <p className="text-white/55 text-[15px] leading-relaxed mb-7">
-                  {points[active].description}
-                </p>
-                <div className="flex items-start gap-3">
-                  <div className="w-6 h-6 shrink-0 text-[#A78BFA] mt-[1px]">
-                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-white font-bold text-[13px] leading-snug">Treatment starts with why it hurts.</p>
-                    <p className="text-white/40 text-[13px]">Not just where it hurts.</p>
+              {!points[active].portrait && (
+                <div className="absolute bottom-0 left-0 right-0 z-10 p-8">
+                  <h3 className="text-white font-black text-[1.75rem] xl:text-[2rem] leading-tight mb-2.5">
+                    {points[active].title}
+                  </h3>
+                  <p className="text-white/55 text-[15px] leading-relaxed mb-7">
+                    {points[active].description}
+                  </p>
+                  <div className="flex items-start gap-3">
+                    <div className="w-6 h-6 shrink-0 text-[#A78BFA] mt-[1px]">
+                      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-white font-bold text-[13px] leading-snug">Treatment starts with why it hurts.</p>
+                      <p className="text-white/40 text-[13px]">Not just where it hurts.</p>
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
             </div>
 
             <div className="flex flex-col justify-center gap-3">
@@ -214,9 +229,9 @@ export function PainPointsSection({
               </div>
               {isActive && (
                 <div className="px-5 pb-5">
-                  <div className="relative rounded-xl overflow-hidden mb-4" style={{ aspectRatio: '16/9' }}>
-                    <Image src={pt.image} alt={pt.title} fill className="object-cover" sizes="90vw" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                  <div className="relative rounded-xl overflow-hidden mb-4" style={{ aspectRatio: pt.portrait ? '4/5' : '16/9' }}>
+                    <Image src={pt.image} alt={pt.alt ?? pt.title} fill className="object-cover" sizes="90vw" />
+                    {!pt.portrait && <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />}
                   </div>
                   <p className="text-gray-500 dark:text-white/50 text-[14px] leading-relaxed">{pt.description}</p>
                 </div>

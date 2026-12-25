@@ -52,14 +52,23 @@ export default function Navbar() {
         <div className="container mx-auto px-6 lg:px-8 transition-all duration-300 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className={`flex items-center transition-all duration-300 ${shouldBeSolid ? 'py-1.5' : 'py-3'}`}>
+            {/* CSS picks the logo, not JS, so it is always right for the theme. */}
+            {shouldBeSolid && (
+              <Image
+                src="/images/r3boot-logo-black.png"
+                alt="R3BOOT Logo"
+                width={406}
+                height={132}
+                className="h-12 w-auto dark:hidden"
+                priority
+              />
+            )}
             <Image
-              src={mounted && shouldBeSolid && resolvedTheme === 'light'
-                ? 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785934037/R3BOOT_WHITE_LOGO_g4qgbl.svg'
-                : '/images/REBOOT FINAL LOGO_1.png'}
+              src="/images/REBOOT FINAL LOGO_1.png"
               alt="R3BOOT Logo"
-              width={160}
-              height={50}
-              className={`h-12 w-auto transition-all duration-300 ${mounted && shouldBeSolid && resolvedTheme === 'light' ? 'brightness-0' : ''}`}
+              width={406}
+              height={132}
+              className={`h-12 w-auto ${shouldBeSolid ? 'hidden dark:block' : ''}`}
               priority
             />
           </Link>
@@ -209,7 +218,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between px-6 py-5">
             <Link href="/" onClick={() => setIsMobileMenuOpen(false)}>
               <Image
-                src="https://res.cloudinary.com/dj7bot2uc/image/upload/v1785934037/R3BOOT_WHITE_LOGO_g4qgbl.svg"
+                src="/images/REBOOT FINAL LOGO_1.png"
                 alt="R3BOOT Logo"
                 width={150}
                 height={49}

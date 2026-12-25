@@ -4,7 +4,12 @@ export const PHYSIO_CONDITIONS = [
   {
     href: '/services/physiotherapy/back-pain',
     label: 'Back Pain',
-    detail: 'Disc bulge, sciatica, desk-posture pain',
+    detail: 'Disc bulge, desk-posture pain, stiffness',
+  },
+  {
+    href: '/services/physiotherapy/sciatica',
+    label: 'Sciatica',
+    detail: 'Pain, tingling or numbness down the leg',
   },
   {
     href: '/services/physiotherapy/knee-pain',
@@ -30,6 +35,31 @@ export const PHYSIO_CONDITIONS = [
     href: '/services/physiotherapy/post-surgery',
     label: 'Post-Surgery Rehab',
     detail: 'ACL, knee and hip replacement recovery',
+  },
+  {
+    href: '/services/physiotherapy/heel-pain',
+    label: 'Heel Pain',
+    detail: 'Plantar fasciitis, Achilles pain',
+  },
+  {
+    href: '/services/physiotherapy/wrist-pain',
+    label: 'Wrist & Thumb Pain',
+    detail: "De Quervain's, carpal tunnel",
+  },
+  {
+    href: '/services/physiotherapy/tennis-elbow',
+    label: 'Tennis Elbow',
+    detail: "Outer elbow pain, golfer's elbow",
+  },
+  {
+    href: '/services/physiotherapy/dry-needling',
+    label: 'Dry Needling',
+    detail: 'For tight, painful muscles',
+  },
+  {
+    href: '/services/physiotherapy/it-band-syndrome',
+    label: 'IT Band Syndrome',
+    detail: 'Outer knee pain in runners and cyclists',
   },
 ] as const
 
