@@ -12,7 +12,7 @@ interface ServicePageProps {
 const metadataOverrides: Record<string, { title: string; description: string; canonical?: string }> = {
     'sports-massage': {
         title: 'Sports Massage Mumbai | Same-Day Booking | R3BOOT Dadar',
-        description: 'Deep tissue sports massage by physiotherapists in Dadar Mumbai. Pre-race, post-workout, and injury recovery. 45-min focused sessions. Walk-ins welcome. WhatsApp to book today.',
+        description: 'Deep tissue sports massage by physiotherapists in Dadar Mumbai. Pre-race, post-workout, and injury recovery. 60-min focused sessions. Walk-ins welcome. WhatsApp to book today.',
     },
     'physiotherapy': {
         title: 'Physiotherapy Mumbai | Sports Injuries, Back Pain & Rehab | R3BOOT Dadar',

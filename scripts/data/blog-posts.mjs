@@ -329,7 +329,7 @@ export const DRAFT_POSTS = [
             link: 'https://www.r3boot.in/sports-massage-mumbai',
           },
           {
-            t: ' or physiotherapy assessment if you are visibly altering your gait. Station-specific leg work: quads, glutes, calves in that order. Forty-five minutes is enough. If you cannot get in on Day 2, Day 3 is still effective.',
+            t: ' or physiotherapy assessment if you are visibly altering your gait. Station-specific leg work: quads, glutes, calves in that order. A focused 60-minute session is enough. If you cannot get in on Day 2, Day 3 is still effective.',
           },
         ],
       },
