@@ -23,7 +23,7 @@ const META: Record<string, { duration: string; forWho: string; popular?: boolean
   'clinical-pilates':          { duration: '45 - 60 min', forWho: 'Core · Posture · Strength' },
   'contrast-therapy':          { duration: '60 - 90 min', forWho: 'Athletes · Deep Recovery', popular: true },
   'aqua-therapy':              { duration: '45 min',      forWho: 'Joint Pain · Low Impact' },
-  'sports-massage':            { duration: '45 - 60 min', forWho: 'Muscle Tension · Athletes' },
+  'sports-massage':            { duration: '60 min', forWho: 'Muscle Tension · Athletes' },
   'mental-training':           { duration: '50 min',      forWho: 'Performance · Counselling' },
 }
 
@@ -361,7 +361,7 @@ export default function ServicesDemoPage() {
                   { name: 'Pilates',    best: 'Core, Posture, Prevention',    dur: '45 - 60 min', intensity: 'Low - Medium' },
                   { name: 'Contrast Therapy',    best: 'Recovery, Circulation',        dur: '60 - 90 min', intensity: 'Medium' },
                   { name: 'Aqua Therapy',        best: 'Joint Pain, Post Surgery',     dur: '45 min',      intensity: 'Low' },
-                  { name: 'Sports Massage',      best: 'Muscle Tension, Performance',  dur: '45 - 60 min', intensity: 'Medium - High' },
+                  { name: 'Sports Massage',      best: 'Muscle Tension, Performance',  dur: '60 min', intensity: 'Medium - High' },
                   { name: 'Mental Training',     best: 'Pressure, Anxiety, Focus',     dur: '50 min',      intensity: 'Low' },
                   { name: 'Sports Psychology',   best: 'Performance Anxiety, Goals',   dur: '50 min',      intensity: 'Low' },
                 ].map((row, i) => (

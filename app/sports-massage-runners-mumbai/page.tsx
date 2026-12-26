@@ -374,8 +374,8 @@ export default function SportsMassageRunnersMumbaiPage() {
                 <span className="text-[#513394] dark:text-[#8B5CF6]">Looks Like</span>
               </h2>
               <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed mb-10">
-                No two runners come in with the same pattern. Before we start, we ask. Sessions run 60 minutes standard,
-                90 minutes available for runners managing multiple sites or pre-event preparation.
+                No two runners come in with the same pattern. Before we start, we ask. Every session runs 60 minutes,
+                focused on the areas your assessment flags.
               </p>
               <div className="space-y-8">
                 {sessionSteps.map((step, idx) => (
@@ -664,7 +664,7 @@ export default function SportsMassageRunnersMumbaiPage() {
             </h2>
             <p className="text-xl text-white/70 mb-12 leading-relaxed font-medium max-w-3xl mx-auto">
               Sports massage sessions at R3BOOT are available Monday to Saturday, by appointment.
-              60-minute and 90-minute sessions available. First-time clients are welcome to ask questions before booking.
+              Every session is 60 minutes. First-time clients are welcome to ask questions before booking.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
               <a

@@ -17,7 +17,7 @@ export const sportsMassageLowerParelFaqs = [
   {
     question: 'What should I expect on my first sports massage visit from Lower Parel?',
     answer:
-      'Your therapist will spend 5–10 minutes assessing your training history, current complaints, and what areas need attention. Sessions are 45–60 minutes depending on the scope. Expect firm, specific work, not a relaxation massage. Post-session guidance on what was found and what to do next.',
+      'Your therapist will spend 5–10 minutes assessing your training history, current complaints, and what areas need attention. Sessions are 60 minutes. Expect firm, specific work, not a relaxation massage. Post-session guidance on what was found and what to do next.',
   },
   {
     question: 'How do I book and where is R3BOOT?',

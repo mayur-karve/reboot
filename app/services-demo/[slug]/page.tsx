@@ -24,7 +24,7 @@ const SESSION_META: Record<string, { duration: string; sessions: string }> = {
   'contrast-therapy':          { duration: '60 - 90 min', sessions: 'Single session or package' },
   'counselling-mental-training': { duration: '50 min',    sessions: '4 - 8 sessions typical' },
   'aqua-therapy':              { duration: '45 min',      sessions: '6 - 12 sessions typical' },
-  'sports-massage':            { duration: '45 - 60 min', sessions: 'Single session or package' },
+  'sports-massage':            { duration: '60 min', sessions: 'Single session or package' },
   'mental-training':           { duration: '50 min',      sessions: '4 - 8 sessions typical' },
 }
 
