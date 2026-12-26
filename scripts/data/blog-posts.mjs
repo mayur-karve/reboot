@@ -24,18 +24,18 @@ function faq(question, answer) {
 export const DRAFT_POSTS = [
   {
     baseId: 'hyrox-mumbai-2026-recovery-guide',
-    title: 'HYROX Mumbai 2026 Recovery Guide: What to Do Before and After Race Day',
+    title: 'HYROX Mumbai Recovery Guide: What to Do Before and After Race Day',
     metaDescription:
-      'HYROX Mumbai 2026 recovery plan for 17–20 Sep at Hall 6, NESCO. Race-week taper, hours 0–6, and days 1–4. Physio protocol from R3BOOT.',
+      'HYROX Mumbai recovery plan from the physios at R3BOOT. Race-week taper, hours 0–6, and days 1–4. Physio protocol from R3BOOT.',
     excerpt:
-      'Masters’ Union HYROX Mumbai runs 17–20 September 2026 at Hall 6, NESCO Goregaon East. You are four weeks out. Here is the physio protocol for the final week, race day, and the four days after.',
+      'Racing HYROX in Mumbai? Here is the physio protocol for the final four weeks, race week, race day, and the four days after.',
     author: AUTHORS.hiral,
     categories: [CATS.sportsMassage, CATS.physio, CATS.contrast],
     publishedAt: '2026-08-21T10:00:00.000Z',
     faqs: [
       faq(
-        'When is HYROX Mumbai 2026?',
-        'Masters’ Union HYROX Mumbai runs 17–20 September 2026 at Hall 6, NESCO Centre, Goregaon East. Racing starts Thursday 17 September. Check hyrox.com for current ticket availability and your wave time.'
+        'When is the next HYROX Mumbai?',
+        'The last HYROX Mumbai was in September 2026 at the NESCO Centre, Goregaon East. Check hyrox.com for the next Mumbai date, tickets and wave times.'
       ),
       faq(
         'How sore will I be after HYROX?',
@@ -51,11 +51,11 @@ export const DRAFT_POSTS = [
       ),
       faq(
         'Where can HYROX athletes recover in Mumbai?',
-        'R3BOOT runs physio-supervised contrast therapy and sports massage at Dadar East (Palai Plaza) and Lower Parel / Prabhadevi (Lodha Signet). Goregaon racers sit on the Western line, so Prabhadevi is often the simpler drop. Pre-book Day 2 sports massage and Day 2–3 Full Cycle now. WhatsApp +91 97023 68612.'
+        'R3BOOT runs physio-supervised contrast therapy and sports massage at Dadar East (Palai Plaza) and Lower Parel / Prabhadevi (Lodha Signet). Goregaon racers sit on the Western line, so Prabhadevi is often the simpler drop. Pre-book Day 2 sports massage and Day 2–3 Full Cycle once you know your wave date. WhatsApp +91 97023 68612.'
       ),
       faq(
         'When should I start my HYROX recovery protocol?',
-        'Four weeks out. That window is now for Mumbai 2026. Schedule station-specific sports massage every 10–14 days, take a first cold exposure before race week, and book your post-race Day 2 and Day 3 slots before the weekend fills.'
+        'Four weeks out. Schedule station-specific sports massage every 10–14 days, take a first cold exposure before race week, and book your post-race Day 2 and Day 3 slots before the weekend fills.'
       ),
       faq(
         'Is contrast therapy safe the day of HYROX?',
@@ -77,7 +77,7 @@ export const DRAFT_POSTS = [
     body: buildBody([
       {
         type: 'p',
-        text: 'Masters’ Union HYROX Mumbai 2026 runs 17 to 20 September at Hall 6, NESCO Centre, Goregaon East. Racing starts Thursday 17 September. If you are on the start list, you are in the four-week window now. Recovery is not something you improvise after you cannot walk downstairs on Monday morning. It is something you schedule in this build, execute in the hours after you finish, and follow for four days after.',
+        text: 'The last HYROX Mumbai was held in September 2026 at the NESCO Centre, Goregaon East. If you raced it, or you are training for the next one, the same recovery plan applies. Recovery is not something you improvise after you cannot walk downstairs on Monday morning. It is something you schedule in your build, execute in the hours after you finish, and follow for four days after.',
       },
       {
         type: 'p',
@@ -232,7 +232,7 @@ export const DRAFT_POSTS = [
       { type: 'h2', text: 'Race day: hours 0 to 6' },
       {
         type: 'p',
-        text: 'The decisions you make in the six hours after crossing the finish line determine most of your Day 2 and Day 3 soreness outcome. Check your wave time. Several Saturday and Sunday divisions finish after 18:00, including Doubles, Pro, and Relay waves through 20:10.',
+        text: 'The decisions you make in the six hours after crossing the finish line determine most of your Day 2 and Day 3 soreness outcome. Check your wave time. Some divisions finish in the evening, which changes what you should do next.',
       },
       {
         type: 'rich',
@@ -359,11 +359,11 @@ export const DRAFT_POSTS = [
       { type: 'h2', text: 'Mumbai humidity, not a hot race floor' },
       {
         type: 'p',
-        text: 'Hall 6 at NESCO is an indoor, air-conditioned exhibition hall. The race floor will not feel like outdoor September heat. That does not mean heat and humidity are irrelevant.',
+        text: 'The 2026 race was held at NESCO, in an indoor, air-conditioned exhibition hall. That race floor does not feel like outdoor Mumbai heat. That does not mean heat and humidity are irrelevant.',
       },
       {
         type: 'p',
-        text: 'You still train in Mumbai humidity in these four weeks, queue and warm up around the venue, and commute on the Western Express Highway in late-monsoon weather. Those hours add fluid loss and delay how fast you get food, sleep, and a clinic slot. Rain can slow the Goregaon-to-Dadar or Goregaon-to-Prabhadevi trip, which is another reason to pre-book Day 2 and Day 3 rather than hoping for a walk-in.',
+        text: 'You still train in Mumbai humidity in the final four weeks, queue and warm up around the venue, and commute on the Western Express Highway. A September race adds late-monsoon weather. Those hours add fluid loss and delay how fast you get food, sleep, and a clinic slot. Rain can slow the Goregaon-to-Dadar or Goregaon-to-Prabhadevi trip, which is another reason to pre-book Day 2 and Day 3 rather than hoping for a walk-in.',
       },
       {
         type: 'p',

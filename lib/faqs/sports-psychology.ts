@@ -7,7 +7,7 @@ export const sportsPsychologyFaqs = [
   {
     question: 'How much does a sports psychology session cost in Mumbai?',
     answer:
-      'A single 50-minute session at R3BOOT is ₹2,200. Most clients see meaningful shifts in 4–6 sessions; your practitioner confirms an exact plan and cost after the first assessment.',
+      'A single 60-minute session at R3BOOT is ₹2,500. Most clients see meaningful shifts in 4–6 sessions; your practitioner confirms an exact plan and cost after the first assessment.',
   },
   {
     question: "How do I book a session with R3BOOT's sports psychologist?",
