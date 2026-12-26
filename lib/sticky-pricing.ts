@@ -30,7 +30,7 @@ export const STICKY_PRESETS = {
     note: '60 min session. Certified therapists. Cupping when indicated.',
   },
   mental: {
-    tiers: [{ label: '60 min session', price: '₹2,200', featured: true }],
+    tiers: [{ label: '60 min session', price: '₹2,500', featured: true }],
     note: 'Sports psychology and counselling.',
   },
   physiotherapy: {

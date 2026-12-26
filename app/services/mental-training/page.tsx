@@ -98,7 +98,7 @@ const teamMembers: TeamMember[] = [
     experience: 'InnerPeak · Athlete programmes',
     description:
       'Translates sport psychology into practical tools for athletes and teams. MSc from the University of Essex with experience across programme development and athlete-centred education.',
-    image: '/images/team/photo-placeholder.svg',
+    image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1793856169/anshita_cbemrg.webp',
     profileSlug: 'anshita-shetty',
     stats: { years: 'MSc', rating: '5.0 ★', yearsLabel: 'Training', ratingLabel: 'Rating' },
   },
@@ -109,7 +109,7 @@ const teamMembers: TeamMember[] = [
     experience: 'Team psychologist · Cricket & hockey',
     description:
       'Supports teams and athletes with competitive anxiety, confidence, and wellbeing — backed by camp experience and a competitive sport background.',
-    image: '/images/team/photo-placeholder.svg',
+    image: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1793854986/Sakshi_n53zeq.webp',
     profileSlug: 'sakshi-kadam',
     stats: { years: 'Team', rating: '5.0 ★', yearsLabel: 'Focus', ratingLabel: 'Rating' },
   },

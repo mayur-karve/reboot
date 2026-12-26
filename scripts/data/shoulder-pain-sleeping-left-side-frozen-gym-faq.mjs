@@ -50,7 +50,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
   metaDescription:
     'Shoulder pain after sleeping, left vs right side and heart red flags, neck and shoulder pain, pain lifting the arm, frozen shoulder, bench press pain, ice vs massage. R3BOOT Dadar physio FAQ.',
   excerpt:
-    'India search data keeps asking the same shoulder questions: sleep positions, left-side pain and heart attack fear, neck plus shoulder ache, pain lifting the arm, frozen shoulder, and gym bench press pain. Straight physiotherapist answers from R3BOOT Dadar.',
+    'People keep asking the same shoulder questions: sleep positions, left-side pain and heart attack fear, neck plus shoulder ache, pain lifting the arm, frozen shoulder, and gym bench press pain. Straight physiotherapist answers from R3BOOT Dadar.',
   author: AUTHORS.hiral,
   categories: [CATS.physio, CATS.sportsMassage],
   publishedAt: '2026-09-18T14:00:00.000Z',
@@ -87,7 +87,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
   body: buildBody([
     {
       type: 'p',
-      text: 'Search data for shoulder pain in India clusters around a few real fears: pain after sleeping, left-side pain and heart attack worry, neck pain that travels into the shoulder, not being able to lift the arm, frozen shoulder, and gym bench press pain.',
+      text: 'Most questions about shoulder pain come down to a few real fears: pain after sleeping, left-side pain and heart attack worry, neck pain that travels into the shoulder, not being able to lift the arm, frozen shoulder, and gym bench press pain.',
     },
     {
       type: 'rich',
@@ -114,7 +114,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       snippet:
         'Shoulder pain after sleeping is usually from lying on the painful side, a pillow that drops the neck, or an irritated cuff that hates overnight compression. Change position and support the arm before you add hard stretches.',
       paragraphs: [
-        'High-volume searches like “shoulder pain after sleeping” and “best sleeping position for shoulder pain” are asking for a position fix, not another random YouTube mobility flow.',
+        'Most people with this pain need a position fix, not another random YouTube mobility flow.',
       ],
     },
     {
@@ -138,7 +138,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       snippet:
         'Left shoulder or arm pain can be cardiac when it comes with chest pressure, shortness of breath, sweating, nausea, or pain that does not change with shoulder movement. Call emergency services. Isolated shoulder pain that worsens when you lift or sleep on that side is more often a musculoskeletal problem.',
       paragraphs: [
-        '“Shoulder pain and heart attack,” “left side shoulder pain reasons,” and “left shoulder pain woman” are among the highest-volume shoulder searches in India. Fear is rational. Panic without a pattern is not useful.',
+        'Worrying that left shoulder pain is a heart attack is common. Fear is rational. Panic without a pattern is not useful.',
       ],
     },
     { type: 'h3', text: 'Treat as urgent until proven otherwise if you have' },
@@ -163,7 +163,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       snippet:
         'Neck and shoulder pain often travel together because desk posture loads the cervical spine and upper traps while the shoulder blade stops moving well. Treat both. Stretching only the deltoid rarely fixes the pair.',
       paragraphs: [
-        'Searches for “back of neck and shoulder pain” and “relief of neck and shoulder pain” are describing a posture and motor-control problem as often as a pure shoulder joint injury.',
+        'Pain across the back of the neck and shoulder is a posture and motor-control problem as often as a pure shoulder joint injury.',
       ],
     },
     {
@@ -194,7 +194,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       snippet:
         'Pain lifting the arm usually points to rotator cuff overload, subacromial irritation, or stiffness from a frozen-shoulder pattern. Note whether pain is mid-arc, end-range, or global. That detail changes the plan.',
       paragraphs: [
-        '“Shoulder pain hurts to lift arm” is a high-intent search because it blocks dressing, commuting, and gym work.',
+        'Pain on lifting the arm matters because it blocks dressing, commuting, and gym work.',
       ],
     },
     {
@@ -224,7 +224,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       snippet:
         'Frozen shoulder improves with staged physiotherapy: calm irritability, then restore rotation and elevation gradually. Forcing painful end-range yoga stretches often prolongs the flare. Night pain and true stiffness are the clues.',
       paragraphs: [
-        '“Cure for frozen shoulder pain” searches want a quick fix. The capsule does not unlock in one session. It responds to consistent, stage-matched loading.',
+        'Most people want a quick fix for frozen shoulder. The capsule does not unlock in one session. It responds to consistent, stage-matched loading.',
       ],
     },
     {
@@ -259,7 +259,7 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       snippet:
         'Bench press and push-up pain usually come from load that outruns cuff and scapular capacity, elbows flaring hard, or pressing through an already irritated arc. Deload, fix setup, then rebuild before returning to heavy sets.',
       paragraphs: [
-        '“Shoulder pain during bench press,” “after push ups,” and “after gym” are training-error searches as much as injury searches.',
+        'Shoulder pain during bench press or after push-ups is a training error as often as an injury.',
       ],
     },
     {
@@ -288,9 +288,9 @@ export const SHOULDER_PAIN_FAQ_BLOG = {
       type: 'snippet',
       question: 'Should I use ice, heat, or massage for shoulder pain?',
       snippet:
-        'Use ice for hot, acute flares. Use heat for stiff, spasm-heavy tightness. Use massage when soft tissue is the limiter and the joint is safe to load. Searches for ice packs and shoulder massage are high for a reason, but tools are not a diagnosis.',
+        'Use ice for hot, acute flares. Use heat for stiff, spasm-heavy tightness. Use massage when soft tissue is the limiter and the joint is safe to load. Ice packs and shoulder massage are popular for a reason, but tools are not a diagnosis.',
       paragraphs: [
-        'India search volume is strong for “ice pack shoulder pain,” “shoulder pain massage,” and “how to relieve shoulder pain.” Pick the tool that matches the tissue state.',
+        'Pick the tool that matches the tissue state.',
       ],
     },
     {
