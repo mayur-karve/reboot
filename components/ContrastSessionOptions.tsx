@@ -5,18 +5,19 @@ import {
   HALF_CYCLE_PRICE_LABEL,
   SINGLE_ICE_BATH_SUMMARY,
   SINGLE_SAUNA_SUMMARY,
+  SINGLE_SESSION_PRICE_LABEL,
 } from '@/lib/contrast-therapy/protocol'
 
 const cycles = [
   {
     name: 'Half Cycle',
-    length: '30 min',
+    length: '30 min, sauna and ice bath',
     price: HALF_CYCLE_PRICE_LABEL,
     detail: 'Day: two 10-minute sauna rounds and two 3-minute ice baths, ending cold. Night: an extra short sauna round, ending warm.',
   },
   {
     name: 'Full Cycle',
-    length: '60 min',
+    length: '60 min, sauna and ice bath',
     price: FULL_CYCLE_PRICE_LABEL,
     detail: 'Longer sauna rounds and three ice baths of 3 to 5 minutes. Day ends cold. Night ends warm.',
   },
@@ -40,8 +41,8 @@ const tellUsFirst = [
 export function ContrastSessionOptions({ focus }: { focus: 'sauna' | 'ice-bath' }) {
   const single =
     focus === 'sauna'
-      ? { name: 'Sauna only', length: '15 min', price: 'Ask on WhatsApp', detail: SINGLE_SAUNA_SUMMARY }
-      : { name: 'Ice bath only', length: '15 min', price: 'Ask on WhatsApp', detail: SINGLE_ICE_BATH_SUMMARY }
+      ? { name: 'Sauna only', length: '15 min', price: SINGLE_SESSION_PRICE_LABEL, detail: SINGLE_SAUNA_SUMMARY }
+      : { name: 'Ice bath only', length: '15 min', price: SINGLE_SESSION_PRICE_LABEL, detail: SINGLE_ICE_BATH_SUMMARY }
 
   return (
     <section className="py-16 lg:py-24 bg-[#F8F9FA] dark:bg-[#0D0D0D]">

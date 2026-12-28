@@ -38,3 +38,5 @@ export const FULL_CYCLE_DURATION_MIN = 60
 /** Same fee for Day Cycle and Night Cycle. Priced by session length. */
 export const HALF_CYCLE_PRICE_LABEL = '₹2,500'
 export const FULL_CYCLE_PRICE_LABEL = '₹3,500'
+/** 15-minute sauna only or ice bath only. */
+export const SINGLE_SESSION_PRICE_LABEL = '₹1,500'

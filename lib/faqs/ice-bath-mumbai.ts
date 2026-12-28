@@ -27,12 +27,12 @@ export const iceBathMumbaiFaqs = [
   {
     question: 'How much does an ice bath session cost at R3BOOT?',
     answer:
-      'Contrast therapy (which includes ice bath) at R3BOOT costs ₹2,500 for a Half Cycle (30 minutes) or ₹3,500 for a Full Cycle (60 minutes). Half is a shorter Day or Night sequence; Full is a separate 60-minute protocol with longer heat phases and an extra round. Both sessions are supervised by our physiotherapy team.',
+      'Ice bath only is ₹1,500 for 15 minutes. Contrast therapy, which includes the ice bath and sauna, is ₹2,500 for a Half Cycle (30 minutes) or ₹3,500 for a Full Cycle (60 minutes). Half is a shorter Day or Night sequence; Full is a separate 60-minute protocol with longer heat phases and an extra round. Both sessions are supervised by our physiotherapy team.',
   },
   {
     question: 'Can I book an ice bath without the sauna?',
     answer:
-      'Yes. Ice bath only takes 15 minutes: three 3-minute rounds with 3-minute breaks to warm up and hydrate, then a shower. Message us on WhatsApp for the current price and slots.',
+      'Yes. Ice bath only is ₹1,500 for 15 minutes: three 3-minute rounds with 3-minute breaks to warm up and hydrate, then a shower.',
   },
   {
     question: 'Is a cold plunge the same as an ice bath?',

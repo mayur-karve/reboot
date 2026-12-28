@@ -9,9 +9,9 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { infraredSaunaMumbaiFaqs } from '@/lib/faqs/infrared-sauna-mumbai'
 
 export const metadata: Metadata = {
-  title: 'Sauna in Mumbai | Private Infrared, Dadar, ₹2,500 | R3BOOT',
+  title: 'Sauna in Mumbai | Private Infrared, Dadar, ₹1,500 | R3BOOT',
   description:
-    'Private infrared sauna at 70°C near Dadar station, with a physiotherapist on hand. 30 min with ice bath ₹2,500, 60 min ₹3,500. Book on WhatsApp.',
+    'Private infrared sauna at 70°C near Dadar station, with a physiotherapist on hand. 15 min sauna ₹1,500, 30 min with ice bath ₹2,500. WhatsApp to book.',
   alternates: { canonical: '/infrared-sauna-mumbai' },
   keywords: [
     'infrared sauna mumbai',
@@ -78,7 +78,7 @@ export default function InfraredSaunaMumbaiPage() {
               Private Infrared Sauna in Dadar, Mumbai
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
-              70°C, booked just for you, with a physiotherapist on hand. 30 minutes with ice bath is ₹2,500.
+              70°C, booked just for you, with a physiotherapist on hand. 15 minutes is ₹1,500, or 30 minutes with ice bath is ₹2,500.
             </p>
           </div>
         </div>
@@ -98,7 +98,7 @@ export default function InfraredSaunaMumbaiPage() {
                   with strangers.
                 </p>
                 <p>
-                  Most clients pair the sauna with an ice bath at 6-8°C. This is called contrast therapy: heat opens up your blood
+                  You can book the sauna on its own: 15 minutes for ₹1,500. Most clients pair it with an ice bath at 6-8°C. This is called contrast therapy: heat opens up your blood
                   vessels, cold narrows them again, and you repeat it in timed rounds. End on cold to stay alert for the day, or end on
                   heat to wind down before bed or a massage.
                 </p>
@@ -143,6 +143,11 @@ export default function InfraredSaunaMumbaiPage() {
                 </h3>
                 <div className="space-y-4 mb-8">
                   <div className="border border-white/10 rounded-2xl p-5">
+                    <p className="text-white/50 text-xs font-black tracking-widest uppercase mb-1">Sauna only</p>
+                    <p className="text-2xl font-black">₹1,500</p>
+                    <p className="text-white/60 text-sm mt-1">15 min · one straight round</p>
+                  </div>
+                  <div className="border border-white/10 rounded-2xl p-5">
                     <p className="text-white/50 text-xs font-black tracking-widest uppercase mb-1">Half Cycle</p>
                     <p className="text-2xl font-black">₹2,500</p>
                     <p className="text-white/60 text-sm mt-1">30 min · 2 ice baths, 2-3 sauna rounds</p>
@@ -168,10 +173,10 @@ export default function InfraredSaunaMumbaiPage() {
       <section className="py-16 lg:py-24 bg-[#513394]">
         <div className="container mx-auto px-6 lg:px-8 text-center max-w-3xl">
           <h2 className="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight">
-            Infrared Sauna + Ice Bath. One Protocol.
+            Sauna Only, or Sauna and Ice Bath
           </h2>
           <p className="text-white/70 mb-10 text-lg">
-            Dadar East, Mumbai. Physio-supervised. Half Cycle from ₹2,500.
+            Dadar East, Mumbai. 15 minutes ₹1,500. With ice bath from ₹2,500.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:+919702368612" className="bg-white text-[#513394] font-black px-10 py-5 rounded-full hover:scale-105 transition-all">

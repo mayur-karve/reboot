@@ -11,9 +11,9 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { iceBathMumbaiFaqs } from '@/lib/faqs/ice-bath-mumbai'
 
 export const metadata: Metadata = {
-  title: 'Ice Bath Mumbai | Cold Plunge in Dadar, ₹2,500 | R3BOOT',
+  title: 'Ice Bath Mumbai | Cold Plunge in Dadar, ₹1,500 | R3BOOT',
   description:
-    'Ice bath and cold plunge at 6-8°C near Dadar station, guided by a physiotherapist. 30 min with sauna ₹2,500, 60 min ₹3,500. Beginners welcome. Book on WhatsApp.',
+    'Ice bath and cold plunge at 6-8°C near Dadar station, guided by a physiotherapist. 15 min ice bath ₹1,500, 30 min with sauna ₹2,500. Beginners welcome.',
   alternates: { canonical: '/ice-bath-mumbai' },
   keywords: [
     'ice bath mumbai',
@@ -111,7 +111,7 @@ export default function IceBathMumbaiPage() {
               Ice Bath and Cold Plunge in Dadar, Mumbai
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
-              6-8°C, guided by a physiotherapist from the first breath. 30 minutes with sauna is ₹2,500.
+              6-8°C, guided by a physiotherapist from the first breath. 15 minutes is ₹1,500, or 30 minutes with sauna is ₹2,500.
             </p>
           </div>
         </div>
@@ -139,7 +139,8 @@ export default function IceBathMumbaiPage() {
                   Cycle. Clients drive in from Bandra, Lower Parel, and Navi Mumbai for that supervised protocol.
                 </p>
                 <p>
-                  Half Cycle is 30 minutes from ₹2,500. Full Cycle is 60 minutes from ₹3,500. Both include the sauna.
+                  Ice bath only is 15 minutes for ₹1,500. With the sauna, a Half Cycle is 30 minutes for ₹2,500 and a
+                  Full Cycle is 60 minutes for ₹3,500.
                   Cold plunge and ice bath are the same thing here: one tub, one temperature.
                 </p>
               </div>

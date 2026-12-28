@@ -22,6 +22,6 @@ export const contrastTherapyBandraFaqs = [
   {
     question: 'Can I book ice bath or sauna only near Bandra?',
     answer:
-      'Yes, at our Dadar clinic. Sauna only and ice bath only are 15-minute sessions. Message us on WhatsApp for the current price. Most clients choose a 30 or 60-minute cycle, which includes both.',
+      'Yes, at our Dadar clinic. Sauna only or ice bath only is ₹1,500 for 15 minutes. Most clients choose a 30 or 60-minute cycle, which includes both.',
   },
 ]

@@ -22,12 +22,12 @@ export const infraredSaunaMumbaiFaqs = [
   {
     question: 'Can I book infrared sauna without the ice bath?',
     answer:
-      'Yes. Sauna only is one straight 15-minute round at 70°C, with water and electrolytes before and after. Message us on WhatsApp for the current price and slots. Most clients choose a Half or Full Cycle, which includes the ice bath.',
+      'Yes. Sauna only is ₹1,500 for one straight 15-minute round at 70°C, with water and electrolytes before and after. Most clients choose a Half or Full Cycle, which includes the ice bath.',
   },
   {
     question: 'How much does infrared sauna cost at R3BOOT Mumbai?',
     answer:
-      'Infrared sauna is included in contrast therapy sessions: ₹2,500 for a Half Cycle (30 minutes) or ₹3,500 for a Full Cycle (60 minutes). Both include infrared sauna and supervised ice bath rounds. Call +91 97023 68612 or WhatsApp to book.',
+      'Sauna only is ₹1,500 for 15 minutes. With the ice bath, a Half Cycle (30 minutes) is ₹2,500 and a Full Cycle (60 minutes) is ₹3,500. Call +91 97023 68612 or WhatsApp to book.',
   },
   {
     question: 'Who should avoid infrared sauna?',
