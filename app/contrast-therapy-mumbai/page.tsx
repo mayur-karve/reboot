@@ -5,6 +5,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { services } from '@/lib/services'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
@@ -67,7 +68,7 @@ const processSteps = [
   {
     number: '04',
     title: 'Clinical Hygiene Standards',
-    body: 'Sauna, ice bath, and changing areas are cleaned and sanitised between every session. Fresh towels, filtered water, and single-use disposables where needed — held to clinical standards throughout.',
+    body: 'Sauna, ice bath, and changing areas are cleaned and sanitised between every session. Fresh towels, filtered water, and single-use disposables where needed - held to clinical standards throughout.',
   },
 ]
 
@@ -204,6 +205,23 @@ export default function ContrastTherapyMumbaiPage() {
       <HeatColdBenefitsSection />
 
       <ProtocolCyclesSection />
+
+      <section id="choose-session" className="py-16 sm:py-20 bg-white dark:bg-[#0A0A0A]">
+        <div className="container mx-auto px-5 sm:px-6 lg:px-8 max-w-5xl grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white tracking-tight mb-4">
+              Both, or just one?
+            </h2>
+            <p className="text-gray-600 dark:text-gray-400 text-base leading-relaxed">
+              Contrast therapy uses the sauna and ice bath together, for 30 or 60 minutes. You can also book either one on
+              its own for 15 minutes. Pick a session and we will open WhatsApp with your choice filled in.
+            </p>
+          </div>
+          <div className="bg-[#1A1A1A] p-6 sm:p-8 rounded-3xl text-white">
+            <SessionPicker initial="half" source="contrast-therapy-mumbai" />
+          </div>
+        </div>
+      </section>
 
       {/* Recognition: Google reviews + trust badges, below protocol (mobile) */}
       <section className="md:hidden py-10 bg-white dark:bg-[#0A0A0A]">
@@ -459,8 +477,7 @@ export default function ContrastTherapyMumbaiPage() {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
             {[
-              { label: 'Ice Bath Mumbai', href: '/ice-bath-mumbai' },
-              { label: 'Cold Plunge Mumbai', href: '/cold-plunge-mumbai' },
+              { label: 'Ice Bath and Cold Plunge', href: '/ice-bath-mumbai' },
               { label: 'Infrared Sauna', href: '/infrared-sauna-mumbai' },
               { label: 'Near Bandra', href: '/contrast-therapy-bandra' },
               { label: 'Dadar', href: '/contrast-therapy-dadar' },

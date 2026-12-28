@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
@@ -16,7 +17,7 @@ import { TestimonialsCarousel } from '@/app/services-demo/contrast-therapy/Testi
 import { LocationSection } from '@/app/services-demo/contrast-therapy/LocationSection'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Dadar | Ice Bath & Sauna | R3BOOT',
+  title: 'Contrast Therapy Dadar | Day and Night Cycles | R3BOOT',
   description:
     'Contrast therapy in Dadar East at R3BOOT | physio-supervised infrared sauna and ice bath. Walk-in from Dadar station. 5.0 ★ Google. Book today.',
   alternates: { canonical: '/contrast-therapy-dadar' },
@@ -162,6 +163,13 @@ export default function ContrastTherapyDadarPage() {
               <p className="text-white/45 text-base leading-relaxed">
                 Sessions alternate infrared sauna and supervised ice bath. Your physiotherapist selects a Day Cycle (ends cold, energises) or Night Cycle (ends hot, deep recovery and sleep) based on your schedule, runs a health intake, and teaches breathing before cold immersion.
               </p>
+              <p className="text-white/45 text-base leading-relaxed mt-4">
+                Want the details on each part? See our{' '}
+                <Link href="/ice-bath-mumbai" className="text-[#A78BFA] font-bold hover:underline">ice bath</Link>{' '}
+                and{' '}
+                <Link href="/infrared-sauna-mumbai" className="text-[#A78BFA] font-bold hover:underline">infrared sauna</Link>{' '}
+                pages.
+              </p>
 
               <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {localPoints.map((point, i) => (
@@ -178,29 +186,13 @@ export default function ContrastTherapyDadarPage() {
 
             {/* Quick location card */}
             <div className="lg:sticky lg:top-32">
-              <div className="rounded-3xl border border-white/[0.08] bg-[#16161e] p-8">
+              <div className="rounded-3xl border border-white/[0.08] bg-[#16161e] p-6 sm:p-8">
                 <h3 className="text-white font-black text-lg mb-6 tracking-wide">DADAR LOCATION</h3>
                 <p className="text-white/70 text-sm mb-2 leading-relaxed">
                   Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East, Mumbai 400014
                 </p>
                 <p className="text-white/40 text-sm mb-8">Near Dadar station · Parking available</p>
-                <div className="flex flex-col gap-3">
-                  <a
-                    href="tel:+919702368612"
-                    className="flex items-center justify-center gap-2 bg-[#513394] hover:bg-[#603eb0] text-white font-black rounded-2xl py-4 text-[15px] tracking-wide transition-colors"
-                  >
-                    <PhoneIcon className="w-4 h-4" />
-                    Call to Book
-                  </a>
-                  <a
-                    href="https://wa.me/919702368612"
-                    target="_blank"
-                    rel="nofollow noopener noreferrer"
-                    className="flex items-center justify-center gap-2 border border-white/20 text-white font-bold rounded-2xl py-4 text-[15px] tracking-wide hover:bg-white/[0.07] transition-colors"
-                  >
-                    WhatsApp Us
-                  </a>
-                </div>
+                <SessionPicker initial="half" source="contrast-therapy-dadar" />
               </div>
             </div>
 

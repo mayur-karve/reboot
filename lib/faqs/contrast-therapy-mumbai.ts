@@ -12,7 +12,7 @@ export const contrastTherapyMumbaiFaqs = [
   {
     question: 'How much does an ice bath, sauna, or contrast therapy session cost in Mumbai at R3BOOT?',
     answer:
-      'Sauna and ice bath are included in every contrast session. Price is by cycle length, and Day Cycle and Night Cycle cost the same. 30-minute Half Cycle: ₹2,500. 60-minute Full Cycle: ₹3,500. Day Cycle always ends on ice bath. Night Cycle always ends on sauna. Full Cycle is a longer protocol with extra rounds, not Half run twice. Both are physio-supervised. Call or WhatsApp +91 97023 68612 to book.',
+      'Sauna only or ice bath only is ₹1,500 for 15 minutes. Contrast sessions include both. Price is by cycle length, and Day Cycle and Night Cycle cost the same. 30-minute Half Cycle: ₹2,500. 60-minute Full Cycle: ₹3,500. Day Cycle always ends on ice bath. Night Cycle always ends on sauna. Full Cycle is a longer protocol with extra rounds, not Half run twice. Both are physio-supervised. Call or WhatsApp +91 97023 68612 to book.',
   },
   {
     question: 'What is the price for Day Cycle and Night Cycle, 30 minutes and 60 minutes?',
@@ -22,7 +22,7 @@ export const contrastTherapyMumbaiFaqs = [
   {
     question: 'What is infrared sauna therapy, and how is it different from a steam bath?',
     answer:
-      'Infrared sauna heats the body with infrared light at a controlled temperature. At R3BOOT the Red Light Sauna runs at 70°C. A steam bath is humid heat in a wet steam room. Infrared sauna at R3BOOT is used inside a structured Day or Night Cycle contrast protocol with ice bath, not as a standalone spa steam experience.',
+      'Infrared sauna heats the body with infrared light at a controlled temperature. At R3BOOT the Red Light Sauna runs at 70°C. A steam bath is humid heat in a wet steam room. Most clients use ours with the ice bath in a Day or Night Cycle.',
   },
   {
     question: 'What are the benefits of infrared sauna as part of contrast therapy in Mumbai?',

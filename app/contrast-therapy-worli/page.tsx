@@ -2,13 +2,14 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { contrastTherapyWorliFaqs } from '@/lib/faqs/contrast-therapy-worli'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Near Worli | Ice Bath & Sauna | R3BOOT Dadar',
+  title: 'Contrast Therapy Near Worli | From ₹2,500 | R3BOOT Dadar',
   description:
     'Contrast therapy near Worli at R3BOOT Dadar | 15 min away. Physio-supervised sauna & ice bath for sea face runners & LP professionals. 5.0 ★ Google.',
   alternates: { canonical: '/contrast-therapy-worli' },
@@ -71,6 +72,17 @@ export default function ContrastTherapyWorliPage() {
                   tanks at those gyms rarely come with health screening or someone watching your response in the water.
                 </p>
                 <p>
+                  Want the details on each part? See our{' '}
+                  <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    ice bath
+                  </Link>{' '}
+                  and{' '}
+                  <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    infrared sauna
+                  </Link>{' '}
+                  pages.
+                </p>
+                <p>
                   R3BOOT is 15–20 minutes away in Dadar East. Contrast therapy here means infrared sauna (70°C) paired with physio-supervised
                   ice bath (6–8°C), a structured Day or Night Cycle protocol, not a solo dip after leg day. Also see{' '}
                   <Link href="/contrast-therapy-lower-parel" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
@@ -98,14 +110,13 @@ export default function ContrastTherapyWorliPage() {
               </div>
             </div>
             <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <div className="bg-[#1A1A1A] p-10 rounded-[3rem] text-white shadow-2xl">
+              <div className="bg-[#1A1A1A] p-6 sm:p-8 rounded-3xl text-white shadow-2xl">
                 <h3 className="text-xl font-black mb-3">FROM WORLI</h3>
                 <p className="text-white/70 text-sm mb-6">15–20 min by road to Dadar East</p>
                 <p className="text-white/80 text-sm mb-8 leading-relaxed">
                   Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East 400014
                 </p>
-                <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl mb-3">Call to Book</a>
-                <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl">WhatsApp Us</a>
+                <SessionPicker initial="half" source="contrast-therapy-worli" />
               </div>
             </div>
           </div>

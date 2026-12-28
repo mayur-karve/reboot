@@ -22,6 +22,6 @@ export const contrastTherapyBandraFaqs = [
   {
     question: 'Can I book ice bath or sauna only near Bandra?',
     answer:
-      'Our protocol combines infrared sauna and ice bath in contrast therapy for best recovery outcomes. Standalone cold plunge without sauna is not offered. See our ice bath and infrared sauna pages for details on each phase.',
+      'Yes, at our Dadar clinic. Sauna only or ice bath only is ₹1,500 for 15 minutes. Most clients choose a 30 or 60-minute cycle, which includes both.',
   },
 ]

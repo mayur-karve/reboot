@@ -2,15 +2,17 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
+import { ContrastSessionOptions } from '@/components/ContrastSessionOptions'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { infraredSaunaMumbaiFaqs } from '@/lib/faqs/infrared-sauna-mumbai'
 
 export const metadata: Metadata = {
-  title: 'Sauna Near Me in Mumbai | Private Infrared | R3BOOT',
+  title: 'Sauna in Mumbai | Private Infrared, Dadar, ₹1,500 | R3BOOT',
   description:
-    'Private sauna near you in Dadar, not a gym add-on. Infrared heat, then ice bath. Muscle recovery and sleep. 30-min solo sessions. WhatsApp to book today.',
+    'Private infrared sauna at 70°C near Dadar station, with a physiotherapist on hand. 15 min sauna ₹1,500, 30 min with ice bath ₹2,500. WhatsApp to book.',
   alternates: { canonical: '/infrared-sauna-mumbai' },
   keywords: [
     'infrared sauna mumbai',
@@ -25,24 +27,24 @@ export const metadata: Metadata = {
 
 const whyInfrared = [
   {
-    title: 'Deep tissue warming',
+    title: 'Dry, direct heat',
     description:
-      'Infrared light penetrates tissue directly, warming muscles without extreme ambient heat | effective vasodilation for the contrast protocol hot phase.',
+      'Infrared warms your body directly instead of only heating the air around you. It is dry heat, not a steam room.',
   },
   {
-    title: 'Vascular priming',
+    title: 'Easier cold',
     description:
-      'Heat dilates blood vessels before cold immersion. This priming step makes the subsequent ice bath phase more effective and more manageable.',
+      'Warming up first widens your blood vessels and loosens tight muscles. Most people find the ice bath easier to face after it.',
   },
   {
-    title: 'Lower ambient temperature',
+    title: 'Set at 70°C',
     description:
-      'Infrared saunas operate at 45–60°C versus 80–100°C in traditional saunas | easier to tolerate for longer protocol rounds.',
+      'Traditional Finnish saunas usually run at 80-100°C. Ours is set at 70°C, and we can lower it if you ask.',
   },
   {
-    title: 'Supervised protocol',
+    title: 'Someone watching',
     description:
-      'Not a self-serve spa booth. Physiotherapy team sets duration, monitors response, and transitions you to the cold phase at the right time.',
+      'Our physiotherapy team times each round, checks how you are doing and tells you when to move to the cold.',
   },
 ]
 
@@ -74,10 +76,10 @@ export default function InfraredSaunaMumbaiPage() {
               <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white mb-2 tracking-tighter leading-[1.05]">
-              Sauna Near Me in Mumbai. Private Infrared in Dadar.
+              Infrared Sauna in Mumbai: Private Sessions in Dadar
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
-              Solo infrared sauna, then ice bath, under a physiotherapist. Not a shared gym sauna or spa booth.
+              70°C, booked just for you, with a physiotherapist on hand. 15 minutes is ₹1,500, or 30 minutes with ice bath is ₹2,500.
             </p>
           </div>
         </div>
@@ -88,18 +90,18 @@ export default function InfraredSaunaMumbaiPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
             <div className="lg:col-span-7">
               <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-8 tracking-tight">
-                Sauna Near Me in Mumbai? <span className="text-[#513394] dark:text-[#8B5CF6]">This Is Clinical Recovery.</span>
+                Looking for a Sauna Near You <span className="text-[#513394] dark:text-[#8B5CF6]">in Mumbai?</span>
               </h2>
               <div className="prose prose-xl text-gray-600 dark:text-gray-400 dark:prose-invert max-w-none leading-relaxed space-y-6">
                 <p>
-                  Searching &quot;sauna near me&quot; in Mumbai usually surfaces spa wellness centres or gym add-ons with no medical oversight.
-                  At R3BOOT in Dadar East, infrared sauna is one phase of a structured contrast therapy protocol, alternating heat and cold
-                  under physiotherapist supervision.
+                  Most saunas in Mumbai are in gyms, hotels and spas. Ours is in a recovery clinic in Dadar East, a few minutes from
+                  Dadar station. You book the slot, a physiotherapist checks that the heat is safe for you, and the room is not shared
+                  with strangers.
                 </p>
                 <p>
-                  The sauna phase dilates blood vessels and warms muscle tissue. The ice bath phase that follows creates a vascular pumping
-                  effect that research links to faster recovery than heat or cold alone. That is why we do not offer standalone sauna sessions:
-                  the cold phase completes the protocol.
+                  You can book the sauna on its own: 15 minutes for ₹1,500. Most clients pair it with an ice bath at 6-8°C. This is called contrast therapy: heat opens up your blood
+                  vessels, cold narrows them again, and you repeat it in timed rounds. End on cold to stay alert for the day, or end on
+                  heat to wind down before bed or a massage.
                 </p>
                 <p>
                   Related:{' '}
@@ -108,11 +110,11 @@ export default function InfraredSaunaMumbaiPage() {
                   </Link>
                   ,{' '}
                   <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
-                    ice bath Mumbai
+                    ice bath and cold plunge Mumbai
                   </Link>
                   , and{' '}
-                  <Link href="/cold-plunge-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
-                    cold plunge Mumbai
+                  <Link href="/blog/sauna-vs-steam-room-contrast-therapy" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    sauna vs steam room
                   </Link>
                   .
                 </p>
@@ -135,29 +137,8 @@ export default function InfraredSaunaMumbaiPage() {
             </div>
 
             <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <div className="bg-[#1A1A1A] p-10 rounded-[3rem] text-white shadow-2xl">
-                <h3 className="text-xl font-black mb-6 tracking-wide flex items-center gap-3">
-                  <div className="w-2 h-8 bg-[#513394]" />
-                  SESSION PRICING
-                </h3>
-                <div className="space-y-4 mb-8">
-                  <div className="border border-white/10 rounded-2xl p-5">
-                    <p className="text-white/50 text-xs font-black tracking-widest uppercase mb-1">Half Cycle</p>
-                    <p className="text-2xl font-black">₹2,500</p>
-                    <p className="text-white/60 text-sm mt-1">30 min · 2 sauna + ice bath rounds</p>
-                  </div>
-                  <div className="border border-[#513394]/50 rounded-2xl p-5 bg-[#513394]/10">
-                    <p className="text-[#A78BFA] text-xs font-black tracking-widest uppercase mb-1">Full Cycle</p>
-                    <p className="text-2xl font-black">₹3,500</p>
-                    <p className="text-white/60 text-sm mt-1">60 min · 3–4 sauna + ice bath rounds</p>
-                  </div>
-                </div>
-                <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">
-                  Call to Book
-                </a>
-                <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl transition-all hover:scale-[1.02] text-base">
-                  WhatsApp Us
-                </a>
+              <div className="bg-[#1A1A1A] p-6 sm:p-8 rounded-3xl text-white shadow-2xl">
+                <SessionPicker initial="sauna" source="infrared-sauna-mumbai" />
               </div>
             </div>
           </div>
@@ -167,10 +148,10 @@ export default function InfraredSaunaMumbaiPage() {
       <section className="py-16 lg:py-24 bg-[#513394]">
         <div className="container mx-auto px-6 lg:px-8 text-center max-w-3xl">
           <h2 className="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight">
-            Infrared Sauna + Ice Bath. One Protocol.
+            Sauna Only, or Sauna and Ice Bath
           </h2>
           <p className="text-white/70 mb-10 text-lg">
-            Dadar East, Mumbai. Physio-supervised. Half Cycle from ₹2,500.
+            Dadar East, Mumbai. 15 minutes ₹1,500. With ice bath from ₹2,500.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:+919702368612" className="bg-white text-[#513394] font-black px-10 py-5 rounded-full hover:scale-105 transition-all">
@@ -183,12 +164,19 @@ export default function InfraredSaunaMumbaiPage() {
         </div>
       </section>
 
+      <ContrastSessionOptions focus="sauna" />
+
       <FAQSection faqs={infraredSaunaMumbaiFaqs} />
 
       <ServiceSchema
-        serviceName="Infrared Sauna Mumbai, Contrast Therapy Heat Phase"
-        description="Physiotherapy-supervised infrared sauna in Dadar East, Mumbai. Hot phase of clinical contrast therapy paired with ice bath at R3BOOT."
+        serviceName="Infrared Sauna in Mumbai"
+        description="Private infrared sauna at 70°C at R3BOOT, Dadar East, Mumbai, with a physiotherapist on hand. Book it on its own for 15 minutes or with an ice bath for 30 or 60 minutes."
         serviceUrl="https://www.r3boot.in/infrared-sauna-mumbai"
+        offers={[
+          { name: 'Infrared sauna only, 15 minutes', price: 1500 },
+          { name: 'Sauna and ice bath, 30 minutes', price: 2500 },
+          { name: 'Sauna and ice bath, 60 minutes', price: 3500 },
+        ]}
       />
       <FAQSchema faqs={infraredSaunaMumbaiFaqs} />
       <BreadcrumbSchema items={[

@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { Metadata } from 'next'
 import { services } from '@/lib/services'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
+import { ContrastSessionOptions } from '@/components/ContrastSessionOptions'
 import PhysiotherapyTeam from '@/components/PhysiotherapyTeam'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
@@ -10,9 +12,9 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { iceBathMumbaiFaqs } from '@/lib/faqs/ice-bath-mumbai'
 
 export const metadata: Metadata = {
-  title: 'Ice Bath Mumbai Near Me | Guided Cold Plunge | R3BOOT',
+  title: 'Ice Bath Mumbai | Cold Plunge in Dadar, ₹1,500 | R3BOOT',
   description:
-    'Physio-guided ice bath in Dadar Mumbai. Cold plunge at 6-8°C for gym recovery and soreness. Health screen first. 10-min sessions. WhatsApp to book today.',
+    'Ice bath and cold plunge at 6-8°C near Dadar station, guided by a physiotherapist. 15 min ice bath ₹1,500, 30 min with sauna ₹2,500. Beginners welcome.',
   alternates: { canonical: '/ice-bath-mumbai' },
   keywords: [
     'ice bath mumbai',
@@ -37,14 +39,14 @@ const whyColdWorks = [
       'Cold causes blood vessels to constrict rapidly, pushing blood away from muscle tissue and reducing acute inflammation and swelling.',
   },
   {
-    title: 'Metabolic waste clearance',
+    title: 'Less soreness',
     description:
-      'The pressure shift from vasoconstriction moves lactic acid and inflammatory cytokines out of fatigued muscles more efficiently than passive rest.',
+      'Cold water after hard training can reduce how sore your muscles feel over the next day or two compared with resting alone.',
   },
   {
-    title: 'Nervous system reset',
+    title: 'Alertness',
     description:
-      'Cold immersion activates the vagus nerve, shifting your body toward a parasympathetic state | reduced cortisol, improved mood, calmer recovery.',
+      'Cold switches on your fight-or-flight response, so you come out alert. Slow breathing helps you stay calm through it.',
   },
   {
     title: 'Temperature-gated inflammation',
@@ -63,8 +65,8 @@ const whatToExpect = [
     body: 'We teach you a controlled breathing technique before cold immersion. This is the single most important factor for getting through the first 60 seconds.',
   },
   {
-    title: 'Infrared sauna phase first',
-    body: 'Sessions begin with infrared sauna to dilate blood vessels and warm muscles. This makes the subsequent cold phase more effective and more manageable.',
+    title: 'Sauna first, in a cycle',
+    body: 'Half and Full Cycles begin with infrared sauna at 70°C to warm your muscles. Most people find the cold easier to face after it.',
   },
   {
     title: 'Supervised cold immersion',
@@ -107,10 +109,10 @@ export default function IceBathMumbaiPage() {
               <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white mb-2 tracking-tighter leading-[1.05]">
-              Ice Bath Near Me in Mumbai. Guided Cold Plunge in Dadar.
+              Ice Bath in Mumbai: Guided Cold Plunge in Dadar
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
-              Physiotherapist-supervised ice bath at 6-8°C. Health screen, breathing, then cold. Not an unsupervised gym plunge.
+              6-8°C, guided by a physiotherapist from the first breath. 15 minutes is ₹1,500, or 30 minutes with sauna is ₹2,500.
             </p>
           </div>
         </div>
@@ -123,23 +125,24 @@ export default function IceBathMumbaiPage() {
 
             <div className="lg:col-span-7">
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-6 sm:mb-8 tracking-tight">
-                Mumbai&apos;s Only{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">Physiotherapist-Supervised</span>{' '}
-                Ice Bath
+                An Ice Bath With a{' '}
+                <span className="text-[#513394] dark:text-[#8B5CF6]">Physiotherapist</span>{' '}
+                Beside You
               </h2>
               <div className="prose prose-base sm:prose-lg md:prose-xl text-gray-600 dark:text-gray-400 dark:prose-invert max-w-none leading-relaxed space-y-6">
                 <p>
-                  Searching ice bath or ice bath near me in Mumbai usually turns up unsupervised gym plunges.
-                  You get in, stay as long as you can, and get out. That is cold exposure, not cold therapy.
+                  Many gym plunges leave you to it: get in, stay as long as you can, get out. Here someone checks
+                  that the cold is safe for you, coaches your breathing and times every round.
                 </p>
                 <p>
                   At R3BOOT in Dadar East, every ice bath starts with a health intake. A physiotherapist teaches
-                  you breathing, watches the 6-8°C cold phase, and pairs it with infrared sauna in a Day or Night
+                  you breathing, watches the 6-8°C cold phase, and can pair it with infrared sauna in a Day or Night
                   Cycle. Clients drive in from Bandra, Lower Parel, and Navi Mumbai for that supervised protocol.
                 </p>
                 <p>
-                  Half Cycle is 30 minutes from ₹2,500. Full Cycle is 60 minutes from ₹3,500. WhatsApp to book
-                  a slot rather than walking into an unstaffed tub.
+                  Ice bath only is 15 minutes for ₹1,500. With the sauna, a Half Cycle is 30 minutes for ₹2,500 and a
+                  Full Cycle is 60 minutes for ₹3,500.
+                  Cold plunge and ice bath are the same thing here: one tub, one temperature.
                 </p>
               </div>
 
@@ -174,11 +177,11 @@ export default function IceBathMumbaiPage() {
             <div className="lg:col-span-4 lg:sticky lg:top-32">
               <div className="bg-[#1A1A1A] p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-[2.5rem] md:rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#513394]/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <h3 className="text-2xl font-black mb-8 tracking-wide flex items-center gap-3">
-                  <div className="w-2 h-8 bg-[#513394]" />
-                  IDEAL FOR //
+                <SessionPicker initial="ice-bath" source="ice-bath-mumbai" />
+                <h3 className="text-lg font-black mt-8 pt-8 mb-5 border-t border-white/10">
+                  Ideal for
                 </h3>
-                <ul className="space-y-6 mb-12">
+                <ul className="space-y-4">
                   {[
                     'Athletes in heavy training blocks',
                     'Runners and marathon prep',
@@ -197,25 +200,13 @@ export default function IceBathMumbaiPage() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href="https://wa.me/919702368612"
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg group-hover:bg-[#603eb0] mb-3"
-                >
-                  Book on WhatsApp
-                </a>
-                <a
-                  href="tel:+919702368612"
-                  className="block text-center border border-white/20 text-white/80 font-bold px-8 py-4 rounded-2xl transition-all hover:bg-white/10 text-base"
-                >
-                  Call +91 97023 68612
-                </a>
               </div>
             </div>
           </div>
         </div>
       </section>
+
+      <ContrastSessionOptions focus="ice-bath" />
 
       {/* ─── THE SCIENCE: citeable GEO block ─── */}
       <section className="py-24 lg:py-32 bg-[#F8F9FA] dark:bg-[#0D0D0D]">
@@ -259,7 +250,7 @@ export default function IceBathMumbaiPage() {
               <div className="space-y-4">
                 {[
                   { label: 'Water temperature', value: '6-8°C (clinical protocol range)' },
-                  { label: 'Session duration', value: '3–10 minutes cold immersion per cycle' },
+                  { label: 'Session duration', value: '3 to 5 minutes per ice bath, repeated in rounds' },
                   { label: 'With sauna', value: 'Day or Night Cycle contrast (Half 30 min · Full 60 min)' },
                   { label: 'Frequency', value: '1–2 times per week for active athletes' },
                 ].map((stat, idx) => (
@@ -373,7 +364,7 @@ export default function IceBathMumbaiPage() {
                   THE PROTOCOL //
                 </span>
                 <p className="text-white text-xl font-black tracking-tight leading-tight">
-                  Sauna first. Then cold. Always end on cold.
+                  Day Cycle ends cold. Night Cycle ends warm.
                 </p>
               </div>
             </div>
@@ -395,7 +386,7 @@ export default function IceBathMumbaiPage() {
               </h2>
               <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed max-w-3xl">
                 Cold immersion works. Contrast therapy works more. Here is why we pair the ice bath with
-                infrared sauna in every session.
+                infrared sauna in every Half and Full Cycle.
               </p>
             </div>
 
@@ -431,15 +422,11 @@ export default function IceBathMumbaiPage() {
             </div>
 
             <p className="text-gray-500 dark:text-gray-400 text-sm mt-8 leading-relaxed text-center">
-              At R3BOOT, we offer ice bath as part of our{' '}
+              Most clients book the ice bath as part of our{' '}
               <Link href="/services/contrast-therapy" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline underline-offset-4">
                 contrast therapy protocol
               </Link>
-              {' '},  never a standalone cold plunge without the warm phase. Also see{' '}
-              <Link href="/cold-plunge-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline underline-offset-4">
-                cold plunge Mumbai
-              </Link>
-              {' '}and{' '}
+              . Prefer heat? See our{' '}
               <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline underline-offset-4">
                 infrared sauna Mumbai
               </Link>
@@ -615,9 +602,14 @@ export default function IceBathMumbaiPage() {
       </section>
 
       <ServiceSchema
-        serviceName="Ice Bath in Mumbai, Supervised Cold Therapy"
-        description="Physiotherapist-supervised cold immersion as part of a clinical contrast therapy protocol at R3BOOT, Dadar East, Mumbai. Infrared sauna (70°C) and ice bath (6–8°C) in Day and Night Cycle sequences."
+        serviceName="Ice Bath in Mumbai"
+        description="Physiotherapist-guided ice bath (cold plunge) at 6-8°C at R3BOOT, Dadar East, Mumbai. Book it on its own for 15 minutes or with infrared sauna for 30 or 60 minutes."
         serviceUrl="https://www.r3boot.in/ice-bath-mumbai"
+        offers={[
+          { name: 'Ice bath only, 15 minutes', price: 1500 },
+          { name: 'Sauna and ice bath, 30 minutes', price: 2500 },
+          { name: 'Sauna and ice bath, 60 minutes', price: 3500 },
+        ]}
       />
       <FAQSchema faqs={iceBathMumbaiFaqs} />
       <BreadcrumbSchema items={[
