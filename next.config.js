@@ -74,6 +74,12 @@ const nextConfig = {
                 destination: '/services/athlete-screening',
                 permanent: true,
             },
+            // Cold plunge and ice bath are the same service, so one page covers both.
+            {
+                source: '/cold-plunge-mumbai',
+                destination: '/ice-bath-mumbai',
+                permanent: true,
+            },
             {
                 source: '/contrast-therapy-mumbai',
                 destination: '/services/contrast-therapy',

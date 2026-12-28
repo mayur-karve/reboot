@@ -26,6 +26,12 @@ export const NIGHT_FULL_CYCLE_SUMMARY =
 export const FULL_CYCLE_RULE =
   'Half Cycle is a 30-minute sequence. Full Cycle is a separate 60-minute protocol with longer heat phases and an extra round. Same Day or Night type throughout: Day still ends cold, Night still ends heat.'
 
+/** Single-modality 15-minute protocols from the SOP. */
+export const SINGLE_SAUNA_SUMMARY =
+  'One straight 15-minute round at 70°C, with water and electrolytes before and after.'
+export const SINGLE_ICE_BATH_SUMMARY =
+  'Three 3-minute ice baths with 3-minute breaks to warm up and hydrate, then a shower.'
+
 export const HALF_CYCLE_DURATION_MIN = 30
 export const FULL_CYCLE_DURATION_MIN = 60
 

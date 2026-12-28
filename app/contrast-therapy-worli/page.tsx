@@ -8,7 +8,7 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { contrastTherapyWorliFaqs } from '@/lib/faqs/contrast-therapy-worli'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Near Worli | Ice Bath & Sauna | R3BOOT Dadar',
+  title: 'Contrast Therapy Near Worli | From ₹2,500 | R3BOOT Dadar',
   description:
     'Contrast therapy near Worli at R3BOOT Dadar | 15 min away. Physio-supervised sauna & ice bath for sea face runners & LP professionals. 5.0 ★ Google.',
   alternates: { canonical: '/contrast-therapy-worli' },
@@ -69,6 +69,17 @@ export default function ContrastTherapyWorliPage() {
                 <p>
                   Worli sea face draws runners and cyclists year-round. Lower Parel and Worli gyms stack heavy training blocks. Cold plunge
                   tanks at those gyms rarely come with health screening or someone watching your response in the water.
+                </p>
+                <p>
+                  Want the details on each part? See our{' '}
+                  <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    ice bath
+                  </Link>{' '}
+                  and{' '}
+                  <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    infrared sauna
+                  </Link>{' '}
+                  pages.
                 </p>
                 <p>
                   R3BOOT is 15–20 minutes away in Dadar East. Contrast therapy here means infrared sauna (70°C) paired with physio-supervised

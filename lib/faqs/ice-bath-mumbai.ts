@@ -2,12 +2,12 @@ export const iceBathMumbaiFaqs = [
   {
     question: 'Where can I do an ice bath in Mumbai?',
     answer:
-      'R3BOOT in Dadar East offers supervised cold immersion as part of a clinical contrast therapy protocol. Unlike gym cold plunge tanks, our ice bath is supervised by physiotherapists who conduct a health intake, guide your breathing, and monitor your response through every session. We are located at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
+      'R3BOOT in Dadar East has a supervised ice bath at 6-8°C. A physiotherapist checks your health first, coaches your breathing and stays with you through every round. We are located at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
   },
   {
     question: 'Is ice bath available in Dadar?',
     answer:
-      'Yes. R3BOOT in Dadar East offers ice bath as part of a physiotherapy-supervised contrast therapy session. The cold immersion is paired with Red Light Sauna at 70°C in a structured Day or Night Cycle (Half 30 min, Full 60 min). Sessions are available Monday to Saturday by appointment. Call +91 97023 68612 to book.',
+      'Yes. R3BOOT in Dadar East offers ice baths guided by a physiotherapist, usually paired with infrared sauna at 70°C in a 30 or 60-minute session. We are open every day, by appointment. Call +91 97023 68612 to book.',
   },
   {
     question: 'How cold is the ice bath at R3BOOT?',
@@ -22,12 +22,22 @@ export const iceBathMumbaiFaqs = [
   {
     question: 'What is the difference between an ice bath and contrast therapy?',
     answer:
-      'An ice bath (cold water immersion alone) uses vasoconstriction to reduce inflammation and soreness. Contrast therapy adds an infrared sauna phase before the cold, the alternation between heat and cold creates a vascular pumping action that research shows produces greater metabolic waste clearance and faster recovery of muscle function compared to cold immersion alone. At R3BOOT, we offer ice bath as part of our contrast therapy protocol.',
+      'An ice bath (cold water immersion alone) uses vasoconstriction to reduce inflammation and soreness. Contrast therapy adds an infrared sauna phase before the cold, then repeats both in timed rounds. Most people find the cold easier to face after the heat. At R3BOOT, contrast therapy is the session most clients choose.',
   },
   {
     question: 'How much does an ice bath session cost at R3BOOT?',
     answer:
       'Contrast therapy (which includes ice bath) at R3BOOT costs ₹2,500 for a Half Cycle (30 minutes) or ₹3,500 for a Full Cycle (60 minutes). Half is a shorter Day or Night sequence; Full is a separate 60-minute protocol with longer heat phases and an extra round. Both sessions are supervised by our physiotherapy team.',
+  },
+  {
+    question: 'Can I book an ice bath without the sauna?',
+    answer:
+      'Yes. Ice bath only takes 15 minutes: three 3-minute rounds with 3-minute breaks to warm up and hydrate, then a shower. Message us on WhatsApp for the current price and slots.',
+  },
+  {
+    question: 'Is a cold plunge the same as an ice bath?',
+    answer:
+      'Yes. Both mean sitting in cold water for a few minutes. At R3BOOT it is the same tub, kept at 6-8°C, whichever name you use when you book.',
   },
   {
     question: 'Can beginners do an ice bath at R3BOOT?',

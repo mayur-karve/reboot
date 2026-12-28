@@ -8,7 +8,7 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { contrastTherapyLowerParelFaqs } from '@/lib/faqs/contrast-therapy-lower-parel'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Near Lower Parel | Ice Bath & Sauna | R3BOOT',
+  title: 'Contrast Therapy Near Lower Parel | From ₹2,500 | R3BOOT',
   description:
     'Contrast therapy near Lower Parel & Worli at R3BOOT Dadar | 10 min away. Physio-supervised sauna & ice bath for gym-goers & BKC pros. 5.0 ★ Google.',
   alternates: { canonical: '/contrast-therapy-lower-parel' },
@@ -70,6 +70,17 @@ export default function ContrastTherapyLowerParelPage() {
                   Premium gyms in the Kamala Mills and Phoenix Mills corridor often add cold plunge tanks with no health screening and no
                   supervision. R3BOOT is 10–15 minutes away in Dadar East. Contrast therapy here means infrared sauna (70°C) paired with
                   physio-supervised ice bath (6–8°C) in a Day or Night Cycle, not a solo dip after leg day.
+                </p>
+                <p>
+                  Want the details on each part? See our{' '}
+                  <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    ice bath
+                  </Link>{' '}
+                  and{' '}
+                  <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    infrared sauna
+                  </Link>{' '}
+                  pages.
                 </p>
                 <p>
                   BKC desk workers, Worli runners, and Parel weekend athletes use R3BOOT to recover faster. Combine with{' '}

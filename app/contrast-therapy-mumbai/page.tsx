@@ -67,7 +67,7 @@ const processSteps = [
   {
     number: '04',
     title: 'Clinical Hygiene Standards',
-    body: 'Sauna, ice bath, and changing areas are cleaned and sanitised between every session. Fresh towels, filtered water, and single-use disposables where needed — held to clinical standards throughout.',
+    body: 'Sauna, ice bath, and changing areas are cleaned and sanitised between every session. Fresh towels, filtered water, and single-use disposables where needed - held to clinical standards throughout.',
   },
 ]
 
@@ -459,8 +459,7 @@ export default function ContrastTherapyMumbaiPage() {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
             {[
-              { label: 'Ice Bath Mumbai', href: '/ice-bath-mumbai' },
-              { label: 'Cold Plunge Mumbai', href: '/cold-plunge-mumbai' },
+              { label: 'Ice Bath and Cold Plunge', href: '/ice-bath-mumbai' },
               { label: 'Infrared Sauna', href: '/infrared-sauna-mumbai' },
               { label: 'Near Bandra', href: '/contrast-therapy-bandra' },
               { label: 'Dadar', href: '/contrast-therapy-dadar' },

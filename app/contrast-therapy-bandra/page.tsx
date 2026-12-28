@@ -8,7 +8,7 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { contrastTherapyBandraFaqs } from '@/lib/faqs/contrast-therapy-bandra'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Near Bandra | Ice Bath & Sauna | R3BOOT Dadar',
+  title: 'Contrast Therapy Near Bandra | From ₹2,500 | R3BOOT Dadar',
   description:
     'Contrast therapy near Bandra at R3BOOT Dadar | 15 min away. Physio-supervised sauna & ice bath. Not a Khar wellness studio. 5.0 ★ Google. Book via WhatsApp.',
   alternates: { canonical: '/contrast-therapy-bandra' },
@@ -70,6 +70,17 @@ export default function ContrastTherapyBandraPage() {
                   Contrast therapy options near Bandra and Khar often focus on the experience, social recovery, influencer-friendly setups,
                   standalone cold plunge without clinical oversight. R3BOOT in Dadar East is 15 minutes by road or 8 minutes by train from
                   Bandra station. Every session is physio-supervised with health intake before you enter the water.
+                </p>
+                <p>
+                  Want the details on each part? See our{' '}
+                  <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    ice bath
+                  </Link>{' '}
+                  and{' '}
+                  <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    infrared sauna
+                  </Link>{' '}
+                  pages.
                 </p>
                 <p>
                   Bandra runners from Carter Road and Bandra Fort trail, gym members from Khar and Santacruz, and BKC commuters use R3BOOT

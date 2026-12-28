@@ -8,7 +8,7 @@ import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
 import { contrastTherapyAndheriFaqs } from '@/lib/faqs/contrast-therapy-andheri'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Near Andheri | Ice Bath & Sauna | R3BOOT Dadar',
+  title: 'Contrast Therapy Near Andheri | From ₹2,500 | R3BOOT Dadar',
   description:
     'Contrast therapy near Andheri at R3BOOT Dadar | physio-supervised sauna & ice bath. Clinical recovery, not gym cold plunge. Half Cycle ₹2,500. Book via WhatsApp.',
   alternates: { canonical: '/contrast-therapy-andheri' },
@@ -70,6 +70,17 @@ export default function ContrastTherapyAndheriPage() {
                   Ice bath options in Andheri and Lokhandwala often mean gym add-ons or standalone wellness sessions with no clinical
                   screening. R3BOOT in Dadar East runs contrast therapy as a structured Day or Night Cycle: infrared sauna (70°C) and supervised ice bath
                   (6–8°C), with a physiotherapist present from intake through exit.
+                </p>
+                <p>
+                  Want the details on each part? See our{' '}
+                  <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    ice bath
+                  </Link>{' '}
+                  and{' '}
+                  <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
+                    infrared sauna
+                  </Link>{' '}
+                  pages.
                 </p>
                 <p>
                   Andheri gym members, weekend football players, and runners who want recovery that fits a training plan, not just a

@@ -70,8 +70,7 @@ const PATH_PRESETS: { test: (path: string) => boolean; key: PresetKey }[] = [
     test: (p) =>
       p.includes('contrast-therapy') ||
       p.includes('ice-bath') ||
-      p.includes('infrared-sauna') ||
-      p.includes('cold-plunge'),
+      p.includes('infrared-sauna'),
     key: 'contrast',
   },
   { test: (p) => p.includes('aqua-therapy'), key: 'aqua' },

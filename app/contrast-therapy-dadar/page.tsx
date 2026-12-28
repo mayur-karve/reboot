@@ -16,7 +16,7 @@ import { TestimonialsCarousel } from '@/app/services-demo/contrast-therapy/Testi
 import { LocationSection } from '@/app/services-demo/contrast-therapy/LocationSection'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Dadar | Ice Bath & Sauna | R3BOOT',
+  title: 'Contrast Therapy Dadar | Day and Night Cycles | R3BOOT',
   description:
     'Contrast therapy in Dadar East at R3BOOT | physio-supervised infrared sauna and ice bath. Walk-in from Dadar station. 5.0 ★ Google. Book today.',
   alternates: { canonical: '/contrast-therapy-dadar' },
@@ -161,6 +161,13 @@ export default function ContrastTherapyDadarPage() {
               </p>
               <p className="text-white/45 text-base leading-relaxed">
                 Sessions alternate infrared sauna and supervised ice bath. Your physiotherapist selects a Day Cycle (ends cold, energises) or Night Cycle (ends hot, deep recovery and sleep) based on your schedule, runs a health intake, and teaches breathing before cold immersion.
+              </p>
+              <p className="text-white/45 text-base leading-relaxed mt-4">
+                Want the details on each part? See our{' '}
+                <Link href="/ice-bath-mumbai" className="text-[#A78BFA] font-bold hover:underline">ice bath</Link>{' '}
+                and{' '}
+                <Link href="/infrared-sauna-mumbai" className="text-[#A78BFA] font-bold hover:underline">infrared sauna</Link>{' '}
+                pages.
               </p>
 
               <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
