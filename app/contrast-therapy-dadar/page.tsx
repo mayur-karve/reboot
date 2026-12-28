@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
@@ -185,29 +186,13 @@ export default function ContrastTherapyDadarPage() {
 
             {/* Quick location card */}
             <div className="lg:sticky lg:top-32">
-              <div className="rounded-3xl border border-white/[0.08] bg-[#16161e] p-8">
+              <div className="rounded-3xl border border-white/[0.08] bg-[#16161e] p-6 sm:p-8">
                 <h3 className="text-white font-black text-lg mb-6 tracking-wide">DADAR LOCATION</h3>
                 <p className="text-white/70 text-sm mb-2 leading-relaxed">
                   Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East, Mumbai 400014
                 </p>
                 <p className="text-white/40 text-sm mb-8">Near Dadar station · Parking available</p>
-                <div className="flex flex-col gap-3">
-                  <a
-                    href="tel:+919702368612"
-                    className="flex items-center justify-center gap-2 bg-[#513394] hover:bg-[#603eb0] text-white font-black rounded-2xl py-4 text-[15px] tracking-wide transition-colors"
-                  >
-                    <PhoneIcon className="w-4 h-4" />
-                    Call to Book
-                  </a>
-                  <a
-                    href="https://wa.me/919702368612"
-                    target="_blank"
-                    rel="nofollow noopener noreferrer"
-                    className="flex items-center justify-center gap-2 border border-white/20 text-white font-bold rounded-2xl py-4 text-[15px] tracking-wide hover:bg-white/[0.07] transition-colors"
-                  >
-                    WhatsApp Us
-                  </a>
-                </div>
+                <SessionPicker initial="half" source="contrast-therapy-dadar" />
               </div>
             </div>
 

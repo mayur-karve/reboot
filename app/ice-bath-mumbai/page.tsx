@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { Metadata } from 'next'
 import { services } from '@/lib/services'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import { ContrastSessionOptions } from '@/components/ContrastSessionOptions'
 import PhysiotherapyTeam from '@/components/PhysiotherapyTeam'
 import ServiceSchema from '@/components/schema/ServiceSchema'
@@ -108,7 +109,7 @@ export default function IceBathMumbaiPage() {
               <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white mb-2 tracking-tighter leading-[1.05]">
-              Ice Bath and Cold Plunge in Dadar, Mumbai
+              Ice Bath in Mumbai: Guided Cold Plunge in Dadar
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
               6-8°C, guided by a physiotherapist from the first breath. 15 minutes is ₹1,500, or 30 minutes with sauna is ₹2,500.
@@ -176,11 +177,11 @@ export default function IceBathMumbaiPage() {
             <div className="lg:col-span-4 lg:sticky lg:top-32">
               <div className="bg-[#1A1A1A] p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-[2.5rem] md:rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#513394]/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <h3 className="text-2xl font-black mb-8 tracking-wide flex items-center gap-3">
-                  <div className="w-2 h-8 bg-[#513394]" />
-                  IDEAL FOR //
+                <SessionPicker initial="ice-bath" source="ice-bath-mumbai" />
+                <h3 className="text-lg font-black mt-8 pt-8 mb-5 border-t border-white/10">
+                  Ideal for
                 </h3>
-                <ul className="space-y-6 mb-12">
+                <ul className="space-y-4">
                   {[
                     'Athletes in heavy training blocks',
                     'Runners and marathon prep',
@@ -199,20 +200,6 @@ export default function IceBathMumbaiPage() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href="https://wa.me/919702368612"
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg group-hover:bg-[#603eb0] mb-3"
-                >
-                  Book on WhatsApp
-                </a>
-                <a
-                  href="tel:+919702368612"
-                  className="block text-center border border-white/20 text-white/80 font-bold px-8 py-4 rounded-2xl transition-all hover:bg-white/10 text-base"
-                >
-                  Call +91 97023 68612
-                </a>
               </div>
             </div>
           </div>
@@ -615,9 +602,14 @@ export default function IceBathMumbaiPage() {
       </section>
 
       <ServiceSchema
-        serviceName="Ice Bath in Mumbai, Supervised Cold Therapy"
-        description="Physiotherapist-supervised cold immersion as part of a clinical contrast therapy protocol at R3BOOT, Dadar East, Mumbai. Infrared sauna (70°C) and ice bath (6–8°C) in Day and Night Cycle sequences."
+        serviceName="Ice Bath in Mumbai"
+        description="Physiotherapist-guided ice bath (cold plunge) at 6-8°C at R3BOOT, Dadar East, Mumbai. Book it on its own for 15 minutes or with infrared sauna for 30 or 60 minutes."
         serviceUrl="https://www.r3boot.in/ice-bath-mumbai"
+        offers={[
+          { name: 'Ice bath only, 15 minutes', price: 1500 },
+          { name: 'Sauna and ice bath, 30 minutes', price: 2500 },
+          { name: 'Sauna and ice bath, 60 minutes', price: 3500 },
+        ]}
       />
       <FAQSchema faqs={iceBathMumbaiFaqs} />
       <BreadcrumbSchema items={[

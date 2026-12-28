@@ -15,6 +15,11 @@ export const infraredSaunaMumbaiFaqs = [
       'Infrared saunas heat your body directly with infrared light rather than heating the air around you. Traditional Finnish saunas usually run at 80-100°C. The R3BOOT infrared sauna is set at 70°C, and we can lower it if you ask.',
   },
   {
+    question: 'Is this a steam bath or steam room?',
+    answer:
+      'No. Our sauna is dry infrared heat at 70°C. A steam room uses hot, wet air at a lower temperature. If you want heat for recovery, or heat followed by an ice bath, our sauna suits that. If you want steam, this is not the right place.',
+  },
+  {
     question: 'How long do you stay in the infrared sauna at R3BOOT?',
     answer:
       'Sauna only is one straight 15-minute round. In a 30-minute Half Cycle, sauna rounds last 4 to 10 minutes. In a 60-minute Full Cycle, they last 6 to 15 minutes. You cool down in the ice bath between rounds. Our team watches how you respond and can lower the temperature if you ask.',

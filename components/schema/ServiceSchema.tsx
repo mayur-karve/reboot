@@ -5,6 +5,8 @@ type ServiceSchemaProps = {
   description: string
   serviceUrl?: string
   areaServed?: string
+  /** Prices in INR, shown on the page. */
+  offers?: { name: string; price: number }[]
 }
 
 export default function ServiceSchema({
@@ -12,6 +14,7 @@ export default function ServiceSchema({
   description,
   serviceUrl,
   areaServed = 'Mumbai',
+  offers,
 }: ServiceSchemaProps) {
   const url = serviceUrl ?? SITE_URL
   const schema = {
@@ -27,6 +30,15 @@ export default function ServiceSchema({
       '@type': 'Place',
       name: areaServed,
     },
+    ...(offers?.length && {
+      offers: offers.map((offer) => ({
+        '@type': 'Offer',
+        name: offer.name,
+        price: offer.price,
+        priceCurrency: 'INR',
+        url,
+      })),
+    }),
   }
 
   return (

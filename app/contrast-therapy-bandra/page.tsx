@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
@@ -106,15 +107,13 @@ export default function ContrastTherapyBandraPage() {
               </div>
             </div>
             <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <div className="bg-[#1A1A1A] p-10 rounded-[3rem] text-white shadow-2xl">
+              <div className="bg-[#1A1A1A] p-6 sm:p-8 rounded-3xl text-white shadow-2xl">
                 <h3 className="text-xl font-black mb-3">FROM BANDRA</h3>
                 <div className="space-y-2 mb-8 text-white/70 text-sm">
                   <p>Bandra → Dadar (road): 15–20 min</p>
                   <p>Bandra station → Dadar: 8 min train</p>
-                  <p>Half Cycle: ₹2,500 · Full Cycle: ₹3,500</p>
                 </div>
-                <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl mb-3">Call to Book</a>
-                <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl">WhatsApp Us</a>
+                <SessionPicker initial="half" source="contrast-therapy-bandra" />
               </div>
             </div>
           </div>

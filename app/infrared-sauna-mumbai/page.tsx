@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { FAQSection } from '@/components/faq-section'
+import { SessionPicker } from '@/components/SessionPicker'
 import { ContrastSessionOptions } from '@/components/ContrastSessionOptions'
 import ServiceSchema from '@/components/schema/ServiceSchema'
 import FAQSchema from '@/components/schema/FAQSchema'
@@ -75,7 +76,7 @@ export default function InfraredSaunaMumbaiPage() {
               <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white mb-2 tracking-tighter leading-[1.05]">
-              Private Infrared Sauna in Dadar, Mumbai
+              Infrared Sauna in Mumbai: Private Sessions in Dadar
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
               70°C, booked just for you, with a physiotherapist on hand. 15 minutes is ₹1,500, or 30 minutes with ice bath is ₹2,500.
@@ -89,7 +90,7 @@ export default function InfraredSaunaMumbaiPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
             <div className="lg:col-span-7">
               <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-8 tracking-tight">
-                A Sauna Session <span className="text-[#513394] dark:text-[#8B5CF6]">Built for Recovery</span>
+                Looking for a Sauna Near You <span className="text-[#513394] dark:text-[#8B5CF6]">in Mumbai?</span>
               </h2>
               <div className="prose prose-xl text-gray-600 dark:text-gray-400 dark:prose-invert max-w-none leading-relaxed space-y-6">
                 <p>
@@ -136,34 +137,8 @@ export default function InfraredSaunaMumbaiPage() {
             </div>
 
             <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <div className="bg-[#1A1A1A] p-10 rounded-[3rem] text-white shadow-2xl">
-                <h3 className="text-xl font-black mb-6 tracking-wide flex items-center gap-3">
-                  <div className="w-2 h-8 bg-[#513394]" />
-                  SESSION PRICING
-                </h3>
-                <div className="space-y-4 mb-8">
-                  <div className="border border-white/10 rounded-2xl p-5">
-                    <p className="text-white/50 text-xs font-black tracking-widest uppercase mb-1">Sauna only</p>
-                    <p className="text-2xl font-black">₹1,500</p>
-                    <p className="text-white/60 text-sm mt-1">15 min · one straight round</p>
-                  </div>
-                  <div className="border border-white/10 rounded-2xl p-5">
-                    <p className="text-white/50 text-xs font-black tracking-widest uppercase mb-1">Half Cycle</p>
-                    <p className="text-2xl font-black">₹2,500</p>
-                    <p className="text-white/60 text-sm mt-1">30 min · 2 ice baths, 2-3 sauna rounds</p>
-                  </div>
-                  <div className="border border-[#513394]/50 rounded-2xl p-5 bg-[#513394]/10">
-                    <p className="text-[#A78BFA] text-xs font-black tracking-widest uppercase mb-1">Full Cycle</p>
-                    <p className="text-2xl font-black">₹3,500</p>
-                    <p className="text-white/60 text-sm mt-1">60 min · 3 ice baths, 3-4 sauna rounds</p>
-                  </div>
-                </div>
-                <a href="tel:+919702368612" className="block text-center bg-[#513394] text-white font-black px-8 py-5 rounded-2xl transition-all hover:scale-[1.02] shadow-xl text-lg mb-3">
-                  Call to Book
-                </a>
-                <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="block text-center bg-[#25D366] text-white font-black px-8 py-4 rounded-2xl transition-all hover:scale-[1.02] text-base">
-                  WhatsApp Us
-                </a>
+              <div className="bg-[#1A1A1A] p-6 sm:p-8 rounded-3xl text-white shadow-2xl">
+                <SessionPicker initial="sauna" source="infrared-sauna-mumbai" />
               </div>
             </div>
           </div>
@@ -194,9 +169,14 @@ export default function InfraredSaunaMumbaiPage() {
       <FAQSection faqs={infraredSaunaMumbaiFaqs} />
 
       <ServiceSchema
-        serviceName="Infrared Sauna Mumbai, Contrast Therapy Heat Phase"
-        description="Physiotherapy-supervised infrared sauna in Dadar East, Mumbai. Hot phase of clinical contrast therapy paired with ice bath at R3BOOT."
+        serviceName="Infrared Sauna in Mumbai"
+        description="Private infrared sauna at 70°C at R3BOOT, Dadar East, Mumbai, with a physiotherapist on hand. Book it on its own for 15 minutes or with an ice bath for 30 or 60 minutes."
         serviceUrl="https://www.r3boot.in/infrared-sauna-mumbai"
+        offers={[
+          { name: 'Infrared sauna only, 15 minutes', price: 1500 },
+          { name: 'Sauna and ice bath, 30 minutes', price: 2500 },
+          { name: 'Sauna and ice bath, 60 minutes', price: 3500 },
+        ]}
       />
       <FAQSchema faqs={infraredSaunaMumbaiFaqs} />
       <BreadcrumbSchema items={[
