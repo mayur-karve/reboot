@@ -5,6 +5,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useTheme } from 'next-themes'
 import { Sun, Moon, ChevronDown } from 'lucide-react'
+import { SeasonBar } from '@/components/marathon/SeasonBar'
+import { useMarathonSeason } from '@/components/marathon/season'
 
 const navLinks = [
   { href: '/about', label: 'About' },
@@ -38,10 +40,12 @@ export default function HomeCopyNavbar() {
   }, [])
 
   const shouldBeSolid = isScrolled || isConnectOpen
+  const season = useMarathonSeason()
 
   return (
     <>
-      <nav className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ${shouldBeSolid
+      <SeasonBar />
+      <nav className={`fixed ${season ? 'top-[52px]' : 'top-0'} left-0 right-0 z-[100] transition-all duration-500 ${shouldBeSolid
         ? 'bg-white/95 dark:bg-[#0A0A0A]/95 backdrop-blur-md py-3 shadow-xl'
         : 'bg-gradient-to-b from-black/70 via-black/20 to-transparent py-6'
         }`}>

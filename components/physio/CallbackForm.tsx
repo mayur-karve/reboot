@@ -28,7 +28,7 @@ declare global {
 }
 
 /** Accepts 10-digit Indian mobiles, with or without +91 / 0 prefix and spaces. */
-function normalisePhone(raw: string): string | null {
+export function normalisePhone(raw: string): string | null {
   const digits = raw.replace(/\D/g, '')
   const local = digits.length === 12 && digits.startsWith('91') ? digits.slice(2) : digits.length === 11 && digits.startsWith('0') ? digits.slice(1) : digits
   return /^[6-9]\d{9}$/.test(local) ? local : null
