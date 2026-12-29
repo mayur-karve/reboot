@@ -835,7 +835,7 @@ export default function SportsMassagePage() {
         <div className="px-4">
           <div
             className="relative rounded-3xl overflow-hidden px-6 pt-7 pb-6"
-            style={{ background: 'linear-gradient(135deg, #2a0d6e 0%, #1a0850 55%, #110638 100%)' }}
+            style={{ background: 'linear-gradient(135deg, #5F3DAB 0%, #513394 50%, #43297C 100%)' }}
           >
             <div
               className="absolute top-0 right-0 w-48 h-48 rounded-full blur-[60px] opacity-30 pointer-events-none"
@@ -847,9 +847,9 @@ export default function SportsMassagePage() {
             />
             <div className="relative">
               <h2 className="text-[26px] font-black text-white leading-tight tracking-tight mb-2">
-                Stop Training on a Body <span className="text-[#A78BFA]">That Needs Maintenance</span>
+                Stop Training on a Body <span className="text-[#D6C8FF]">That Needs Maintenance</span>
               </h2>
-              <p className="text-white/55 text-[13px] leading-relaxed mb-5">
+              <p className="text-white/80 text-[13px] leading-relaxed mb-5">
                 Sports massage at R3BOOT is clinical, not cosmetic. Performed by specialists who understand training load, movement mechanics, and what your body actually needs.
               </p>
               <div className="flex flex-col gap-3">
@@ -864,13 +864,13 @@ export default function SportsMassagePage() {
                   href="https://wa.me/919702368612"
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="flex items-center justify-center gap-2 border border-white/25 text-white font-bold rounded-full py-3.5 text-[15px] tracking-wide"
+                  className="flex items-center justify-center gap-2 border border-white/50 text-white font-bold rounded-full py-3.5 text-[15px] tracking-wide"
                 >
                   <PhoneIcon className="w-4 h-4" />
                   WhatsApp
                 </a>
               </div>
-              <p className="text-center text-white/30 text-[10px] tracking-[0.2em] uppercase mt-4">Dadar, Mumbai</p>
+              <p className="text-center text-white/80 text-[10px] tracking-[0.2em] uppercase mt-4">Dadar, Mumbai</p>
             </div>
           </div>
         </div>

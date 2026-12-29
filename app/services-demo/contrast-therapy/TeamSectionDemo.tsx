@@ -30,7 +30,7 @@ const DEFAULT_MEMBERS: TeamMember[] = [
     description:
       'Every protocol is supervised by a qualified physiotherapist. Your safety, comfort and recovery are in expert hands.',
     image: '/images/trainer2/Trainers/Hiral_parikh.webp',
-    stats: { years: '15+', rating: '5.0 ★' },
+    stats: { years: '17', rating: '5.0 ★' },
   },
   {
     name: 'Dr. Vaishali Rauniyar',

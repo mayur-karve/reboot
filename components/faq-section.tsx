@@ -10,7 +10,7 @@ import {
   Package,
   ChevronDown,
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Reveal, Stagger, StaggerItem, fadeUp, fadeLeft } from '@/components/motion/Reveal';
 
 const DEFAULT_ICONS = [FileText, ShieldCheck, BookOpen, Phone, Package] as const;
@@ -33,6 +33,8 @@ interface FAQSectionProps {
   locations?: FAQMapLocation[];
   /** Centered heading + 2-column FAQ grid (service-page standard) */
   layout?: 'default' | 'grid';
+  /** Grid layout, phones only: show this many first, the rest behind a button. All stay in the HTML. */
+  mobileLimit?: number;
 }
 
 export function FAQSection({
@@ -40,8 +42,10 @@ export function FAQSection({
   showMap = false,
   locations,
   layout = 'default',
+  mobileLimit,
 }: FAQSectionProps = {}) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [showAll, setShowAll] = useState(false);
 
   const faqsWithIcons = (faqsProp ?? [
     {
@@ -86,7 +90,7 @@ export function FAQSection({
       <StaggerItem
         key={index}
         variants={fadeUp}
-        className={`group rounded-2xl border transition-all duration-300 h-fit ${
+        className={`group rounded-2xl border transition-all duration-300 h-fit ${mobileLimit && index >= mobileLimit && !showAll ? 'max-md:hidden' : ''} ${
           isOpen
             ? 'bg-[#F8F9FA] dark:bg-white/[0.05] border-[#513394]/35 dark:border-[#513394]/45 shadow-lg dark:shadow-none'
             : 'bg-white dark:bg-white/[0.025] border-gray-200 dark:border-white/[0.07] hover:border-[#513394]/30 dark:hover:border-white/[0.13]'
@@ -94,6 +98,7 @@ export function FAQSection({
       >
         <button
           onClick={() => toggleFAQ(index)}
+          aria-expanded={isOpen}
           className="flex w-full items-center justify-between p-5 sm:p-6 text-left gap-3"
         >
           <div className="flex items-center gap-3 sm:gap-4 min-w-0">
@@ -126,23 +131,20 @@ export function FAQSection({
           </div>
         </button>
 
-        <AnimatePresence>
-          {isOpen && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: 'auto', opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.3, ease: 'easeOut' }}
-              className="overflow-hidden"
-            >
-              <div className="px-5 sm:px-6 pb-6 pt-0 sm:pl-[4.75rem]">
-                <p className="text-sm sm:text-[15px] leading-relaxed text-gray-500 dark:text-white/50">
-                  {faq.answer}
-                </p>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
+        {/* Always in the HTML (only collapsed) so search and AI crawlers can read the answer. */}
+        <motion.div
+          initial={false}
+          animate={isOpen ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }}
+          transition={{ duration: 0.3, ease: 'easeOut' }}
+          className="overflow-hidden"
+          aria-hidden={!isOpen}
+        >
+          <div className="px-5 sm:px-6 pb-6 pt-0 sm:pl-[4.75rem]">
+            <p className="text-sm sm:text-[15px] leading-relaxed text-gray-500 dark:text-white/50">
+              {faq.answer}
+            </p>
+          </div>
+        </motion.div>
       </StaggerItem>
     );
   };
@@ -150,12 +152,12 @@ export function FAQSection({
   if (layout === 'grid') {
     return (
       <section
-        className={`bg-white dark:bg-[#0A0A0A] py-16 sm:py-20 lg:py-28 transition-colors duration-500 ${
+        className={`bg-white dark:bg-[#0A0A0A] ${mobileLimit ? 'py-10' : 'py-16'} sm:py-20 lg:py-28 transition-colors duration-500 ${
           showMap ? 'pb-8 sm:pb-10' : ''
         }`}
       >
         <div className="container mx-auto px-5 sm:px-6 lg:px-8">
-          <Reveal variants={fadeUp} className="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+          <Reveal variants={fadeUp} className="text-center max-w-2xl mx-auto mb-8 sm:mb-14">
             <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
               FAQ //
             </span>
@@ -187,6 +189,16 @@ export function FAQSection({
           <Stagger className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 lg:gap-5 items-start max-w-6xl mx-auto">
             {faqsWithIcons.map((faq, index) => faqCard(faq, index))}
           </Stagger>
+
+          {mobileLimit && !showAll && faqsWithIcons.length > mobileLimit && (
+            <button
+              type="button"
+              onClick={() => setShowAll(true)}
+              className="md:hidden mt-4 w-full rounded-full border border-[#513394]/40 dark:border-[#A78BFA]/40 py-3.5 text-[15px] font-bold text-[#513394] dark:text-[#A78BFA]"
+            >
+              Show all {faqsWithIcons.length} questions
+            </button>
+          )}
 
           {showMap && (
             <div className="relative rounded-3xl overflow-hidden border border-gray-200 dark:border-white/[0.08] min-h-[240px] sm:min-h-[280px] w-full mt-10 max-w-6xl mx-auto">

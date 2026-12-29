@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { getPostBySlug, client, urlFor } from "@/sanity/lib/client";
 import BlogPostingSchema from "@/components/schema/BlogPostingSchema";
 import FAQSchema from "@/components/schema/FAQSchema";
@@ -45,7 +46,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     const post = await client.fetch(query, { slug });
 
     if (!post) {
-        return { title: "Blog | R3BOOT", description: "This blog post does not exist." };
+        notFound();
     }
 
     const headline = blogHeadline(post.title)
@@ -68,20 +69,8 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
     const params = await props.params;
     const post = await getPostBySlug(params.slug);
 
-    if (!post) {
-        return (
-            <div className="min-h-screen flex flex-col items-center justify-center p-6 dark:bg-[#0A0A0A]">
-                <h1 className="text-4xl font-black text-gray-900 dark:text-white mb-4">Article Not Found</h1>
-                <p className="text-gray-500 dark:text-gray-400 mb-8 font-medium">The post you&apos;re looking for might have been moved or deleted.</p>
-                <Link
-                    href="/blog"
-                    className="bg-[#513394] text-white px-8 py-3 rounded-full font-bold hover:opacity-90 transition-all shadow-xl shadow-[#513394]/20"
-                >
-                    Back to Blog
-                </Link>
-            </div>
-        );
-    }
+    // A real 404 status: rendering a message here returned 200, which search engines treat as a live page.
+    if (!post) notFound();
 
     const thumbnailUrl = post.mainImage ? urlFor(post.mainImage).url() : undefined;
     const tocItems = extractH2Headings(post.body);

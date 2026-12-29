@@ -1,62 +1,54 @@
+import { PHYSIO_PRICE_LABEL, PHYSIO_SESSION_MINUTES } from '@/lib/physio/pricing'
+
+/** City-wide questions people ask Google and ChatGPT about physiotherapy. Clinic logistics live in the location FAQs. */
 export const physiotherapyFaqs = [
   {
-    question: 'Which is a good physiotherapy clinic in Mumbai for sports injuries and clinical rehab?',
-    answer:
-      'Look for a clinic with named specialists, a full assessment before treatment, and progressive rehab, not only short symptom-relief sessions. R3BOOT in Dadar East offers clinical physiotherapy with sports injury rehab, post-surgery recovery, dry needling, and aquatic rehabilitation under one team. Sessions are led by physiotherapists including Dr. Hiral Parikh (BPT, 17 years).',
+    question: 'How much does a physiotherapy session cost in Mumbai?',
+    answer: `Clinic listings for Mumbai commonly show about ₹600 to ₹2,500 a session. The gap mostly comes down to session length, the physiotherapist's experience and whether you have them to yourself. At R3BOOT, ${PHYSIO_SESSION_MINUTES} minutes one to one is ${PHYSIO_PRICE_LABEL}, and the first visit includes both the assessment and your first treatment.`,
   },
   {
-    question: 'Where is R3BOOT physiotherapy located in Mumbai?',
+    question: 'How do I choose a good physiotherapist in Mumbai?',
     answer:
-      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014, about 5 minutes from Dadar station. Clients commonly visit from Bandra, Lower Parel, Worli, Parel, Matunga, Sion, Andheri, Thane, and Navi Mumbai.',
-  },
-  {
-    question: 'How much does a physiotherapy session cost in Mumbai at R3BOOT?',
-    answer:
-      'A 45-minute physiotherapy session at R3BOOT is ₹2,000. Call or WhatsApp +91 97023 68612 to book.',
-  },
-  {
-    question: 'How do I book a physiotherapy appointment at R3BOOT Dadar?',
-    answer:
-      'Call +91 97023 68612 or WhatsApp the same number to book. No doctor referral is required. Share your concern when booking so the team can allocate the right session length. Appointment-based booking is recommended over walk-ins.',
-  },
-  {
-    question: 'What are the physiotherapy clinic hours at R3BOOT?',
-    answer:
-      'Monday and Tuesday: 8:00 AM to 9:00 PM. Wednesday: 8:00 AM to 4:00 PM. Thursday to Saturday: 8:00 AM to 9:00 PM. Sunday: 1:00 PM to 9:00 PM. Evening and weekend slots are available for working professionals and athletes.',
-  },
-  {
-    question: 'What should I expect in my first physiotherapy session at R3BOOT?',
-    answer:
-      'A full session typically lasts 45 to 60 minutes. The first visit focuses on understanding your pain, what aggravates it, what eases it, and which structures are driving it. You then receive hands-on treatment where appropriate and a clear next-step plan with goals and expected timelines.',
-  },
-  {
-    question: 'Does R3BOOT offer physiotherapy for sports injury rehabilitation in Mumbai?',
-    answer:
-      'Yes. R3BOOT specialises in sports and musculoskeletal physiotherapy for runners, gym athletes, cricketers, and field-sport players. Common cases include knee pain, shoulder injuries, hamstring strains, back pain from training load, and return-to-sport rehab after injury or surgery.',
-  },
-  {
-    question: 'Can I get post-surgery physiotherapy at R3BOOT in Mumbai?',
-    answer:
-      'Yes. R3BOOT provides structured post-surgery physiotherapy for ACL reconstruction, joint replacement, rotator cuff repair, spinal procedures, and similar cases. Bring your surgical notes or imaging if you have them. Aquatic rehabilitation is available when land loading is still difficult.',
-  },
-  {
-    question: 'What physiotherapy treatments does R3BOOT offer?',
-    answer:
-      'Treatment is selected from your assessment findings. Common methods include manual therapy (joint mobilisation plus soft tissue and deep tissue work), dry needling, exercise therapy with banded and weighted progressions, postural and movement assessment, and aquatic rehabilitation. Recovery modalities can be combined in the same visit when useful.',
-  },
-  {
-    question: 'Does R3BOOT offer dry needling and aquatic physiotherapy in Mumbai?',
-    answer:
-      'Yes. Dry needling is used as part of a broader plan for trigger-point related pain and neuromuscular issues. Aquatic rehabilitation uses water-based loading for post-surgical patients and anyone who cannot tolerate full land loading yet. Both are physiotherapist-supervised.',
+      'Ask four things before you book: who will treat you and what they are qualified in, how long you get with them, whether they assess before treating, and how they will measure progress. A good physiotherapist gives you an estimate of sessions, exercises to do at home, and a clear point at which you stop coming.',
   },
   {
     question: 'How many physiotherapy sessions will I need?',
     answer:
-      'It depends on your condition, how long it has been present, and your goals. After the initial assessment, your physiotherapist gives a realistic estimate for your presentation. Acute sports injuries often need fewer sessions than long-standing chronic pain or post-surgical rehab.',
+      'As a guide, recent back pain often takes 4 to 8 sessions, desk-related neck pain 4 to 6, knee pain 6 to 12, and shoulder problems 6 to 10 over 6 to 12 weeks. Long-standing pain and rehab after surgery take longer. You get an estimate for your own case at the first visit.',
   },
   {
-    question: 'Do I need a doctor referral for physiotherapy at R3BOOT?',
+    question: 'How long until physiotherapy starts to work?',
     answer:
-      'No. You can book directly. If you have recent imaging, surgical discharge notes, or previous physiotherapy reports, bring them to your first session so the assessment is faster and more precise.',
+      'Many people notice some change within the first few sessions, usually easier movement before the pain fully settles. Strength and tendon problems need weeks of steady loading. If nothing has changed after three or four sessions, your physiotherapist should reassess and change the plan, or refer you to a doctor.',
+  },
+  {
+    question: 'Does physiotherapy hurt, and are there side effects?',
+    answer:
+      'It should not be severely painful. Some discomfort during hands-on work or exercise is common, and mild soreness for a day or two afterwards is normal. Dry needling can leave a small bruise. Tell your physiotherapist if pain is sharp, spreading or still worse after 48 hours, so the plan can be adjusted.',
+  },
+  {
+    question: 'What should I tell my physiotherapist at the first visit?',
+    answer:
+      'When it started, what makes it better or worse, whether it wakes you at night, any numbness or weakness, past injuries and surgery, medicines you take, and what you want to get back to. Mention pregnancy, a pacemaker, blood thinners, osteoporosis or a history of cancer, because they change which treatments are safe.',
+  },
+  {
+    question: 'What should I wear, and will I need to undress?',
+    answer:
+      'Wear something you can move in. Shorts help for knee, hip and ankle problems, and a sleeveless top or vest helps for the neck and shoulder. You only need to uncover the area being assessed, and you can say no or ask for a pause at any time.',
+  },
+  {
+    question: 'What should I avoid after a physiotherapy session?',
+    answer:
+      'Skip very heavy training of the treated area for about 24 hours if it feels sore, and avoid adding new exercises beyond the plan you were given. Complete rest is rarely needed. Normal walking and light movement usually help the soreness settle.',
+  },
+  {
+    question: 'Do I need a doctor referral or a scan before physiotherapy?',
+    answer:
+      'No referral is needed to book at R3BOOT, and most muscle and joint pain can be assessed without a scan. If you already have an MRI, X-ray or surgical notes, bring them. If the assessment suggests you need imaging or a specialist, we tell you.',
+  },
+  {
+    question: 'Which R3BOOT clinic should I choose, Dadar or Lower Parel?',
+    answer:
+      'Choose Dadar East for evening or Sunday appointments and for rehab on the aqua treadmill. Choose Lower Parel for a slot before work from 7:15 AM, or if you are around Prabhadevi, Worli or Lower Parel. The session length and price are the same at both.',
   },
 ]

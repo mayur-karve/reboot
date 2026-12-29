@@ -280,6 +280,8 @@ const comparisonRows: ComparisonRow[] = [
 
 // All verified to exist as blog slugs in the repo.
 const relatedReads = [
+    { href: '/blog/pain-on-outside-of-knee', title: "Pain on the outside of the knee" },
+    { href: '/blog/runners-knee-before-mumbai-marathon', title: "Runner's knee before the Mumbai Marathon" },
     { href: '/blog/sports-massage-before-after-marathon', title: 'Sports massage before and after a marathon' },
     { href: '/blog/shivaji-park-runners-recovery-guide', title: "Shivaji Park runners' recovery guide" },
     { href: '/blog/hyrox-training-injury-prevention', title: 'HYROX training injury prevention' },
@@ -735,14 +737,14 @@ export default function ItBandSyndromePhysiotherapyPage() {
             <section className="py-14 lg:py-20 px-4 bg-white dark:bg-[#0A0A0A]">
                 <div
                     className="relative max-w-6xl mx-auto rounded-3xl overflow-hidden px-6 py-10 sm:px-12 sm:py-14 text-center"
-                    style={{ background: 'linear-gradient(135deg, #2a0d6e 0%, #1a0850 55%, #110638 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #5F3DAB 0%, #513394 50%, #43297C 100%)' }}
                 >
                     <div className="absolute top-0 right-0 w-56 h-56 rounded-full blur-[70px] opacity-30 pointer-events-none" style={{ background: '#7c3aed' }} />
                     <div className="relative">
                         <h2 className="text-[26px] sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight mb-3">
-                            Do not run through it. <span className="text-[#A78BFA]">Find out what it needs.</span>
+                            Do not run through it. <span className="text-[#D6C8FF]">Find out what it needs.</span>
                         </h2>
-                        <p className="text-white/60 text-[14px] sm:text-lg leading-relaxed mb-7 max-w-xl mx-auto">
+                        <p className="text-white/80 text-[14px] sm:text-lg leading-relaxed mb-7 max-w-xl mx-auto">
                             Book a {PHYSIO_SESSION_MINUTES}-minute IT band assessment and first treatment. Bring running shoes and your recent
                             weekly mileage. No referral needed.
                         </p>
@@ -758,12 +760,12 @@ export default function ItBandSyndromePhysiotherapyPage() {
                                 href={WA_HREF}
                                 target="_blank"
                                 rel="nofollow noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white font-bold rounded-full px-8 py-3.5 text-[15px] tracking-wide hover:bg-white/10 transition-colors"
+                                className="inline-flex items-center justify-center gap-2 border border-white/50 text-white font-bold rounded-full px-8 py-3.5 text-[15px] tracking-wide hover:bg-white/10 transition-colors"
                             >
                                 WhatsApp
                             </a>
                         </div>
-                        <p className="text-white/35 text-[10px] tracking-[0.2em] uppercase mt-5">Dadar East · Lower Parel</p>
+                        <p className="text-white/80 text-[10px] tracking-[0.2em] uppercase mt-5">Dadar East · Lower Parel</p>
                     </div>
                 </div>
             </section>
