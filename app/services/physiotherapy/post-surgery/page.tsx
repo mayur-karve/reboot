@@ -642,14 +642,14 @@ export default function PostSurgeryPhysiotherapyPage() {
             <section className="py-14 lg:py-20 px-4 bg-white dark:bg-[#0A0A0A]">
                 <div
                     className="relative max-w-6xl mx-auto rounded-3xl overflow-hidden px-6 py-10 sm:px-12 sm:py-14 text-center"
-                    style={{ background: 'linear-gradient(135deg, #2a0d6e 0%, #1a0850 55%, #110638 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #5F3DAB 0%, #513394 50%, #43297C 100%)' }}
                 >
                     <div className="absolute top-0 right-0 w-56 h-56 rounded-full blur-[70px] opacity-30 pointer-events-none" style={{ background: '#7c3aed' }} />
                     <div className="relative">
                         <h2 className="text-[26px] sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight mb-3">
-                            The operation is done. <span className="text-[#A78BFA]">Now rebuild the joint.</span>
+                            The operation is done. <span className="text-[#D6C8FF]">Now rebuild the joint.</span>
                         </h2>
-                        <p className="text-white/60 text-[14px] sm:text-lg leading-relaxed mb-7 max-w-xl mx-auto">
+                        <p className="text-white/80 text-[14px] sm:text-lg leading-relaxed mb-7 max-w-xl mx-auto">
                             Book a {PHYSIO_SESSION_MINUTES}-minute assessment and first treatment. Bring your discharge papers and your
                             surgeon&apos;s protocol. No referral needed.
                         </p>
@@ -665,12 +665,12 @@ export default function PostSurgeryPhysiotherapyPage() {
                                 href={WA_HREF}
                                 target="_blank"
                                 rel="nofollow noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white font-bold rounded-full px-8 py-3.5 text-[15px] tracking-wide hover:bg-white/10 transition-colors"
+                                className="inline-flex items-center justify-center gap-2 border border-white/50 text-white font-bold rounded-full px-8 py-3.5 text-[15px] tracking-wide hover:bg-white/10 transition-colors"
                             >
                                 WhatsApp
                             </a>
                         </div>
-                        <p className="text-white/35 text-[10px] tracking-[0.2em] uppercase mt-5">Dadar East · Lower Parel</p>
+                        <p className="text-white/80 text-[10px] tracking-[0.2em] uppercase mt-5">Dadar East · Lower Parel</p>
                     </div>
                 </div>
             </section>

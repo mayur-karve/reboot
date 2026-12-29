@@ -435,26 +435,26 @@ export default function L4L5DiscBulgeMumbaiPage() {
         <div className="px-4">
           <div
             className="relative rounded-3xl overflow-hidden px-6 pt-7 pb-6"
-            style={{ background: 'linear-gradient(135deg, #2a0d6e 0%, #1a0850 55%, #110638 100%)' }}
+            style={{ background: 'linear-gradient(135deg, #5F3DAB 0%, #513394 50%, #43297C 100%)' }}
           >
             <div className="relative">
               <h2 className="text-[26px] font-black text-white leading-tight tracking-tight mb-2">
                 Book a physio assessment{' '}
-                <span className="text-[#A78BFA]">in Mumbai</span>
+                <span className="text-[#D6C8FF]">in Mumbai</span>
               </h2>
-              <p className="text-white/55 text-[13px] leading-relaxed mb-5">
-                R3BOOT, Dadar. Bring your MRI if you have one. Our physiotherapists will tell you honestly if this is the right starting point — or if you need a doctor first.
+              <p className="text-white/80 text-[13px] leading-relaxed mb-5">
+                R3BOOT, Dadar. Bring your MRI if you have one. Our physiotherapists will tell you honestly if this is the right starting point - or if you need a doctor first.
               </p>
               <div className="flex flex-col gap-3">
                 <a href="tel:+919702368612" className="flex items-center justify-center gap-2 bg-white text-[#513394] font-black rounded-full py-3.5 text-[15px]">
                   <PhoneIcon className="w-4 h-4" />
                   Call to Book
                 </a>
-                <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="flex items-center justify-center gap-2 border border-white/25 text-white font-bold rounded-full py-3.5 text-[15px]">
+                <a href="https://wa.me/919702368612" target="_blank" rel="nofollow noopener noreferrer" className="flex items-center justify-center gap-2 border border-white/50 text-white font-bold rounded-full py-3.5 text-[15px]">
                   WhatsApp
                 </a>
               </div>
-              <p className="text-center text-white/30 text-[10px] tracking-[0.2em] uppercase mt-4">Dadar, Mumbai</p>
+              <p className="text-center text-white/80 text-[10px] tracking-[0.2em] uppercase mt-4">Dadar, Mumbai</p>
             </div>
           </div>
         </div>

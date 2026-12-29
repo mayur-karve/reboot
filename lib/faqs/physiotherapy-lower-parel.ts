@@ -1,37 +1,38 @@
+import { PHYSIO_PRICE_LABEL, PHYSIO_SESSION_MINUTES } from '@/lib/physio/pricing'
+
 export const physiotherapyLowerParelFaqs = [
   {
-    question: 'Where is R3BOOT physiotherapy in Lower Parel?',
+    question: 'Where is the R3BOOT physiotherapy clinic in Lower Parel?',
     answer:
-      'R3BOOT Lower Parel / Prabhadevi is at Lodha Signet, A-303, Senapati Bapat Marg, West, Mumbai 400013. It sits on the Western line corridor near Prabhadevi, convenient for Lower Parel, Worli, Kamala Mills, Phoenix Mills, and BKC. Book on +91 97023 68612 by call or WhatsApp.',
+      'At Lodha Signet, A-303, Senapati Bapat Marg, Prabhadevi West, Mumbai 400013. Prabhadevi is the closest station on the Western line. By road it is on Senapati Bapat Marg, which connects to Worli and Kamala Mills.',
   },
   {
-    question: 'What are physiotherapy hours at Lower Parel?',
+    question: 'Can I see a physiotherapist before work in Lower Parel?',
     answer:
-      'Physiotherapy at Lower Parel runs 7:15 am to 3:30 pm. Contrast therapy, sports massage, counselling, and Pilates are available by appointment into the evening (to 9:00 pm, Monday to Saturday). The clinic is closed on Sunday. Confirm the slot when you book.',
+      'Yes. The first physiotherapy slot is 7:15 AM, Monday to Saturday, and the last bookings finish by 3:30 PM. For an evening or Sunday session, book our Dadar East clinic instead.',
   },
   {
-    question: 'Is this the same team as Dadar?',
-    answer:
-      'Yes. R3BOOT is one clinical team across two studios. Dadar East (Palai Plaza) is the flagship with aqua therapy on-site. Lower Parel offers physiotherapy, sports massage, and contrast therapy at Lodha Signet. Your assessment and plan follow the same clinical standard at both locations.',
+    question: 'How much does physiotherapy cost in Lower Parel?',
+    answer: `A ${PHYSIO_SESSION_MINUTES}-minute one-to-one session at R3BOOT Lower Parel is ${PHYSIO_PRICE_LABEL}. The first visit includes the assessment and your first treatment. The price is the same at our Dadar clinic.`,
   },
   {
-    question: 'Do I need a referral for physiotherapy in Lower Parel?',
+    question: 'Who is the physiotherapist at R3BOOT Lower Parel?',
     answer:
-      'No referral is needed. Book directly. Bring any recent imaging or specialist reports if you have them. First physiotherapy session is typically 45 to 60 minutes.',
+      'Dr. Hiral Parikh is the Senior Physiotherapist at R3BOOT Lower Parel. She has 17 years of practice, including 11 as a registered physiotherapist in Canada, and treats sports injuries, spinal nerve pain and post-surgery rehab. She is also qualified in vestibular rehab for vertigo and in concussion management.',
   },
   {
-    question: 'Who should book Lower Parel instead of Dadar?',
+    question: 'Can physiotherapy help neck and back pain from desk work?',
     answer:
-      'Choose Lower Parel if you live or work in Lower Parel, Prabhadevi, Worli, Kamala Mills, Phoenix Mills, or BKC and want a shorter commute. Choose Dadar if you need aquatic rehabilitation, or if Dadar Central / East is easier for you. Condition-specific care (back, knee, neck, shoulder, sports, post-surgery) is available at both.',
+      'Usually, yes. Desk-related neck pain often takes 4 to 6 sessions and recent back pain 4 to 8. Treatment combines hands-on work to ease the stiffness with strength work so it does not come back, plus changes to how long you sit in one position.',
   },
   {
-    question: 'How much does physiotherapy cost at Lower Parel?',
+    question: 'Do I need a doctor referral or a scan first?',
     answer:
-      'A 45-minute physiotherapy session at R3BOOT is ₹2,000. Call or WhatsApp +91 97023 68612 to book.',
+      'No. You can book directly. If you have an MRI, X-ray or surgical notes, bring them. If your assessment suggests you need a scan or a specialist, we tell you at that visit.',
   },
   {
     question: 'Is aqua therapy available at Lower Parel?',
     answer:
-      'Aquatic rehabilitation is at Dadar East only. If your plan needs the aqua treadmill or water-based loading, we will schedule those sessions at Dadar and keep land-based physiotherapy at the studio that suits your commute.',
+      'No. The aqua treadmill is only at our Dadar East clinic. If your plan needs water-based rehab, those sessions are booked at Dadar and the rest can stay at Lower Parel.',
   },
 ]

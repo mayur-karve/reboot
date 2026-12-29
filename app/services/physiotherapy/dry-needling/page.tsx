@@ -205,6 +205,7 @@ const comparisonRows: ComparisonRow[] = [
 ]
 
 const relatedReads = [
+    { href: '/blog/is-dry-needling-safe', tag: "Safety", title: "Is dry needling safe?" },
     { href: '/blog/frozen-shoulder-stages-dry-needling', tag: 'Shoulder', title: 'Frozen shoulder stages and where dry needling fits' },
     { href: '/blog/pickleball-elbow-treatment', tag: 'Elbow', title: 'Pickleball elbow: what it is and how it is treated' },
     { href: '/blog/physiotherapist-guide-shoulder-joint-pain-relief', tag: 'Shoulder', title: 'A physiotherapist guide to shoulder joint pain' },
@@ -619,14 +620,14 @@ export default function DryNeedlingPage() {
             <section className="py-14 lg:py-20 px-4 bg-white dark:bg-[#0A0A0A]">
                 <div
                     className="relative max-w-6xl mx-auto rounded-3xl overflow-hidden px-6 py-10 sm:px-12 sm:py-14 text-center"
-                    style={{ background: 'linear-gradient(135deg, #2a0d6e 0%, #1a0850 55%, #110638 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #5F3DAB 0%, #513394 50%, #43297C 100%)' }}
                 >
                     <div className="absolute top-0 right-0 w-56 h-56 rounded-full blur-[70px] opacity-30 pointer-events-none" style={{ background: '#7c3aed' }} />
                     <div className="relative">
                         <h2 className="text-[26px] sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight mb-3">
-                            Find out if <span className="text-[#A78BFA]">dry needling suits you.</span>
+                            Find out if <span className="text-[#D6C8FF]">dry needling suits you.</span>
                         </h2>
-                        <p className="text-white/60 text-[14px] sm:text-lg leading-relaxed mb-7 max-w-xl mx-auto">
+                        <p className="text-white/80 text-[14px] sm:text-lg leading-relaxed mb-7 max-w-xl mx-auto">
                             Book a {PHYSIO_SESSION_MINUTES}-minute assessment and first treatment. Dry needling is included when it fits, at no extra fee. No referral needed.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -641,12 +642,12 @@ export default function DryNeedlingPage() {
                                 href={WA_HREF}
                                 target="_blank"
                                 rel="nofollow noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white font-bold rounded-full px-8 py-3.5 text-[15px] tracking-wide hover:bg-white/10 transition-colors"
+                                className="inline-flex items-center justify-center gap-2 border border-white/50 text-white font-bold rounded-full px-8 py-3.5 text-[15px] tracking-wide hover:bg-white/10 transition-colors"
                             >
                                 WhatsApp
                             </a>
                         </div>
-                        <p className="text-white/35 text-[10px] tracking-[0.2em] uppercase mt-5">Dadar East · Lower Parel</p>
+                        <p className="text-white/80 text-[10px] tracking-[0.2em] uppercase mt-5">Dadar East · Lower Parel</p>
                     </div>
                 </div>
             </section>
