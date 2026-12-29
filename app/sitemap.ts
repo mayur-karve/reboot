@@ -85,7 +85,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // City-wide service hubs. Duplicate landings 301 to these URLs.
     {
       url: `${BASE_URL}/services/physiotherapy`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-30'),
       changeFrequency: 'monthly',
       priority: 0.95,
     },
@@ -231,13 +231,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/physiotherapy-dadar-mumbai`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-30'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/physiotherapy-lower-parel`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-12-30'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },

@@ -70,6 +70,8 @@ type Props = {
   className?: string
   /** hrefs to leave out, e.g. the current page */
   exclude?: string[]
+  /** Phones: labels only, to keep a long list short. */
+  compactMobile?: boolean
 }
 
 /** Condition entry points for physiotherapy. Used high on the hub and on location pages. */
@@ -79,6 +81,7 @@ export function PhysioConditionGrid({
   subheading = 'Pick the closest match to see how we assess and treat it.',
   className = '',
   exclude = [],
+  compactMobile = false,
 }: Props) {
   return (
     <section
@@ -100,18 +103,18 @@ export function PhysioConditionGrid({
           <p className="text-sm sm:text-base text-gray-500 dark:text-gray-400">{subheading}</p>
         </div>
 
-        <ul className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+        <ul className={`grid grid-cols-2 lg:grid-cols-3 sm:gap-4 ${compactMobile ? 'gap-2' : 'gap-3'}`}>
           {PHYSIO_CONDITIONS.filter((c) => !exclude.includes(c.href)).map((c) => (
             <li key={c.href}>
               <Link
                 href={c.href}
-                className="group flex h-full items-start justify-between gap-3 rounded-2xl border border-gray-100 dark:border-white/[0.08] bg-[#F8F9FA] dark:bg-white/[0.04] p-4 sm:p-5 transition-colors hover:border-[#513394]/40 dark:hover:border-[#A78BFA]/40"
+                className={`group flex h-full justify-between gap-3 rounded-2xl border border-gray-100 dark:border-white/[0.08] sm:p-5 sm:items-start ${compactMobile ? 'items-center px-3.5 py-3 bg-white' : 'items-start p-4 bg-[#F8F9FA]'} dark:bg-white/[0.04] transition-colors hover:border-[#513394]/40 dark:hover:border-[#A78BFA]/40`}
               >
                 <span className="min-w-0">
                   <span className="block font-black text-[15px] sm:text-[17px] text-gray-900 dark:text-white leading-snug group-hover:text-[#513394] dark:group-hover:text-[#A78BFA] transition-colors">
                     {c.label}
                   </span>
-                  <span className="mt-1 block text-[12px] sm:text-sm text-gray-500 dark:text-gray-400 leading-snug">
+                  <span className={`mt-1 text-[12px] sm:text-sm text-gray-500 dark:text-gray-400 leading-snug ${compactMobile ? 'hidden sm:block' : 'block'}`}>
                     {c.detail}
                   </span>
                 </span>

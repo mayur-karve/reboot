@@ -7,7 +7,16 @@ type ServiceSchemaProps = {
   areaServed?: string
   /** Prices in INR, shown on the page. */
   offers?: { name: string; price: number }[]
+  /** Clinic that delivers the service. City-wide pages list both. */
+  clinics?: ('dadar' | 'lower-parel')[]
+  serviceType?: string
+  image?: string
 }
+
+const CLINIC_IDS = {
+  dadar: `${SITE_URL}/#organization`,
+  'lower-parel': `${SITE_URL}/#organization-lower-parel`,
+} as const
 
 export default function ServiceSchema({
   serviceName,
@@ -15,6 +24,9 @@ export default function ServiceSchema({
   serviceUrl,
   areaServed = 'Mumbai',
   offers,
+  clinics = ['dadar'],
+  serviceType,
+  image,
 }: ServiceSchemaProps) {
   const url = serviceUrl ?? SITE_URL
   const schema = {
@@ -23,9 +35,9 @@ export default function ServiceSchema({
     name: serviceName,
     description,
     url,
-    provider: {
-      '@id': `${SITE_URL}/#organization`,
-    },
+    ...(serviceType && { serviceType }),
+    ...(image && { image: image.startsWith('http') ? image : `${SITE_URL}${image}` }),
+    provider: clinics.length === 1 ? { '@id': CLINIC_IDS[clinics[0]] } : clinics.map((c) => ({ '@id': CLINIC_IDS[c] })),
     areaServed: {
       '@type': 'Place',
       name: areaServed,
