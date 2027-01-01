@@ -38,6 +38,7 @@ const GROUPS: FooterGroup[] = [
       { label: 'Contrast Therapy Lower Parel', href: '/contrast-therapy-lower-parel' },
       { label: 'Contrast Therapy Andheri', href: '/contrast-therapy-andheri' },
       { label: 'Contrast Therapy Worli', href: '/contrast-therapy-worli' },
+      { label: 'Contrast Therapy Wadala', href: '/contrast-therapy-wadala' },
       { label: 'Ice Bath and Cold Plunge Mumbai', href: '/ice-bath-mumbai' },
       { label: 'Infrared Sauna Mumbai', href: '/infrared-sauna-mumbai' },
       { label: 'Compression Therapy', href: '/services/compression-therapy' },

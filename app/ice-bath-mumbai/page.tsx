@@ -1,622 +1,230 @@
-import Image from 'next/image'
+import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Metadata } from 'next'
-import { services } from '@/lib/services'
+import { Flame, Snowflake, Timer, Wind } from 'lucide-react'
 import { FAQSection } from '@/components/faq-section'
-import { SessionPicker } from '@/components/SessionPicker'
-import { ContrastSessionOptions } from '@/components/ContrastSessionOptions'
-import PhysiotherapyTeam from '@/components/PhysiotherapyTeam'
-import ServiceSchema from '@/components/schema/ServiceSchema'
-import FAQSchema from '@/components/schema/FAQSchema'
+import { Accent, FeatureSplit, PhysioCta, PhysioReviews, PhysioSection, QuickAnswer, whatsappHref } from '@/components/physio/landing'
+import { CompareTable, FactCards, PICKER_BUTTON, PickerAnswer, RecoveryHero, RecoveryReads, bookButton, SessionTimeline, TwoClinics, VisitPlan } from '@/components/recovery/landing'
+import { AnswerPicker } from '@/components/recovery/SessionPicker'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
+import FAQSchema from '@/components/schema/FAQSchema'
+import ServiceSchema from '@/components/schema/ServiceSchema'
 import { iceBathMumbaiFaqs } from '@/lib/faqs/ice-bath-mumbai'
+import { OFFERS, PHOTOS } from '@/lib/recovery-content'
+import { reviews } from '@/lib/reviews'
+
+const PATH = '/ice-bath-mumbai'
+const TITLE = 'Ice Bath Mumbai | Guided Cold Plunge, Dadar & Lower Parel'
+const DESCRIPTION =
+  'First ice bath? We coach your breathing and time every round at 6-8°C. Shorts, towels and a shower provided. See prices and check slots on WhatsApp.'
 
 export const metadata: Metadata = {
-  title: 'Ice Bath Mumbai | Cold Plunge in Dadar, ₹1,500 | R3BOOT',
-  description:
-    'Ice bath and cold plunge at 6-8°C near Dadar station, guided by a physiotherapist. 15 min ice bath ₹1,500, 30 min with sauna ₹2,500. Beginners welcome.',
-  alternates: { canonical: '/ice-bath-mumbai' },
-  keywords: [
-    'ice bath mumbai',
-    'ice bath near me',
-    'ice bath',
-    'cold immersion mumbai',
-    'cold therapy mumbai',
-    'ice bath dadar',
-    'supervised ice bath mumbai',
-    'cold plunge mumbai',
-    'cold water therapy mumbai',
-    'ice bath navi mumbai',
-  ],
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: PATH },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: `https://www.r3boot.in${PATH}`, images: [PHOTOS.iceBathHero] },
 }
 
-const otherServices = services.filter((s) => s.slug !== 'contrast-therapy').slice(0, 4)
-
-const whyColdWorks = [
+const TIMING = [
   {
-    title: 'Vasoconstriction',
-    description:
-      'Cold causes blood vessels to constrict rapidly, pushing blood away from muscle tissue and reducing acute inflammation and swelling.',
+    value: 'event',
+    title: 'Race, match or long run',
+    hint: 'Legs are heavy',
+    panel: (
+      <PickerAnswer verdict="Good time" title="Come today or tomorrow" cta={bookButton('Check slots for today or tomorrow', 'Hi R3BOOT, I just had a race or match and want an ice bath (15 min) today or tomorrow. What slots do you have?')}>
+        <p>This is where cold water has the best support. In studies, people were less sore over the next few days than people who only rested, and the effect was larger after running.</p>
+        <p>Eat and drink something first, then come in. If you have another match tomorrow, this is the session to book.</p>
+        <p><b>Skip it if</b> you still feel dizzy, sick or overheated after the event. Get checked first.</p>
+      </PickerAnswer>
+    ),
   },
   {
-    title: 'Less soreness',
-    description:
-      'Cold water after hard training can reduce how sore your muscles feel over the next day or two compared with resting alone.',
+    value: 'lifting',
+    title: 'Heavy weights',
+    hint: 'Gym or strength day',
+    panel: (
+      <PickerAnswer wait verdict="Wait a few hours" title="Not straight after lifting" cta={bookButton('Check slots for my rest day', 'Hi R3BOOT, I lift weights and want an ice bath (15 min) on a rest day. What slots do you have?')}>
+        <p>Regular cold water right after strength training can slow muscle and strength gains. One <a href="https://pubmed.ncbi.nlm.nih.gov/26174323/" target="_blank" rel="noopener noreferrer">12-week study</a> found exactly that, so we would rather you come at the right time.</p>
+        <p>Leave several hours, or use a rest day. One session now and then will not undo your training. The habit is what matters.</p>
+        <p><b>Want something today?</b> The <Link href="/infrared-sauna-mumbai">infrared sauna</Link> is the easier choice after weights.</p>
+      </PickerAnswer>
+    ),
   },
   {
-    title: 'Alertness',
-    description:
-      'Cold switches on your fight-or-flight response, so you come out alert. Slow breathing helps you stay calm through it.',
+    value: 'rest',
+    title: 'Nothing much',
+    hint: 'Rest day or desk day',
+    panel: (
+      <PickerAnswer verdict="Good time" title="A rest day is ideal" cta={bookButton('Check slots for my rest day', 'Hi R3BOOT, I want to book an ice bath (15 min) on a rest day. What slots do you have?')}>
+        <p>There is no training to get in the way of, and no rush. It is also the calmest way to try your first one.</p>
+        <p>Most people step out wide awake, so a morning or afternoon slot works better than late at night. If you want to wind down in the evening, book <Link href="/services/contrast-therapy">sauna and ice bath</Link> and finish in the warm.</p>
+      </PickerAnswer>
+    ),
   },
   {
-    title: 'Temperature-gated inflammation',
-    description:
-      'Reducing muscle temperature slows the inflammatory cascade from training stress, producing measurable reductions in perceived soreness within 24 hours.',
+    value: 'hurt',
+    title: 'I hurt something',
+    hint: 'One spot, sharp or swollen',
+    panel: (
+      <PickerAnswer wait verdict="Get it checked first" title="An ice bath will not fix an injury" cta={<Link href="/services/physiotherapy" className={PICKER_BUTTON}>See a physiotherapist</Link>}>
+        <p>General soreness is spread out and fades in a few days. An injury is different: one spot, sharper, and it hurts when you use it.</p>
+        <p>Cold can numb that for an hour or two and hide how bad it is. Find out what it is first, then ask the physiotherapist whether cold fits your recovery.</p>
+      </PickerAnswer>
+    ),
   },
 ]
 
-const whatToExpect = [
+const DOES = [
   {
-    title: 'Health intake review',
-    body: 'Complete a brief form covering training background, injury history, and health conditions. Our physiotherapist confirms cold therapy is appropriate for you before any immersion.',
+    title: 'It can ease soreness',
+    body: (
+      <>
+        <p><a href="https://pubmed.ncbi.nlm.nih.gov/22336838/" target="_blank" rel="noopener noreferrer">A Cochrane review of 17 small trials</a> found less muscle soreness from one to four days after exercise, compared with resting.</p>
+        <p>The studies were small and low in quality. Think of it as a helpful nudge, not a cure.</p>
+      </>
+    ),
   },
   {
-    title: 'Breathing preparation',
-    body: 'We teach you a controlled breathing technique before cold immersion. This is the single most important factor for getting through the first 60 seconds.',
+    title: 'It wakes you up',
+    body: (
+      <>
+        <p>Cold water speeds up your breathing and heart rate. Once that settles, most people feel sharp and clear.</p>
+        <p>The feeling fades over a few hours. It does not replace sleep, and an ice bath is not a treatment for stress or low mood.</p>
+      </>
+    ),
   },
   {
-    title: 'Sauna first, in a cycle',
-    body: 'Half and Full Cycles begin with infrared sauna at 70°C to warm your muscles. Most people find the cold easier to face after it.',
-  },
-  {
-    title: 'Supervised cold immersion',
-    body: 'Our team guides you through the cold phase. Most first-time clients find it challenging for the first minute, then manageable. Duration is adjusted to your response.',
+    title: 'It will not do these',
+    body: (
+      <>
+        <p>It will not melt fat, flush out toxins or heal a torn muscle, whatever you have seen online.</p>
+        <p>More is not better either. Colder water or longer rounds add risk, and there is no good proof they add results. That is why ours are 3 minutes and counted.</p>
+      </>
+    ),
   },
 ]
 
 export default function IceBathMumbaiPage() {
   return (
-    <main className="min-h-screen bg-white dark:bg-[#0A0A0A]">
+    <main className="ct-page min-h-screen bg-white dark:bg-[#0A0A0A]">
+      <RecoveryHero
+        image={PHOTOS.iceBathHero}
+        darkLeft
+        phoneFocus="75% 100%"
+        imageAlt="Woman resting with her eyes closed in the ice bath at R3BOOT Mumbai"
+        parent={{ href: '/services/contrast-therapy', label: 'Contrast therapy' }}
+        crumb="Ice bath"
+        eyebrow="Dadar East and Lower Parel"
+        title={<>Ice Bath in <br className="hidden md:inline" /><Accent>Mumbai</Accent>, guided</>}
+        lead="The first minute is the hardest. We coach you through every round, and you can get out any time."
+        initial="ice-bath"
+        source="ice-bath-mumbai"
+      />
 
-      {/* ─── HERO ─── */}
-      <section className="relative h-[70vh] flex items-end overflow-hidden">
-        <Image
-          src="/images/contrast-therapy-mumbai_service_page/contrast-therapy-mumbai_ice_bath.webp"
-          alt="Ice Bath Mumbai, Supervised Cold Immersion at R3BOOT Dadar"
-          fill
-          className="object-cover"
-          priority
+      <QuickAnswer
+        heading="Where to take an ice bath in Mumbai"
+        answer="R3BOOT has a supervised ice bath, also called a cold plunge, in Dadar East near the station and at our Lower Parel clinic. A session is 15 minutes. You pay per session, with no membership."
+        facts={[
+          { label: 'Session', value: '15 minutes, ₹1,500' },
+          { label: 'Water', value: '6-8°C, filtered' },
+          { label: 'Coming as a couple', value: 'Yes, share a session' },
+          { label: 'Open Sunday', value: 'Dadar, 1 PM to 9 PM' },
+          { label: 'We provide', value: 'Shorts, towels and a shower' },
+          { label: 'Phone and WhatsApp', value: <a href="tel:+919702368612" className="hover:underline">+91 97023 68612</a> },
+        ]}
+      />
+
+      <PhysioSection id="when-to-go" muted eyebrow="Before you book" heading={<>Should you take one <Accent>today?</Accent></>} intro="Timing matters more with cold than most people think. Tell us about your day and get a straight answer.">
+        <AnswerPicker name="ice-bath-timing" legend="What did you do today?" options={TIMING} />
+        <p className="max-w-3xl mx-auto mt-5 text-center text-[15px] leading-relaxed text-gray-600 dark:text-gray-400 [&_a]:font-bold [&_a]:text-[#513394] dark:[&_a]:text-[#A78BFA] [&_a]:underline [&_a]:underline-offset-4">
+          Want the longer version? Read <Link href="/blog/when-to-ice-bath-after-workout">when to take an ice bath after a workout</Link>.
+        </p>
+      </PhysioSection>
+
+      <PhysioSection eyebrow="Your session" heading={<>Your <Accent>15 minutes</Accent></>} intro="Three short rounds, with time to warm up between them. Nobody sits in ice for 15 minutes straight.">
+        <SessionTimeline
+          photo={{ src: PHOTOS.iceBathSession, alt: 'Man leaning back in the ice bath during a 15-minute session at R3BOOT Mumbai' }}
+          rounds={[{ kind: 'cold', minutes: 3 }, { kind: 'break', minutes: 3 }, { kind: 'cold', minutes: 3 }, { kind: 'break', minutes: 3 }, { kind: 'cold', minutes: 3 }]}
+          steps={[
+            { title: 'Before', body: 'We ask about your health and check your blood pressure, every time. Then you shower and change into the shorts we provide, or your own swimwear.' },
+            { title: 'In the water', body: 'The water is 6-8°C. A staff member stays with you, guides your breathing and counts you through each round. You can get out at any point.' },
+            { title: 'After', body: 'Sip water, take a shower and dry off with a fresh towel. Shivering for a few minutes is normal. Tell us if you feel light-headed.' },
+          ]}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+      </PhysioSection>
 
-        <div className="container mx-auto px-6 lg:px-8 relative z-10 pb-20">
-          <Link
-            href="/services"
-            className="inline-flex items-center gap-2 text-white/70 hover:text-white transition-all mb-8 group"
-          >
-            <div className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center group-hover:bg-white group-hover:text-[#513394] transition-all">
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-              </svg>
-            </div>
-            <span className="font-bold tracking-wider text-sm">BACK TO SERVICES</span>
-          </Link>
+      <FeatureSplit
+        eyebrow="First time?"
+        heading={<>What your <Accent>first round</Accent> feels like</>}
+        intro="Almost everyone is nervous. Knowing what comes next makes it much easier, so here are the three minutes in order."
+        image={PHOTOS.iceBathTub}
+        imageAlt="Man sitting calmly in a cold plunge tub at R3BOOT Mumbai"
+        features={[
+          { icon: Snowflake, title: 'First 30 seconds', body: 'The shock. You gasp and want to get out. It is a normal reflex, not a sign that you are bad at this.', light: '#17658F', dark: '#7DD3FC' },
+          { icon: Wind, title: 'Up to a minute', body: 'You breathe out slowly, longer than you breathe in. We do it with you until your breathing settles.', light: '#17658F', dark: '#7DD3FC' },
+          { icon: Timer, title: 'Minutes two and three', body: 'Your skin goes a little numb and it gets quieter. Keep still. Moving makes the water feel colder.', light: '#513394', dark: '#A78BFA' },
+          { icon: Flame, title: 'Getting out', body: 'Stand up slowly and hold the side. Your skin may look pink and tingle as it warms. Then you rest.', light: '#C2410C', dark: '#FB923C' },
+        ]}
+      />
 
-          <div className="max-w-4xl">
-            <div className="flex items-center gap-3 text-white/70 mb-4">
-              <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
-              <span className="text-[11px] font-black tracking-[0.3em] uppercase">COLD THERAPY // MUMBAI</span>
-              <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
-            </div>
-            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white mb-2 tracking-tighter leading-[1.05]">
-              Ice Bath in Mumbai: Guided Cold Plunge in Dadar
-            </h1>
-            <p className="text-lg sm:text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
-              6-8°C, guided by a physiotherapist from the first breath. 15 minutes is ₹1,500, or 30 minutes with sauna is ₹2,500.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PhysioSection muted eyebrow="What to expect" heading={<>What an ice bath <Accent>does and does not do</Accent></>} intro="There is a lot of hype around cold water. Here is the plain version.">
+        <FactCards label="Read what it does" facts={DOES} />
+      </PhysioSection>
 
-      {/* ─── OPENING: honest positioning ─── */}
-      <section className="py-12 sm:py-16 lg:py-24 xl:py-32">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 md:gap-12 lg:gap-24 items-start">
+      <PhysioSection eyebrow="Home or clinic" heading={<>Ice bath at home, <Accent>or with us?</Accent></>} intro="A cold plunge, an ice plunge, an ice tub and a big bucket of ice are all the same idea. What changes is who is watching and how cold it really is.">
+        <CompareTable
+          highlight={1}
+          columns={['', 'At R3BOOT', 'Tub or bucket at home']}
+          rows={[
+            ['Water', 'Kept at 6-8°C', 'Depends on the ice, and warms up as it melts. Use a thermometer'],
+            ['Safety', 'Blood pressure checked before every session, staff with you throughout', 'Never do it alone. Have someone in the room'],
+            ['Cleanliness', 'Filtered water, tub cleaned after every session', 'You drain, clean and refill it'],
+            ['Effort', 'Walk in, walk out', 'Buy and carry ice each time, or buy a chiller'],
+            ['Makes sense when', 'You are new to it, have a health question, or go now and then', 'You already know the cold well and go several times a week'],
+          ]}
+        />
+        <p className="max-w-3xl mx-auto mt-6 text-center text-[15px] leading-relaxed text-gray-600 dark:text-gray-400 [&_a]:font-bold [&_a]:text-[#513394] dark:[&_a]:text-[#A78BFA] [&_a]:underline [&_a]:underline-offset-4">
+          Thinking of buying one? Read <Link href="/blog/ice-bath-tub-home-vs-supervised-session">ice bath tub at home vs a supervised session</Link> first.
+        </p>
+      </PhysioSection>
 
-            <div className="lg:col-span-7">
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-6 sm:mb-8 tracking-tight">
-                An Ice Bath With a{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">Physiotherapist</span>{' '}
-                Beside You
-              </h2>
-              <div className="prose prose-base sm:prose-lg md:prose-xl text-gray-600 dark:text-gray-400 dark:prose-invert max-w-none leading-relaxed space-y-6">
-                <p>
-                  Many gym plunges leave you to it: get in, stay as long as you can, get out. Here someone checks
-                  that the cold is safe for you, coaches your breathing and times every round.
-                </p>
-                <p>
-                  At R3BOOT in Dadar East, every ice bath starts with a health intake. A physiotherapist teaches
-                  you breathing, watches the 6-8°C cold phase, and can pair it with infrared sauna in a Day or Night
-                  Cycle. Clients drive in from Bandra, Lower Parel, and Navi Mumbai for that supervised protocol.
-                </p>
-                <p>
-                  Ice bath only is 15 minutes for ₹1,500. With the sauna, a Half Cycle is 30 minutes for ₹2,500 and a
-                  Full Cycle is 60 minutes for ₹3,500.
-                  Cold plunge and ice bath are the same thing here: one tub, one temperature.
-                </p>
-              </div>
+      <PhysioSection muted eyebrow="Get ready" heading={<>Before <Accent>you come</Accent></>}>
+        <VisitPlan
+          note={<>Would you rather go in warm? <Link href="/services/contrast-therapy">Sauna and ice bath together</Link> is easier for many first-timers.</>}
+        />
+      </PhysioSection>
 
-              <div className="mt-10 sm:mt-14 md:mt-20">
-                <h3 className="text-xl sm:text-2xl font-black text-gray-900 dark:text-white mb-6 sm:mb-8 md:mb-10 flex items-center gap-4">
-                  <span className="w-12 h-[2px] bg-[#513394] dark:bg-[#8B5CF6]" />
-                  WHY COLD WORKS
-                </h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-                  {whyColdWorks.map((item, idx) => (
-                    <div
-                      key={idx}
-                      className="bg-white dark:bg-white/5 p-5 sm:p-6 md:p-8 rounded-2xl sm:rounded-[2.5rem] border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-xl group transition-all duration-500 relative overflow-hidden"
-                    >
-                      <div className="absolute -top-4 -right-4 text-8xl font-black text-gray-50 dark:text-white/5 group-hover:text-[#513394]/5 dark:group-hover:text-[#8B5CF6]/5 transition-colors">
-                        {idx + 1}
-                      </div>
-                      <div className="relative z-10">
-                        <div className="w-12 h-12 rounded-2xl bg-[#513394]/10 dark:bg-[#8B5CF6]/20 flex items-center justify-center text-[#513394] dark:text-[#A78BFA] font-black mb-6 group-hover:bg-[#513394] dark:group-hover:bg-[#8B5CF6] group-hover:text-white transition-all">
-                          0{idx + 1}
-                        </div>
-                        <h4 className="text-xl font-bold text-gray-900 dark:text-white mb-3">{item.title}</h4>
-                        <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">{item.description}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
+      <TwoClinics nearby heading={<>Two clinics <Accent>in Mumbai</Accent></>} />
 
-            {/* Right sticky card */}
-            <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <div className="bg-[#1A1A1A] p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-[2.5rem] md:rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-[#513394]/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <SessionPicker initial="ice-bath" source="ice-bath-mumbai" />
-                <h3 className="text-lg font-black mt-8 pt-8 mb-5 border-t border-white/10">
-                  Ideal for
-                </h3>
-                <ul className="space-y-4">
-                  {[
-                    'Athletes in heavy training blocks',
-                    'Runners and marathon prep',
-                    'Gym-goers managing DOMS',
-                    'Cricket and football players',
-                    'CrossFit and functional fitness',
-                    'Anyone managing chronic inflammation',
-                  ].map((item, idx) => (
-                    <li key={idx} className="flex items-start gap-4 group/item">
-                      <div className="w-6 h-6 rounded-full bg-[#513394] flex items-center justify-center shrink-0 mt-1 group-hover/item:scale-110 transition-transform">
-                        <svg className="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
-                          <path d="M5 13l4 4L19 7" />
-                        </svg>
-                      </div>
-                      <span className="text-white/80 font-medium leading-snug group-hover/item:text-white transition-colors">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PhysioReviews reviews={reviews.contrast} heading="What clients say" />
+      <FAQSection faqs={iceBathMumbaiFaqs} layout="grid" mobileLimit={5} />
 
-      <ContrastSessionOptions focus="ice-bath" />
-
-      {/* ─── THE SCIENCE: citeable GEO block ─── */}
-      <section className="py-24 lg:py-32 bg-[#F8F9FA] dark:bg-[#0D0D0D]">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center max-w-7xl mx-auto">
-            <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] w-full shadow-2xl">
-              <Image
-                src="/images/contrast-therapy-mumbai_service_page/contrast-therapy-mumbai_ice_bath_lady.webp"
-                alt="Supervised ice bath cold immersion therapy Mumbai R3BOOT Dadar"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute bottom-8 left-8 right-8">
-                <span className="text-[10px] font-black tracking-[0.3em] text-white/60 uppercase block mb-2">
-                  COLD IMMERSION //
-                </span>
-                <p className="text-white text-xl font-black tracking-tight leading-tight">
-                  Evidence-based cold therapy. Physiotherapy-supervised.
-                </p>
-              </div>
-            </div>
-
-            <div>
-              <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
-                THE SCIENCE //
-              </span>
-              <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-4 leading-tight">
-                What Cold Immersion{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">Actually Does</span>
-              </h2>
-              <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed mb-8">
-                Cold water immersion at 6-8°C triggers immediate vasoconstriction, blood vessels narrow,
-                blood pressure in peripheral tissue drops, and inflammatory mediators are displaced from
-                fatigued muscle. Research in the European Journal of Applied Physiology confirms that
-                cold water immersion reduces perceived muscle soreness and restores muscle force production
-                faster than passive recovery. The effect is dose-dependent: water temperature, immersion
-                duration, and the athlete&apos;s training load all determine outcome. This is why
-                protocol matters, and why supervision by a physiotherapy team is not optional.
-              </p>
-              <div className="space-y-4">
-                {[
-                  { label: 'Water temperature', value: '6-8°C (clinical protocol range)' },
-                  { label: 'Session duration', value: '3 to 5 minutes per ice bath, repeated in rounds' },
-                  { label: 'With sauna', value: 'Day or Night Cycle contrast (Half 30 min · Full 60 min)' },
-                  { label: 'Frequency', value: '1–2 times per week for active athletes' },
-                ].map((stat, idx) => (
-                  <div key={idx} className="flex items-center gap-5 p-4 bg-white dark:bg-white/5 rounded-2xl border border-gray-100 dark:border-white/5">
-                    <div className="w-2 h-10 bg-[#513394] rounded-full shrink-0" />
-                    <div>
-                      <span className="text-[11px] font-black tracking-widest text-[#513394] dark:text-[#A78BFA] uppercase block">{stat.label}</span>
-                      <span className="text-gray-900 dark:text-white font-bold text-sm">{stat.value}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── WHY SUPERVISED > UNSUPERVISED ─── */}
-      <section className="py-24 lg:py-32">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
-            <div className="mb-14">
-              <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
-                SUPERVISION //
-              </span>
-              <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-6 leading-tight">
-                Supervised Ice Bath vs{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">Gym Cold Plunge</span>
-              </h2>
-              <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed max-w-3xl">
-                Mumbai has cold plunge tanks at gyms. Here is what makes R3BOOT&apos;s cold therapy different.
-              </p>
-            </div>
-
-            <div className="overflow-hidden rounded-[2rem] shadow-2xl border border-gray-100 dark:border-white/5">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="bg-[#513394]">
-                    <th className="px-6 py-5 text-white font-black text-sm tracking-wider uppercase">Factor</th>
-                    <th className="px-6 py-5 text-white font-black text-sm tracking-wider uppercase">Gym Cold Plunge</th>
-                    <th className="px-6 py-5 text-white font-black text-sm tracking-wider uppercase">R3BOOT Ice Bath</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ['Health screening', 'None', 'Full physiotherapy intake before every session'],
-                    ['Supervision', 'None', 'Physiotherapy team present throughout'],
-                    ['Breathing guidance', 'None', 'Controlled breathing taught before cold immersion'],
-                    ['Protocol', 'Get in, survive, get out', 'Structured temperature, timing, and cycling'],
-                    ['Warm phase', 'None', 'Infrared sauna → creates contrast effect'],
-                    ['Recovery outcome', 'Cold exposure only', 'Clinical contrast therapy + cold physiology'],
-                    ['Safety for injuries', 'No assessment', 'Cleared by physiotherapist before each session'],
-                  ].map(([factor, gym, r3boot], idx) => (
-                    <tr
-                      key={idx}
-                      className={idx % 2 === 0 ? 'bg-white dark:bg-white/5' : 'bg-[#F8F9FA] dark:bg-white/[0.02]'}
-                    >
-                      <td className="px-6 py-4 font-bold text-gray-900 dark:text-white text-sm">{factor}</td>
-                      <td className="px-6 py-4 text-gray-500 dark:text-gray-400 text-sm">{gym}</td>
-                      <td className="px-6 py-4 text-[#513394] dark:text-[#A78BFA] font-medium text-sm">{r3boot}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── WHAT TO EXPECT ─── */}
-      <section className="py-24 lg:py-32 bg-[#F8F9FA] dark:bg-[#0D0D0D]">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center max-w-7xl mx-auto">
-            <div>
-              <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
-                YOUR SESSION //
-              </span>
-              <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-4 leading-tight">
-                What to Expect{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">at R3BOOT</span>
-              </h2>
-              <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed mb-10">
-                A full session takes 30–60 minutes including intake, the contrast protocol, and post-session
-                check-in. Our physiotherapy team is with you through every phase.
-              </p>
-              <div className="space-y-6">
-                {whatToExpect.map((item, idx) => (
-                  <div key={idx} className="flex gap-5 group">
-                    <div className="w-10 h-10 rounded-2xl bg-[#513394]/10 dark:bg-[#8B5CF6]/20 flex items-center justify-center text-[#513394] dark:text-[#A78BFA] font-black shrink-0 text-sm group-hover:bg-[#513394] group-hover:text-white transition-all duration-300">
-                      0{idx + 1}
-                    </div>
-                    <div>
-                      <h3 className="text-base font-bold text-gray-900 dark:text-white mb-1">{item.title}</h3>
-                      <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">{item.body}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] w-full shadow-2xl">
-              <Image
-                src="/images/contrast-therapy-mumbai_service_page/contrast-therapy-mumbai_sauna.webp"
-                alt="Infrared sauna before ice bath, contrast therapy protocol at R3BOOT Mumbai"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute bottom-8 left-8 right-8">
-                <span className="text-[10px] font-black tracking-[0.3em] text-white/60 uppercase block mb-2">
-                  THE PROTOCOL //
-                </span>
-                <p className="text-white text-xl font-black tracking-tight leading-tight">
-                  Day Cycle ends cold. Night Cycle ends warm.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── CONTRAST THERAPY UPSELL ─── */}
-      <section className="py-24 lg:py-32">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
-            <div className="mb-14">
-              <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
-                WHY CONTRAST //
-              </span>
-              <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-6 leading-tight">
-                Ice Bath Alone vs{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">Contrast Therapy</span>
-              </h2>
-              <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed max-w-3xl">
-                Cold immersion works. Contrast therapy works more. Here is why we pair the ice bath with
-                infrared sauna in every Half and Full Cycle.
-              </p>
-            </div>
-
-            <div className="overflow-hidden rounded-[2rem] shadow-2xl border border-gray-100 dark:border-white/5">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="bg-[#513394]">
-                    <th className="px-6 py-5 text-white font-black text-sm tracking-wider uppercase">Factor</th>
-                    <th className="px-6 py-5 text-white font-black text-sm tracking-wider uppercase">Ice Bath Only</th>
-                    <th className="px-6 py-5 text-white font-black text-sm tracking-wider uppercase">Contrast Therapy</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ['Mechanism', 'Cold vasoconstriction only', 'Vascular pumping (dilate + constrict cycle)'],
-                    ['Waste removal', 'Moderate', 'Higher, cycling clears more metabolic waste'],
-                    ['Muscle soreness', 'Good reduction', 'Greater reduction, especially for DOMS'],
-                    ['Session experience', 'Intense, no warm phase', 'More manageable, sauna eases cold entry'],
-                    ['Nervous system', 'High adrenaline spike', 'Balanced: stimulating then calming'],
-                    ['Best for', 'Acute inflammation, comp day', 'Sub-acute recovery, high training loads'],
-                  ].map(([factor, cold, contrast], idx) => (
-                    <tr
-                      key={idx}
-                      className={idx % 2 === 0 ? 'bg-white dark:bg-white/5' : 'bg-[#F8F9FA] dark:bg-white/[0.02]'}
-                    >
-                      <td className="px-6 py-4 font-bold text-gray-900 dark:text-white text-sm">{factor}</td>
-                      <td className="px-6 py-4 text-gray-500 dark:text-gray-400 text-sm">{cold}</td>
-                      <td className="px-6 py-4 text-[#513394] dark:text-[#A78BFA] font-medium text-sm">{contrast}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-
-            <p className="text-gray-500 dark:text-gray-400 text-sm mt-8 leading-relaxed text-center">
-              Most clients book the ice bath as part of our{' '}
-              <Link href="/services/contrast-therapy" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline underline-offset-4">
-                contrast therapy protocol
-              </Link>
-              . Prefer heat? See our{' '}
-              <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline underline-offset-4">
-                infrared sauna Mumbai
-              </Link>
-              .
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── MUMBAI SECTION ─── */}
-      <section className="py-24 lg:py-32 bg-[#F8F9FA] dark:bg-[#0D0D0D]">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center max-w-7xl mx-auto">
-            <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] w-full shadow-2xl">
-              <Image
-                src="/images/contrast-therapy-mumbai_service_page/contrast-therapy-mumbai_R3BOOT_PROTOCOL.webp"
-                alt="R3BOOT contrast therapy ice bath protocol Dadar Mumbai"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute bottom-8 left-8 right-8">
-                <span className="text-[10px] font-black tracking-[0.3em] text-white/60 uppercase block mb-2">
-                  DADAR, MUMBAI //
-                </span>
-                <p className="text-white text-xl font-black tracking-tight leading-tight">
-                  Clinical cold therapy. Not a gym feature.
-                </p>
-              </div>
-            </div>
-            <div>
-              <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
-                MUMBAI //
-              </span>
-              <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-6 leading-tight">
-                Ice Bath Therapy in{' '}
-                <span className="text-[#513394] dark:text-[#8B5CF6]">Dadar, Mumbai</span>
-              </h2>
-              <p className="text-gray-500 dark:text-gray-400 text-base leading-relaxed mb-8">
-                R3BOOT is located in Dadar East, accessible from Bandra, Andheri, Thane, and central Mumbai.
-                We are 5 minutes from Dadar railway station. Cold therapy sessions are available by appointment,
-                Monday to Sunday.
-              </p>
-              <div className="flex flex-wrap gap-3 mb-10">
-                {[
-                  'Mumbai Marathon runners',
-                  'CrossFit athletes',
-                  'Cricket players',
-                  'Gym-goers',
-                  'Cyclists',
-                  'Swimmers',
-                  'Footballers',
-                ].map((item, idx) => (
-                  <span
-                    key={idx}
-                    className="bg-[#513394]/10 dark:bg-[#8B5CF6]/20 text-[#513394] dark:text-[#A78BFA] font-bold px-5 py-2.5 rounded-full text-sm"
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
-              <div className="space-y-3 text-sm text-gray-600 dark:text-gray-400">
-                <div className="flex items-start gap-3">
-                  <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014</span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>Mon–Tue–Thu–Fri–Sat: 8:00 AM – 9:00 PM &nbsp;|&nbsp; Wed: 8:00 AM – 4:00 PM &nbsp;|&nbsp; Sun: 1:00 PM – 9:00 PM</span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <span className="text-[#513394] dark:text-[#A78BFA] font-black shrink-0 mt-0.5">↗</span>
-                  <span>Sessions by appointment, call or WhatsApp +91 97023 68612</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── TEAM ─── */}
-      <PhysiotherapyTeam />
-
-      {/* ─── FAQ ─── */}
-      <FAQSection faqs={iceBathMumbaiFaqs} />
-
-      {/* ─── CTA ─── */}
-      <section className="py-24 lg:py-32 bg-[#513394] relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-white/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-white/5 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2" />
-        <div className="container mx-auto px-6 lg:px-8 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl md:text-6xl font-black text-white mb-8 tracking-tight">
-              Book Your Ice Bath Session{' '}
-              <span className="text-white/50">in Mumbai</span>
-            </h2>
-            <p className="text-xl text-white/70 mb-12 leading-relaxed font-medium max-w-3xl mx-auto">
-              R3BOOT is in Dadar East, Mumbai. Contrast therapy sessions including supervised cold immersion
-              are available by appointment. Our physiotherapists will confirm cold therapy is right for
-              your training load and recovery goals before your first session.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-              <a
-                href="https://wa.me/919702368612"
-                target="_blank"
-                rel="nofollow noopener noreferrer"
-                className="w-full sm:w-auto bg-white text-[#513394] font-black px-10 py-5 rounded-full transition-all hover:scale-105 shadow-2xl text-lg tracking-wide"
-              >
-                Book on WhatsApp
-              </a>
-              <a
-                href="tel:+919702368612"
-                className="w-full sm:w-auto border-2 border-white/30 text-white font-bold px-10 py-5 rounded-full transition-all hover:bg-white/10 text-lg tracking-wide"
-              >
-                Call +91 97023 68612
-              </a>
-            </div>
-            <p className="text-white/40 mt-8 font-bold tracking-widest text-sm">DADAR EAST, MUMBAI 400014</p>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── OTHER SERVICES ─── */}
-      <section className="py-24 lg:py-32 bg-[#F8F9FA] dark:bg-[#0D0D0D]">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
-              KEEP EXPLORING //
-            </span>
-            <h2 className="text-4xl md:text-6xl font-black text-gray-900 dark:text-white tracking-tight">
-              Other Ways to <span className="text-[#513394] dark:text-[#8B5CF6]">Recover</span>
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {otherServices.map((service, idx) => (
-              <Link
-                key={idx}
-                href={`/services/${service.slug}`}
-                className="group bg-white dark:bg-white/5 p-4 rounded-[2.5rem] shadow-sm hover:shadow-xl border border-transparent dark:border-white/5 transition-all duration-300 transform hover:-translate-y-2 flex flex-col h-full"
-              >
-                <div className="relative h-48 w-full shrink-0 overflow-hidden rounded-[2rem] mb-6 shadow-sm">
-                  <Image
-                    src={service.image}
-                    alt={service.title}
-                    fill
-                    className="object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
-                </div>
-                <div className="px-2 pb-2 flex flex-col flex-grow">
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white group-hover:text-[#513394] dark:group-hover:text-[#A78BFA] transition-colors mb-3">
-                    {service.title}
-                  </h3>
-                  <p className="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed mb-6">
-                    {service.description}
-                  </p>
-                  <div className="mt-auto">
-                    <div className="flex items-center justify-between w-full bg-[#513394]/10 group-hover:bg-[#513394] text-[#513394] group-hover:text-white rounded-full p-1 transition-all duration-300">
-                      <span className="text-[13px] font-black pl-5">EXPLORE</span>
-                      <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center shadow-sm">
-                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
-                          <path d="M9 18l6-6-6-6" />
-                        </svg>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PhysioCta
+        heading="Ready for the cold?"
+        body="15 minutes, guided from your first breath. Tell us when you are free and we will send you the open slots."
+        footnote="By appointment at Dadar East and Lower Parel"
+        whatsapp={whatsappHref('Hi R3BOOT, I want to book an ice bath (15 min). What slots do you have?')}
+      />
+      <RecoveryReads
+        heading={<>More about <Accent>ice baths</Accent></>}
+        intro="Timing, safety and how ice baths compare, before you get in."
+        reads={[
+          { href: '/blog/when-to-ice-bath-after-workout', title: 'When to take an ice bath after a workout', body: 'Soon after a race or long run. After heavy lifting, wait or skip it that day.' },
+          { href: '/blog/ice-bath-benefits-risks-blood-pressure', title: 'Ice bath benefits and risks', body: 'What cold water does to your blood pressure, and where the evidence is weak.' },
+          { href: '/blog/cryotherapy-vs-ice-bath-vs-cold-plunge', title: 'Cryotherapy vs ice bath vs cold plunge', body: 'Which has the stronger evidence, who should skip it, and what to ask before paying.' },
+        ]}
+      />
 
       <ServiceSchema
         serviceName="Ice Bath in Mumbai"
-        description="Physiotherapist-guided ice bath (cold plunge) at 6-8°C at R3BOOT, Dadar East, Mumbai. Book it on its own for 15 minutes or with infrared sauna for 30 or 60 minutes."
-        serviceUrl="https://www.r3boot.in/ice-bath-mumbai"
-        offers={[
-          { name: 'Ice bath only, 15 minutes', price: 1500 },
-          { name: 'Sauna and ice bath, 30 minutes', price: 2500 },
-          { name: 'Sauna and ice bath, 60 minutes', price: 3500 },
-        ]}
+        serviceType="Ice bath"
+        description={DESCRIPTION}
+        serviceUrl={`https://www.r3boot.in${PATH}`}
+        image={PHOTOS.iceBathHero}
+        clinics={['dadar', 'lower-parel']}
+        offers={[OFFERS.iceBath, OFFERS.half, OFFERS.full]}
       />
       <FAQSchema faqs={iceBathMumbaiFaqs} />
-      <BreadcrumbSchema items={[
-        { name: 'Home', url: '/' },
-        { name: 'Services', url: '/services' },
-        { name: 'Ice Bath Mumbai', url: '/ice-bath-mumbai' },
-      ]} />
+      <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Contrast Therapy Mumbai', url: '/services/contrast-therapy' }, { name: 'Ice Bath Mumbai', url: PATH }]} />
     </main>
   )
 }

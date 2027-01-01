@@ -1,27 +1,27 @@
 export const contrastTherapyWorliFaqs = [
   {
-    question: 'Is contrast therapy near Worli available?',
+    question: 'Which R3BOOT clinic is closest to Worli?',
     answer:
-      'Yes. R3BOOT in Dadar East is 15–20 minutes from Worli by road. We offer physio-supervised contrast therapy, infrared sauna and ice bath, for Worli sea face runners, cyclists, and professionals from the Lower Parel corridor.',
+      'Lower Parel, at Lodha Signet, A-303, Senapati Bapat Marg, Prabhadevi West, Mumbai 400013. On Sundays use the Dadar clinic, which is open from 1 PM to 9 PM.',
   },
   {
-    question: 'How is R3BOOT different from gym cold plunges near Worli?',
+    question: 'What does contrast therapy cost?',
     answer:
-      'Gym cold plunge tanks near Worli and Lower Parel are typically unsupervised. At R3BOOT, every session includes health intake, breathing guidance before cold immersion, and a structured sauna + ice bath protocol monitored by physiotherapists.',
+      '₹2,500 for 30 minutes or ₹3,500 for 60 minutes. Both include the infrared sauna and the ice bath.',
   },
   {
-    question: 'Do Worli runners use R3BOOT for recovery?',
+    question: 'Is it useful after a long run on Worli sea face?',
     answer:
-      'Yes. Clients who train on Worli sea face and the coastal route often book contrast therapy after long runs or race weeks. The hot-cold protocol helps with calf tightness, general soreness, and same-week training load.',
+      'It can ease heavy, sore legs over the next day or two. Drink water and eat something light first. If one spot hurts sharply, see a physiotherapist instead.',
   },
   {
-    question: 'What does contrast therapy cost at R3BOOT?',
+    question: 'How is this different from a gym cold plunge?',
     answer:
-      'Half Cycle (30 minutes): ₹2,500. Full Cycle (60 minutes): ₹3,500. Both include infrared sauna and supervised ice bath rounds.',
+      'We check your health and blood pressure first, coach your breathing, time every round and pair the cold with a sauna.',
   },
   {
     question: 'How do I book from Worli?',
     answer:
-      'Call +91 97023 68612 or WhatsApp us. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
+      'Call or WhatsApp +91 97023 68612 and ask for the Lower Parel clinic.',
   },
 ]

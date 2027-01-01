@@ -1,27 +1,32 @@
 export const contrastTherapyAndheriFaqs = [
   {
-    question: 'Is contrast therapy near Andheri available at R3BOOT?',
+    question: 'Is there contrast therapy near Andheri?',
     answer:
-      'Yes. R3BOOT in Dadar East is approximately 30–40 minutes from Andheri by road, or reachable via train through Dadar station. We offer physio-supervised contrast therapy, infrared sauna and ice bath, for Andheri gym-goers, runners, and athletes.',
-  },
-  {
-    question: 'Why would someone from Andheri come to R3BOOT instead of a local ice bath studio?',
-    answer:
-      'Andheri has gym cold plunges and wellness studios, but few offer physio-supervised contrast therapy with health intake, breathing coaching, and integration with sports massage and physiotherapy. R3BOOT is a clinical recovery centre, not a standalone cold plunge experience.',
+      'Our nearest clinic is in Dadar East, about 20 to 25 minutes by train from Andheri. We do not have a clinic in Andheri.',
   },
   {
     question: 'How do I reach R3BOOT from Andheri?',
     answer:
-      'Take the Western Line to Dadar (approximately 20–25 min from Andheri station), then a short auto or walk to Palai Plaza on Swami Gyanjivandas Road. By road from Andheri West or East, allow 30–40 min depending on traffic.',
+      'Take the Western line to Dadar. Fast and slow trains both stop there. The clinic is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, a short walk or taxi ride from the station. By road allow 30 to 40 minutes, and more at peak time.',
+  },
+  {
+    question: 'Why travel from Andheri when gyms here have ice baths?',
+    answer:
+      'For a quick cold dip, stay local. Come to us for a guided sauna and ice bath together, a health and blood pressure check first, or to add a massage or physiotherapy in the same trip.',
   },
   {
     question: 'How much does contrast therapy cost?',
     answer:
-      'Half Cycle (30 minutes): ₹2,500. Full Cycle (60 minutes): ₹3,500. Both include infrared sauna and supervised ice bath. Call +91 97023 68612 to book.',
+      '₹2,500 for 30 minutes or ₹3,500 for 60 minutes. Both include the infrared sauna and the ice bath.',
   },
   {
-    question: 'Can I combine contrast therapy with sports massage in one visit?',
+    question: 'Which day is easiest to come from Andheri?',
     answer:
-      'Yes. Many Andheri clients book sports massage followed by contrast therapy. Ask when scheduling and we will block consecutive slots.',
+      'Sunday for most people. Traffic is usually lighter and the Dadar clinic is open from 1 PM to 9 PM. Check for railway mega blocks before you leave.',
+  },
+  {
+    question: 'Should I do the massage before or after contrast therapy?',
+    answer:
+      'After. Choose a session that ends in the sauna, then go to your massage while you are still warm. Tell us when you book and we will plan the slots back to back.',
   },
 ]

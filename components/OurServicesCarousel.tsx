@@ -166,7 +166,7 @@ export default function OurServicesCarousel() {
               <span className="text-[#513394] dark:text-[#A78BFA]">For Your Recovery</span>
             </h2>
             <p className="text-gray-500 dark:text-gray-400 text-sm md:text-lg leading-relaxed max-w-xl mt-4">
-              Physiotherapy, contrast therapy, aqua rehab, and sports massage — clinically led at R3BOOT Dadar.
+              Physiotherapy, contrast therapy, aqua rehab, and sports massage - clinically led at R3BOOT Dadar.
             </p>
           </Reveal>
           <Reveal delay={0.15} className="flex items-center gap-3 shrink-0">

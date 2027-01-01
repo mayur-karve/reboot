@@ -15,6 +15,8 @@ type Props = {
   fixedClinic?: string
   /** Drop the helper line under the title for a quieter form. */
   hideIntro?: boolean
+  /** Booking pages: the first dropdown lists sessions, not problems, with this one already chosen. */
+  defaultSession?: string
 }
 
 const OTHER = 'Other'
@@ -38,10 +40,11 @@ const fieldClass =
   // 16px minimum: iOS Safari auto-zooms the page when a focused input is smaller.
   'w-full h-12 rounded-xl border border-white/15 bg-white/[0.06] px-3.5 text-[16px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-[#A78BFA] focus:bg-white/[0.09]'
 
-export function CallbackForm({ source, concerns, concernLabel = "What's bothering you?", whatsappHref, fixedClinic, hideIntro }: Props) {
+export function CallbackForm({ source, concerns, concernLabel = "What's bothering you?", whatsappHref, fixedClinic, hideIntro, defaultSession }: Props) {
+  const isBooking = defaultSession !== undefined
   const [name, setName] = useState('')
   const [phone, setPhone] = useState('')
-  const [concern, setConcern] = useState('')
+  const [concern, setConcern] = useState(defaultSession ?? '')
   const [other, setOther] = useState('')
   const [pickedClinic, setClinic] = useState('')
   const clinic = fixedClinic ?? pickedClinic
@@ -57,7 +60,7 @@ export function CallbackForm({ source, concerns, concernLabel = "What's botherin
     const cleanPhone = normalisePhone(phone)
     if (name.trim().length < 2) return setError('Please enter your name.')
     if (!cleanPhone) return setError('Please enter a valid 10-digit mobile number.')
-    if (!concern) return setError('Please choose what is bothering you.')
+    if (!concern) return setError(isBooking ? 'Please choose a session.' : 'Please choose what is bothering you.')
     if (concern === OTHER && other.trim().length < 2) return setError('Please describe the problem briefly.')
 
     const concernText = concern === OTHER ? `Other: ${other.trim()}` : concern
@@ -69,9 +72,9 @@ export function CallbackForm({ source, concerns, concernLabel = "What's botherin
         body: JSON.stringify({
           name: name.trim(),
           phone: `+91 ${cleanPhone}`,
-          subject: `Callback request (${source})`,
-          recovery: concernText,
-          message: `Callback request from ${source}. Concern: ${concernText}. Preferred clinic: ${clinic || 'Not specified'}.`,
+          subject: isBooking ? `Booking request: ${concernText} (${source})` : `Callback request (${source})`,
+          ...(isBooking ? {} : { recovery: concernText }),
+          message: `${isBooking ? 'Booking' : 'Callback'} request from ${source}. ${isBooking ? 'Session' : 'Concern'}: ${concernText}. Preferred clinic: ${clinic || 'Not specified'}.`,
           source,
         }),
       })
@@ -107,13 +110,13 @@ export function CallbackForm({ source, concerns, concernLabel = "What's botherin
     <form
       onSubmit={onSubmit}
       noValidate
-      aria-label="Request a callback"
+      aria-label={isBooking ? 'Book your session' : 'Request a callback'}
       className="rounded-2xl border border-white/10 bg-white/[0.03] p-4 max-w-[520px]"
     >
-      <p className={`text-white font-bold text-[15px] ${hideIntro ? 'mb-3' : 'mb-0.5'}`}>Request a callback</p>
+      <p className={`text-white font-bold text-[15px] ${hideIntro ? 'mb-3' : 'mb-0.5'}`}>{isBooking ? 'Book your session' : 'Request a callback'}</p>
       {!hideIntro && <p className="text-white/50 text-[12px] mb-3">Leave your number and our team will call you back.</p>}
 
-      <div className="grid grid-cols-2 gap-2.5">
+      <div className="grid gap-2.5 grid-cols-2">
         <label className="sr-only" htmlFor={`${source}-name`}>Name</label>
         <input
           id={`${source}-name`}
@@ -139,12 +142,12 @@ export function CallbackForm({ source, concerns, concernLabel = "What's botherin
         <label className="sr-only" htmlFor={`${source}-concern`}>{concernLabel}</label>
         <select
           id={`${source}-concern`}
-          className={`${fieldClass} appearance-none ${fixedClinic ? 'col-span-2' : ''} ${concern ? '' : 'text-white/40'}`}
+          className={`${fieldClass} appearance-none text-ellipsis ${fixedClinic ? 'col-span-2' : ''} ${concern ? '' : 'text-white/40'}`}
           value={concern}
           onChange={(e) => setConcern(e.target.value)}
         >
           <option value="" disabled className="text-gray-900">{concernLabel}</option>
-          {[...concerns, OTHER].map((c) => (
+          {(isBooking ? concerns : [...concerns, OTHER]).map((c) => (
             <option key={c} value={c} className="text-gray-900">{c}</option>
           ))}
         </select>
@@ -153,7 +156,7 @@ export function CallbackForm({ source, concerns, concernLabel = "What's botherin
             <label className="sr-only" htmlFor={`${source}-clinic`}>Preferred clinic</label>
             <select
               id={`${source}-clinic`}
-              className={`${fieldClass} appearance-none ${pickedClinic ? '' : 'text-white/40'}`}
+              className={`${fieldClass} appearance-none text-ellipsis ${pickedClinic ? '' : 'text-white/40'}`}
               value={pickedClinic}
               onChange={(e) => setClinic(e.target.value)}
             >

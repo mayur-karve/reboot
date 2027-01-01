@@ -403,6 +403,7 @@ export type ReviewService =
   | 'cupping'
   | 'deepTissue'
   | 'contrast'
+  | 'contrastLowerParel'
   | 'recovery'
   | 'mixed'
 
@@ -421,6 +422,7 @@ export const reviews: Record<ReviewService, Review[]> = {
   cupping: [r.dashmesh, r.hemant, r.manish, r.sony, r.nikeey, r.sonia],
   deepTissue: [r.manish, r.dharmesh, r.abhishek, r.dhaval, r.anil],
   contrast: [r.tahir, r.vaishaliM, r.chandrakant, r.rishav, r.haineel, r.juhi, r.vivaan],
+  contrastLowerParel: [r.arjunLP, r.sonalLP, r.viral, r.juhi, r.vaishaliM, r.vivaan],
   recovery: [r.param, r.kyal, r.namrata, r.maitreyi, r.akshay, r.praveen],
   mixed: [r.murtuza, r.jahnavi, r.abhishek, r.tahir, r.firdaus, r.bhaveshC, r.vaishaliM, r.pawan, r.ramesh, r.bhaveshD, r.rashi],
 }

@@ -1,4 +1,3 @@
-import { FULL_CYCLE_PRICE_LABEL, HALF_CYCLE_PRICE_LABEL, SINGLE_SESSION_PRICE_LABEL } from '@/lib/contrast-therapy/protocol'
 import type { StickyPriceTier } from '@/components/MobileStickyCta'
 
 export type StickyCtaConfig = {
@@ -9,27 +8,10 @@ export type StickyCtaConfig = {
 }
 
 export const STICKY_PRESETS = {
-  contrast: {
-    tiers: [
-      { label: '30 min Half', price: HALF_CYCLE_PRICE_LABEL },
-      { label: '60 min Full', price: FULL_CYCLE_PRICE_LABEL, featured: true },
-    ],
-    note: 'Day or Night Cycle. Sauna + ice bath included.',
-  },
-  sauna: {
-    tiers: [
-      { label: '15 min sauna', price: SINGLE_SESSION_PRICE_LABEL },
-      { label: '30 min + ice', price: HALF_CYCLE_PRICE_LABEL, featured: true },
-    ],
-    note: 'Sauna only, or with ice bath. 60 min is ₹3,500.',
-  },
-  iceBath: {
-    tiers: [
-      { label: '15 min ice', price: SINGLE_SESSION_PRICE_LABEL },
-      { label: '30 min + sauna', price: HALF_CYCLE_PRICE_LABEL, featured: true },
-    ],
-    note: 'Ice bath only, or with sauna. 60 min is ₹3,500.',
-  },
+  // Recovery pages keep price in the quick-facts box and FAQs only. This bar follows the visitor, so no price here.
+  contrast: { tiers: [], contactOnly: true },
+  sauna: { tiers: [], contactOnly: true },
+  iceBath: { tiers: [], contactOnly: true },
   compression: {
     tiers: [
       { label: '15 min add-on', price: '₹750' },
