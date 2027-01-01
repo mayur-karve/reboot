@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 
 export type Phase = 'pre' | 'day' | 'post'
 
-// Tata Mumbai Marathon: Sunday 17 January 2027 (IST). Theme switches itself off after 31 January.
+// Mumbai Marathon: Sunday 17 January 2027 (IST). Theme switches itself off after 31 January.
 const RACE_DAY = Date.parse('2027-01-17T00:00:00+05:30')
 const RACE_END = Date.parse('2027-01-18T00:00:00+05:30')
 const SEASON_END = Date.parse('2027-02-01T00:00:00+05:30')

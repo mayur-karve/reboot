@@ -183,7 +183,7 @@ export function MarathonFinish() {
         <p className="text-sm font-black text-[#A78BFA]">{stop.name}</p>
         <p className="mx-auto max-w-sm text-sm text-white/70">{stop.line}</p>
       </div>
-      <p className="mt-4 text-[11px] text-white/50">Approximate distances from the 2026 course. Not affiliated with the organiser.</p>
+      <p className="mt-4 text-[11px] text-white/50">Approximate distances from the 2026 course. R3BOOT is not affiliated with any race or organiser shown on this page.</p>
     </div>
   )
 }

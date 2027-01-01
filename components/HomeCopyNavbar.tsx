@@ -45,7 +45,7 @@ export default function HomeCopyNavbar() {
   return (
     <>
       <SeasonBar />
-      <nav className={`fixed ${season ? 'top-[52px]' : 'top-0'} left-0 right-0 z-[100] transition-all duration-500 ${shouldBeSolid
+      <nav className={`fixed ${season ? 'top-20' : 'top-0'} left-0 right-0 z-[100] transition-all duration-500 ${shouldBeSolid
         ? 'bg-white/95 dark:bg-[#0A0A0A]/95 backdrop-blur-md py-3 shadow-xl'
         : 'bg-gradient-to-b from-black/70 via-black/20 to-transparent py-6'
         }`}>
