@@ -1,38 +1,23 @@
 export const iceBathMumbaiFaqs = [
   {
-    question: 'Where can I do an ice bath in Mumbai?',
+    question: 'What is the price of an ice bath in Mumbai at R3BOOT?',
     answer:
-      'R3BOOT in Dadar East has a supervised ice bath at 6-8°C. A physiotherapist checks your health first, coaches your breathing and stays with you through every round. We are located at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
+      'An ice bath on its own is ₹1,500 for 15 minutes. With the infrared sauna it is ₹2,500 for 30 minutes or ₹3,500 for 60 minutes. You pay per session, with no membership.',
   },
   {
-    question: 'Is ice bath available in Dadar?',
+    question: 'Where can I do an ice bath near me in Mumbai?',
     answer:
-      'Yes. R3BOOT in Dadar East offers ice baths guided by a physiotherapist, usually paired with infrared sauna at 70°C in a 30 or 60-minute session. We are open every day, by appointment. Call +91 97023 68612 to book.',
+      'R3BOOT has two clinics. Dadar East: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. Lower Parel: Lodha Signet, A-303, Senapati Bapat Marg, Prabhadevi West, Mumbai 400013. Sessions are by appointment. Call or WhatsApp +91 97023 68612.',
   },
   {
-    question: 'How cold is the ice bath at R3BOOT?',
+    question: 'Can beginners do an ice bath?',
     answer:
-      'The ice bath is held at 6-8°C, the clinical range used in our contrast therapy protocol. Cold enough for vasoconstriction, managed enough to finish the round with guided breathing. Duration is adjusted to your response, not to a social-media timer.',
+      'Yes. We check your health and blood pressure first and teach you a breathing pattern before you get in. The first minute is the hardest, then it settles. We can shorten the rounds or make the water less cold for a first session.',
   },
   {
-    question: 'Is ice bath safe without supervision?',
+    question: 'How cold is the ice bath, and how long do I stay in?',
     answer:
-      'Cold immersion carries real risks for people with cardiovascular conditions, Raynaud\'s syndrome, or uncontrolled hypertension. Unsupervised cold plunge tanks have no intake screening and no one monitoring your response. At R3BOOT, every session starts with a health review. Our physiotherapy team is present through the full protocol and adjusts duration and temperature based on your individual response.',
-  },
-  {
-    question: 'What is the difference between an ice bath and contrast therapy?',
-    answer:
-      'An ice bath (cold water immersion alone) uses vasoconstriction to reduce inflammation and soreness. Contrast therapy adds an infrared sauna phase before the cold, then repeats both in timed rounds. Most people find the cold easier to face after the heat. At R3BOOT, contrast therapy is the session most clients choose.',
-  },
-  {
-    question: 'How much does an ice bath session cost at R3BOOT?',
-    answer:
-      'Ice bath only is ₹1,500 for 15 minutes. Contrast therapy, which includes the ice bath and sauna, is ₹2,500 for a Half Cycle (30 minutes) or ₹3,500 for a Full Cycle (60 minutes). Half is a shorter Day or Night sequence; Full is a separate 60-minute protocol with longer heat phases and an extra round. Both sessions are supervised by our physiotherapy team.',
-  },
-  {
-    question: 'Can I book an ice bath without the sauna?',
-    answer:
-      'Yes. Ice bath only is ₹1,500 for 15 minutes: three 3-minute rounds with 3-minute breaks to warm up and hydrate, then a shower.',
+      'The water is 6-8°C. An ice bath session is three 3-minute rounds, with 3-minute breaks to warm up and hydrate, then a shower.',
   },
   {
     question: 'Is a cold plunge the same as an ice bath?',
@@ -40,18 +25,53 @@ export const iceBathMumbaiFaqs = [
       'Yes. Both mean sitting in cold water for a few minutes. At R3BOOT it is the same tub, kept at 6-8°C, whichever name you use when you book.',
   },
   {
-    question: 'Can beginners do an ice bath at R3BOOT?',
+    question: 'Is an ice bath the same as cryotherapy?',
     answer:
-      'Yes. Most first-time clients find the cold phase challenging for the first 60 seconds and then manageable with proper breathing. Our team teaches you a controlled breathing technique before your first immersion. We start with a full health intake review to confirm cold therapy is appropriate for you. We adjust duration and temperature for first-time clients.',
+      'No. Whole-body cryotherapy uses very cold air in a chamber for a few minutes. An ice bath uses cold water, which touches your skin directly. R3BOOT offers ice baths, not a cryotherapy chamber.',
   },
   {
-    question: 'Is there an ice bath near me if I live in Navi Mumbai?',
+    question: 'Who should not take an ice bath?',
     answer:
-      'R3BOOT is in Dadar East, about 5 minutes from Dadar station. Clients from Navi Mumbai typically come by train or car into Dadar rather than hunting for an unsupervised plunge locally. Book ahead so the ice bath and sauna are set for your slot. Call or WhatsApp +91 97023 68612.',
+      'Check with your doctor first if you have a heart condition, high blood pressure that is not under control, Raynaud\'s, a severe circulation or nerve disorder, or if you are pregnant. Skip it if you have an open wound, skin infection or fever. Tell us about any of these before you book.',
   },
   {
-    question: 'Do I need to book in advance for an ice bath in Mumbai?',
+    question: 'Are ice baths dangerous?',
     answer:
-      'Yes, sessions at R3BOOT are by appointment. Call +91 97023 68612 or WhatsApp us to book. We recommend booking at least one day in advance. Sessions are available Monday, Tuesday, Thursday, Friday and Saturday from 8:00 AM to 9:00 PM, Wednesday from 8:00 AM to 4:00 PM, and Sunday from 1:00 PM to 9:00 PM.',
+      'They can be for some people. Cold water makes your breathing, heart rate and blood pressure jump in the first minute, which is risky with heart trouble or uncontrolled blood pressure. That is why we check yours before every session and count you through each round. Never do one alone at home.',
+  },
+  {
+    question: 'What should I do after an ice bath?',
+    answer:
+      'Shower, dry off, put on warm clothes and walk around. Some shivering is normal and should settle as you warm up. Do not drive until you feel steady, and tell our team straight away if you feel dizzy or unwell.',
+  },
+  {
+    question: 'How clean is the ice bath?',
+    answer:
+      'The water is filtered and we clean the tub after every session. Everyone also showers before getting in.',
+  },
+  {
+    question: 'Can I come from Navi Mumbai or Thane for an ice bath?',
+    answer:
+      'Yes. Dadar station is on the Central and Western lines, and the clinic is a short walk or taxi ride away. Book before you travel, so your slot is held.',
+  },
+  {
+    question: 'What are the ice bath timings, and is it open on Sunday?',
+    answer:
+      'Dadar: Monday, Tuesday and Thursday to Saturday 8 AM to 9 PM, Wednesday 8 AM to 4 PM, Sunday 1 PM to 9 PM. Lower Parel: Monday to Saturday 7:15 AM to 9 PM, closed Sunday. Sessions are by appointment.',
+  },
+  {
+    question: 'Can I book an ice bath and sauna together?',
+    answer:
+      'Yes. That is contrast therapy, for 30 or 60 minutes. Going in warm makes the cold easier to face, so it is a good choice for a first visit.',
+  },
+  {
+    question: 'Can couples or two people come for an ice bath together?',
+    answer:
+      'Yes, couples can share a session. Each person pays the single-session price. Say it is for two when you book on WhatsApp.',
+  },
+  {
+    question: 'Are there separate timings for men and women?',
+    answer:
+      'No. Timings are the same for everyone, and every session is by appointment.',
   },
 ]

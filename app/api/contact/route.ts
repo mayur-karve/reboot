@@ -8,6 +8,9 @@ function getTransporter() {
     transporter = nodemailer.createTransport({
       service: 'gmail',
       pool: true,
+      connectionTimeout: 10_000,
+      greetingTimeout: 10_000,
+      socketTimeout: 15_000,
       auth: {
         user: process.env.EMAIL_USER,
         pass: process.env.EMAIL_PASS,
@@ -57,13 +60,10 @@ async function appendInquiryToSheet(payload: {
   callTime: string;
   message: string;
   source: string;
-}): Promise<{ status: 'ok' | 'skipped' | 'error'; detail?: string }> {
+}): Promise<void> {
   const webhookUrl = process.env.GOOGLE_SHEETS_WEBHOOK_URL?.trim();
   if (!webhookUrl) {
-    console.error(
-      'GOOGLE_SHEETS_WEBHOOK_URL is not set — inquiry was emailed but not added to the Sheet.'
-    );
-    return { status: 'skipped', detail: 'GOOGLE_SHEETS_WEBHOOK_URL missing' };
+    throw new Error('GOOGLE_SHEETS_WEBHOOK_URL is not set');
   }
 
   // text/plain avoids Google Apps Script POST→GET redirect issues with application/json
@@ -72,6 +72,7 @@ async function appendInquiryToSheet(payload: {
     headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body: JSON.stringify(payload),
     redirect: 'follow',
+    signal: AbortSignal.timeout(15_000),
   });
 
   const text = await res.text().catch(() => '');
@@ -94,8 +95,6 @@ async function appendInquiryToSheet(payload: {
       }
     }
   }
-
-  return { status: 'ok' };
 }
 
 export async function POST(req: Request) {
@@ -171,13 +170,13 @@ export async function POST(req: Request) {
       source: source || 'contact',
     };
 
-    // Respond immediately; email and Sheet run in parallel after the response is sent.
-    // Each is a separate copy of the lead, so one failing does not lose it. Failures are logged loudly.
+    // Email and Sheet are separate copies of the lead and run in parallel.
+    const sendMail = getTransporter().sendMail(mailOptions);
+    const addToSheet = appendInquiryToSheet(sheetPayload);
+
+    // The slower copy finishes after the response. Failures are logged loudly.
     after(async () => {
-      const [mail, sheet] = await Promise.allSettled([
-        getTransporter().sendMail(mailOptions),
-        appendInquiryToSheet(sheetPayload),
-      ]);
+      const [mail, sheet] = await Promise.allSettled([sendMail, addToSheet]);
       if (mail.status === 'rejected') {
         console.error('[LEAD EMAIL FAILED]', mail.reason instanceof Error ? mail.reason.message : mail.reason, sheetPayload);
       }
@@ -188,6 +187,16 @@ export async function POST(req: Request) {
         console.error('[LEAD LOST] Both email and Sheet failed for this lead:', JSON.stringify(sheetPayload));
       }
     });
+
+    // Say "received" as soon as one copy is saved. If both fail, the form must tell the visitor to call.
+    try {
+      await Promise.any([sendMail, addToSheet]);
+    } catch {
+      return NextResponse.json(
+        { message: 'Could not send right now. Please call or WhatsApp us on +91 97023 68612.' },
+        { status: 502 }
+      );
+    }
 
     return NextResponse.json({ message: 'Received' }, { status: 200 });
   } catch (error: unknown) {

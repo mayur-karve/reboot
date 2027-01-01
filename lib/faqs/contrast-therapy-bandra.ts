@@ -1,27 +1,32 @@
 export const contrastTherapyBandraFaqs = [
   {
-    question: 'Is contrast therapy near Bandra available at R3BOOT?',
+    question: 'Is there a sauna and ice bath near Bandra?',
     answer:
-      'Yes. R3BOOT in Dadar East is 15–20 minutes from Bandra by road, or 8 minutes by train from Bandra station to Dadar. We offer physio-supervised contrast therapy, infrared sauna and ice bath, for Bandra athletes, runners, and gym-goers.',
+      'Yes, at R3BOOT in Dadar East. It is about 8 minutes by train from Bandra station to Dadar, or 15 to 20 minutes by road outside peak hours. We do not have a clinic in Bandra itself.',
   },
   {
-    question: 'Why do Bandra clients choose R3BOOT over Khar wellness studios?',
+    question: 'How is R3BOOT different from wellness studios in Bandra and Khar?',
     answer:
-      'R3BOOT is an integrated sports recovery clinic, not a standalone wellness studio. Contrast therapy is supervised by physiotherapists with health screening and breathing coaching. You can combine contrast therapy with sports massage and physiotherapy in one visit, useful after training on Carter Road or sessions at Bandra-Khar gyms.',
+      'We are a recovery clinic. We ask about your health and check your blood pressure before every session, guide your breathing and count you through each ice bath. Your slot is private.',
   },
   {
-    question: 'Is there parking when coming from Bandra to R3BOOT?',
+    question: 'How much does contrast therapy cost?',
     answer:
-      'Yes, parking is available near Palai Plaza in Dadar East. The clinic is also accessible by auto, cab, or train via Dadar station.',
+      '₹2,500 for 30 minutes or ₹3,500 for 60 minutes, with both the infrared sauna and the ice bath. It costs the same at both clinics.',
   },
   {
-    question: 'How much does contrast therapy cost for Bandra clients?',
+    question: 'Can I book only an ice bath or only a sauna?',
     answer:
-      'Half Cycle (30 minutes): ₹2,500. Full Cycle (60 minutes): ₹3,500. Both include infrared sauna and supervised ice bath. Call +91 97023 68612 to book.',
+      'Yes. Either one on its own is ₹1,500 for 15 minutes, at Dadar or Lower Parel.',
   },
   {
-    question: 'Can I book ice bath or sauna only near Bandra?',
+    question: 'Is there parking at the Dadar clinic?',
     answer:
-      'Yes, at our Dadar clinic. Sauna only or ice bath only is ₹1,500 for 15 minutes. Most clients choose a 30 or 60-minute cycle, which includes both.',
+      'Ask us on WhatsApp before you leave and we will tell you the best place to park that day. Many people find the train from Bandra quicker.',
+  },
+  {
+    question: 'Can I do a massage and contrast therapy in one visit?',
+    answer:
+      'Yes. Do a session that ends in the sauna first, then the massage while you are warm. Ask for both when you book so we can line up the slots.',
   },
 ]

@@ -72,7 +72,11 @@ export function PhysioHero({
   imageAlt,
   imagePosition = '78% center',
   fullBleed = false,
+  darkLeft = false,
+  phoneFocus = '96% 12%',
   crumb,
+  parent = { href: '/services/physiotherapy', label: 'Physiotherapy' },
+  sessions,
   eyebrow,
   title,
   lead,
@@ -85,8 +89,17 @@ export function PhysioHero({
   imagePosition?: string
   /** For photos that already fade to dark on the left: fills the whole hero on desktop, zooms to the people on phones. */
   fullBleed?: boolean
+  /** For full-bleed photos that are bright or busy behind the text. */
+  darkLeft?: boolean
+  /** Full-bleed photos zoom in on phones. This is the point they zoom towards. */
+  phoneFocus?: string
   /** Current page name. Leave out on the hub itself. */
   crumb?: string
+  /** Breadcrumb step above the current page. */
+  /** Pass null on a hub page that has nothing above it. */
+  parent?: { href: string; label: string } | null
+  /** Booking pages: session list for the form, with one already chosen. */
+  sessions?: { options: string[]; initial: string }
   eyebrow: string
   title: ReactNode
   lead: string
@@ -103,10 +116,11 @@ export function PhysioHero({
             alt={imageAlt}
             fill
             priority
-            className={`object-cover ${fullBleed ? 'max-md:scale-[1.5] max-md:origin-[96%_12%]' : ''}`}
-            style={{ objectPosition: imagePosition }}
+            className={`object-cover ${fullBleed ? 'max-md:scale-[1.5] max-md:origin-[var(--phone-focus)]' : ''}`}
+            style={{ objectPosition: imagePosition, '--phone-focus': phoneFocus } as CSSProperties}
             sizes={fullBleed ? '(min-width: 768px) 100vw, 150vw' : '(min-width: 1280px) 54vw, (min-width: 768px) 58vw, 100vw'}
           />
+          {darkLeft && <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-black/90 via-black/75 via-35% to-transparent to-65%" />}
           <div className={`hidden md:block absolute inset-0 bg-gradient-to-r ${fullBleed ? 'from-black via-black/25 via-30% to-transparent to-50% lg:from-black/60 lg:via-black/30 lg:via-40% lg:to-60%' : 'from-black via-black/25 via-30% to-transparent to-50%'}`} />
         </div>
 
@@ -116,8 +130,12 @@ export function PhysioHero({
             <span className="mx-2">/</span>
             {crumb ? (
               <>
-                <Link href="/services/physiotherapy" className="hover:underline">Physiotherapy</Link>
-                <span className="mx-2">/</span>
+                {parent && (
+                  <>
+                    <Link href={parent.href} className="hover:underline">{parent.label}</Link>
+                    <span className="mx-2">/</span>
+                  </>
+                )}
                 <span aria-current="page">{crumb}</span>
               </>
             ) : (
@@ -138,7 +156,15 @@ export function PhysioHero({
           </div>
           {/* The form is white-on-dark, so it needs a dark card on the light mobile hero. */}
           <div className="rounded-2xl bg-[#120C22] md:bg-transparent max-w-[520px]">
-            <CallbackForm source={source} fixedClinic={clinic} hideIntro concerns={CONCERNS} concernLabel="Your concern" whatsappHref={whatsapp} />
+            <CallbackForm
+              source={source}
+              fixedClinic={clinic}
+              hideIntro
+              concerns={sessions?.options ?? CONCERNS}
+              concernLabel={sessions ? 'Your session' : 'Your concern'}
+              defaultSession={sessions?.initial}
+              whatsappHref={whatsapp}
+            />
           </div>
           <div className="md:hidden mt-7 mb-2">
             <HeroReviewProof />
@@ -212,6 +238,7 @@ export function FeatureSplit({
   image,
   imageAlt,
   imageCaption,
+  secondImage,
   features,
 }: {
   eyebrow: string
@@ -220,20 +247,32 @@ export function FeatureSplit({
   image: string
   imageAlt: string
   imageCaption?: string
+  /** Shows two photos: side by side on phones, stacked on desktop. */
+  secondImage?: { src: string; alt: string }
   features: Feature[]
 }) {
   const cardClass = 'group flex gap-3 sm:block p-4 sm:p-5 rounded-2xl bg-[#F8F9FA] dark:bg-white/[0.04] border border-gray-100 dark:border-white/[0.06]'
   return (
     <section className="py-10 sm:py-20 lg:py-24 bg-white dark:bg-[#0A0A0A]">
       <div className="container mx-auto px-5 sm:px-6 lg:px-8 max-w-7xl grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
-        <figure className="relative rounded-2xl sm:rounded-[2rem] overflow-hidden aspect-[4/3] lg:aspect-[4/5]">
-          <Image src={image} alt={imageAlt} fill className="object-cover object-[50%_58%]" sizes="(max-width: 1024px) 100vw, 50vw" />
-          {imageCaption && (
-            <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-4 sm:px-6 pb-4 sm:pb-6 pt-14 text-white text-[14px] sm:text-lg font-bold leading-snug">
-              {imageCaption}
-            </figcaption>
-          )}
-        </figure>
+        {secondImage ? (
+          <div className="grid grid-cols-2 lg:grid-cols-1 gap-3 sm:gap-4">
+            {[{ src: image, alt: imageAlt }, secondImage].map((photo) => (
+              <div key={photo.src} className="relative rounded-2xl sm:rounded-[2rem] overflow-hidden aspect-[4/5] lg:aspect-[16/11]">
+                <Image src={photo.src} alt={photo.alt} fill className="object-cover object-[50%_60%]" sizes="50vw" />
+              </div>
+            ))}
+          </div>
+        ) : (
+          <figure className="relative rounded-2xl sm:rounded-[2rem] overflow-hidden aspect-[4/3] lg:aspect-[4/5]">
+            <Image src={image} alt={imageAlt} fill className="object-cover object-[50%_58%]" sizes="(max-width: 1024px) 100vw, 50vw" />
+            {imageCaption && (
+              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-4 sm:px-6 pb-4 sm:pb-6 pt-14 text-white text-[14px] sm:text-lg font-bold leading-snug">
+                {imageCaption}
+              </figcaption>
+            )}
+          </figure>
+        )}
         <div>
           <span className="text-[11px] font-black tracking-[0.3em] text-[#513394] dark:text-[#A78BFA] uppercase mb-4 block">
             {eyebrow} {'//'}

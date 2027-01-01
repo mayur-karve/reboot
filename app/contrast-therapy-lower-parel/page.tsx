@@ -1,142 +1,140 @@
-import Image from 'next/image'
+import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Metadata } from 'next'
+import { Clock, HeartPulse, Shirt, Snowflake } from 'lucide-react'
 import { FAQSection } from '@/components/faq-section'
-import { SessionPicker } from '@/components/SessionPicker'
-import ServiceSchema from '@/components/schema/ServiceSchema'
-import FAQSchema from '@/components/schema/FAQSchema'
+import { LowerParelLocationSection } from '@/components/locations/LowerParelLocationSection'
+import { Accent, FeatureSplit, PhysioCta, PhysioReviews, PhysioSection, QuickAnswer, whatsappHref } from '@/components/physio/landing'
+import { RecoveryHero, RecoveryReads, RoomPair, VisitPlan } from '@/components/recovery/landing'
 import BreadcrumbSchema from '@/components/schema/BreadcrumbSchema'
+import FAQSchema from '@/components/schema/FAQSchema'
+import ServiceSchema from '@/components/schema/ServiceSchema'
 import { contrastTherapyLowerParelFaqs } from '@/lib/faqs/contrast-therapy-lower-parel'
+import { OFFERS, PHOTOS } from '@/lib/recovery-content'
+import { reviews } from '@/lib/reviews'
+
+const PATH = '/contrast-therapy-lower-parel'
+const TITLE = 'Sauna and Ice Bath in Lower Parel | Contrast Therapy'
+const DESCRIPTION =
+  'Sauna and ice bath at Lodha Signet, close to Worli and Kamala Mills. Before work or after the gym, Monday to Saturday. Check slots on WhatsApp.'
 
 export const metadata: Metadata = {
-  title: 'Contrast Therapy Near Lower Parel | From ₹2,500 | R3BOOT',
-  description:
-    'Contrast therapy near Lower Parel & Worli at R3BOOT Dadar | 10 min away. Physio-supervised sauna & ice bath for gym-goers & BKC pros. 5.0 ★ Google.',
-  alternates: { canonical: '/contrast-therapy-lower-parel' },
-  keywords: [
-    'contrast therapy lower parel',
-    'ice bath lower parel',
-    'sauna near lower parel',
-    'cold plunge lower parel mumbai',
-    'contrast therapy worli',
-    'recovery lower parel mumbai',
-  ],
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: PATH },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: `https://www.r3boot.in${PATH}`, images: [PHOTOS.lowerParelIceBath] },
 }
 
 export default function ContrastTherapyLowerParelPage() {
   return (
-    <main className="min-h-screen bg-white dark:bg-[#0A0A0A]">
-      <section className="relative h-[70vh] flex items-end overflow-hidden">
-        <Image
-          src="/images/contrast-therapy-mumbai_service_page/contrast-therapy-mumbai_R3BOOT_PROTOCOL.webp"
-          alt="Contrast therapy near Lower Parel Mumbai, R3BOOT"
-          fill
-          className="object-cover"
-          priority
+    <main className="ct-page min-h-screen bg-white dark:bg-[#0A0A0A]">
+      <RecoveryHero
+        image={PHOTOS.lowerParelIceBath}
+        imagePosition="70% 60%"
+        phoneFocus="82% 100%"
+        darkLeft
+        imageAlt="Man resting in the ice bath at R3BOOT Lower Parel"
+        parent={{ href: '/services/contrast-therapy', label: 'Contrast therapy' }}
+        crumb="Lower Parel"
+        eyebrow="Lodha Signet, Prabhadevi West"
+        title={<>Contrast Therapy in <Accent>Lower Parel</Accent></>}
+        lead="Shake off the desk or the leg day. Sauna and ice bath on Senapati Bapat Marg, guided from your first breath."
+        initial="half"
+        source="contrast-therapy-lower-parel"
+        clinic="Lower Parel"
+      />
+
+      <QuickAnswer
+        heading="Sauna and ice bath near Worli, Prabhadevi and Kamala Mills"
+        answer="R3BOOT Lower Parel is at Lodha Signet on Senapati Bapat Marg. Book the sauna and ice bath together for 30 or 60 minutes, or either one on its own for 15. All sessions are by appointment."
+        facts={[
+          { label: 'Address', value: 'Lodha Signet, A-303, Senapati Bapat Marg, 400013' },
+          { label: 'Clinic hours', value: 'Monday to Saturday, 7:15 AM to 9 PM' },
+          { label: 'Sunday', value: 'Closed here. Dadar is open 1 PM to 9 PM' },
+          { label: 'Sauna and ice bath', value: '30 min ₹2,500, 60 min ₹3,500' },
+          { label: 'Just one', value: 'Sauna or ice bath, 15 minutes' },
+          { label: 'Phone and WhatsApp', value: <a href="tel:+919702368612" className="hover:underline">+91 97023 68612</a> },
+        ]}
+      />
+
+      <RoomPair
+        eyebrow="Inside Lodha Signet"
+        heading={<>Step away <Accent>from the desk</Accent></>}
+        intro="Half an hour where nobody can reach you. This is what your half hour looks like between meetings."
+        sauna={{
+          image: PHOTOS.saunaPrivate,
+          imageAlt: 'Man sitting with his eyes closed in the private infrared sauna at R3BOOT',
+          title: 'The sauna switches work off',
+          body: 'Nobody can hand you a laptop at 70°C. Sit with your back against the warm panels and let your shoulders drop.',
+          points: ['Two rounds of 10 minutes if you end cold', 'Three shorter rounds if you end warm', 'Private for your slot'],
+        }}
+        iceBath={{
+          image: PHOTOS.iceBathSession,
+          imageAlt: 'Man leaning back in the stone ice bath at R3BOOT Lower Parel',
+          imagePosition: '50% 75%',
+          title: 'The stone ice bath wakes you up',
+          body: 'A built-in stone tub with soft blue light and a cushion for your head. Three minutes is short, but you step out wide awake.',
+          points: ['6-8°C, filtered, and the tub is cleaned after every session', 'Rest and water between rounds', 'Shower after, then back to your day'],
+        }}
+      />
+
+      <PhysioSection muted eyebrow="Plan your visit" heading={<>Fit it <Accent>around work</Accent></>}>
+        <VisitPlan
+          choices={[
+            { tag: 'Day Cycle', title: 'Before work', body: 'Ends in the ice bath, so you reach your desk awake.' },
+            { tag: 'Night Cycle', title: 'After work', body: 'Ends in the sauna, so you go home relaxed.' },
+            { tag: 'Gym has a cold plunge?', title: 'Why come here', body: 'For the sauna as well, someone timing your rounds, or help with your first few times.' },
+            { tag: 'Closed here', wait: true, title: 'Sunday', body: <>Our <Link href="/contrast-therapy-dadar">Dadar clinic</Link> is open from 1 PM to 9 PM.</> },
+          ]}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
-        <div className="container mx-auto px-6 lg:px-8 relative z-10 pb-20">
-          <Link href="/services/contrast-therapy" className="inline-flex items-center gap-2 text-white/70 hover:text-white transition-all mb-8 group">
-            <div className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center group-hover:bg-white group-hover:text-[#513394] transition-all">
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-              </svg>
-            </div>
-            <span className="font-bold tracking-wider text-sm">CONTRAST THERAPY MUMBAI</span>
-          </Link>
-          <div className="max-w-4xl">
-            <div className="flex items-center gap-3 text-white/70 mb-4">
-              <div className="w-1.5 h-1.5 rounded-full bg-white/50" />
-              <span className="text-[11px] font-black tracking-[0.3em] uppercase">LOWER PAREL // MUMBAI</span>
-            </div>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-2 tracking-tighter leading-[1.05]">
-              Contrast Therapy Near Lower Parel, Mumbai
-            </h1>
-            <p className="text-xl md:text-2xl text-white/80 max-w-3xl leading-relaxed font-medium mt-4">
-              R3BOOT in Dadar East, 10–15 min from Lower Parel. Supervised sauna and ice bath for Kamala Mills gym-goers and BKC professionals.
-            </p>
-          </div>
-        </div>
-      </section>
+      </PhysioSection>
 
-      <section className="py-24 lg:py-32">
-        <div className="container mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
-            <div className="lg:col-span-7">
-              <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-8 tracking-tight">
-                Lower Parel Gyms Have Cold Tanks. <span className="text-[#513394] dark:text-[#8B5CF6]">R3BOOT Has a Protocol.</span>
-              </h2>
-              <div className="prose prose-xl text-gray-600 dark:text-gray-400 dark:prose-invert max-w-none leading-relaxed space-y-6">
-                <p>
-                  Premium gyms in the Kamala Mills and Phoenix Mills corridor often add cold plunge tanks with no health screening and no
-                  supervision. R3BOOT is 10–15 minutes away in Dadar East. Contrast therapy here means infrared sauna (70°C) paired with
-                  physio-supervised ice bath (6–8°C) in a Day or Night Cycle, not an unsupervised dip after leg day.
-                </p>
-                <p>
-                  Want the details on each part? See our{' '}
-                  <Link href="/ice-bath-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
-                    ice bath
-                  </Link>{' '}
-                  and{' '}
-                  <Link href="/infrared-sauna-mumbai" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
-                    infrared sauna
-                  </Link>{' '}
-                  pages.
-                </p>
-                <p>
-                  BKC desk workers, Worli runners, and Parel weekend athletes use R3BOOT to recover faster. Combine with{' '}
-                  <Link href="/sports-massage-lower-parel" className="text-[#513394] dark:text-[#A78BFA] font-bold hover:underline">
-                    sports massage near Lower Parel
-                  </Link>{' '}
-                  in one visit.
-                </p>
-              </div>
-              <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {[
-                  { title: 'Gym-goers from Lower Parel', body: 'Structured recovery after heavy training blocks at premium gyms.' },
-                  { title: 'BKC professionals', body: 'Contrast therapy for desk-related tension and training stress.' },
-                  { title: 'Worli runners', body: 'Post-run recovery with supervised cold immersion.' },
-                  { title: 'Half / Full Cycle pricing', body: '₹2,500 Half · ₹3,500 Full, sauna + ice bath included.' },
-                ].map((item, idx) => (
-                  <div key={idx} className="bg-white dark:bg-white/5 p-6 rounded-[2rem] border border-gray-100 dark:border-white/5">
-                    <h4 className="font-bold text-gray-900 dark:text-white mb-2">{item.title}</h4>
-                    <p className="text-gray-500 dark:text-gray-400 text-sm">{item.body}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-            <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <div className="bg-[#1A1A1A] p-6 sm:p-8 rounded-3xl text-white shadow-2xl">
-                <h3 className="text-xl font-black mb-3">FROM LOWER PAREL</h3>
-                <p className="text-white/70 text-sm mb-6">10–15 min by road · 15–20 min from BKC</p>
-                <p className="text-white/80 text-sm mb-8 leading-relaxed">Palai Plaza, 203<br />Swami Gyanjivandas Road<br />Dadar East 400014</p>
-                <SessionPicker initial="half" source="contrast-therapy-lower-parel" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <FeatureSplit
+        eyebrow="At the Lower Parel clinic"
+        heading={<>Made for a <Accent>busy weekday</Accent></>}
+        intro="Most people fit a session between work and something else. Allow about an hour in total for 30 minutes of sauna and ice bath."
+        image={PHOTOS.sauna}
+        imageAlt="Woman relaxing in the infrared sauna at R3BOOT"
+        features={[
+          { icon: Clock, title: 'Doors open 7:15 AM', body: 'Finish cold, shower and be at your desk awake.', light: '#513394', dark: '#A78BFA' },
+          { icon: Shirt, title: 'Come in office clothes', body: 'We provide shorts, towels and a shower. Nothing to pack.', light: '#C2410C', dark: '#FB923C' },
+          { icon: HeartPulse, title: 'Blood pressure first', body: 'Long hours and stress can push it up. We check it before every session.', light: '#0E7490', dark: '#67E8F9' },
+          { icon: Snowflake, title: 'Counted, not guessed', body: 'We count you through each ice bath, so you can switch your head off.', light: '#17658F', dark: '#7DD3FC' },
+        ]}
+      />
 
-      <FAQSection faqs={contrastTherapyLowerParelFaqs} />
+      <PhysioReviews reviews={reviews.contrastLowerParel} heading="What clients say" />
 
-      <section className="py-24 bg-[#513394]">
-        <div className="container mx-auto px-6 text-center max-w-3xl">
-          <h2 className="text-4xl font-black text-white mb-8">10 Min from Lower Parel. Book Contrast Therapy.</h2>
-          <a href="tel:+919702368612" className="inline-block bg-white text-[#513394] font-black px-10 py-5 rounded-full hover:scale-105 transition-all">Call to Book</a>
-        </div>
-      </section>
+      <LowerParelLocationSection hoursNote="Sauna and ice bath by appointment. Say Lower Parel when you book." />
+      <FAQSection faqs={contrastTherapyLowerParelFaqs} layout="grid" mobileLimit={5} />
+
+      <PhysioCta
+        heading="Book sauna and ice bath in Lower Parel"
+        body="30 minutes of sauna and ice bath. Tell us when you are free and we will send you the open slots."
+        footnote="Lodha Signet, A-303, Senapati Bapat Marg, Prabhadevi West, Mumbai 400013"
+        whatsapp={whatsappHref('Hi R3BOOT, I want to book sauna and ice bath at the Lower Parel clinic (30 min). What slots do you have?')}
+      />
+      <RecoveryReads
+        heading={<>More on recovery <Accent>around work</Accent></>}
+        intro="Short guides for gym days and desk days."
+        reads={[
+          { href: '/blog/when-to-ice-bath-after-workout', title: 'When to take an ice bath after a workout', body: 'Soon after a race or long run. After heavy lifting, wait or skip it that day.' },
+          { href: '/blog/ice-bath-vs-contrast-therapy', title: 'Ice bath vs contrast therapy', body: 'They use cold differently. How to pick the right one for your training day.' },
+          { href: '/blog/back-pain-from-sitting-all-day', title: 'Back pain from sitting all day', body: 'Why desk work hurts your lower back, and how it is treated.' },
+        ]}
+      />
 
       <ServiceSchema
-        serviceName="Contrast Therapy near Lower Parel Mumbai"
-        description="Physio-supervised contrast therapy near Lower Parel and Worli at R3BOOT Dadar East."
-        serviceUrl="https://www.r3boot.in/contrast-therapy-lower-parel"
+        serviceName="Contrast Therapy in Lower Parel, Mumbai"
+        serviceType="Contrast therapy"
+        description={DESCRIPTION}
+        serviceUrl={`https://www.r3boot.in${PATH}`}
+        areaServed="Lower Parel, Prabhadevi and Worli, Mumbai"
+        image={PHOTOS.both}
+        clinics={['lower-parel']}
+        offers={[OFFERS.half, OFFERS.full, OFFERS.sauna, OFFERS.iceBath]}
       />
       <FAQSchema faqs={contrastTherapyLowerParelFaqs} />
-      <BreadcrumbSchema items={[
-        { name: 'Home', url: '/' },
-        { name: 'Contrast Therapy Mumbai', url: '/services/contrast-therapy' },
-        { name: 'Lower Parel', url: '/contrast-therapy-lower-parel' },
-      ]} />
+      <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Contrast Therapy Mumbai', url: '/services/contrast-therapy' }, { name: 'Lower Parel', url: PATH }]} />
     </main>
   )
 }

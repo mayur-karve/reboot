@@ -1,27 +1,32 @@
 export const contrastTherapyLowerParelFaqs = [
   {
-    question: 'Is contrast therapy near Lower Parel available?',
+    question: 'Is there a sauna and ice bath in Lower Parel?',
     answer:
-      'Yes. R3BOOT in Dadar East is 10–15 minutes from Lower Parel and Worli by road. We offer physio-supervised contrast therapy, alternating infrared sauna and ice bath, for gym-goers from Kamala Mills, Phoenix Mills, and BKC professionals.',
+      'Yes. R3BOOT Lower Parel is at Lodha Signet, A-303, Senapati Bapat Marg, Prabhadevi West, Mumbai 400013.',
   },
   {
-    question: 'Why do Lower Parel gym members come to R3BOOT for contrast therapy?',
+    question: 'What are the Lower Parel clinic hours?',
     answer:
-      'Premium gyms in Lower Parel often have unsupervised cold plunge tanks with no health screening. R3BOOT offers clinical contrast therapy with physiotherapist supervision, health intake, and breathing guidance, plus sports massage and physiotherapy under one roof.',
+      'Monday to Saturday, 7:15 AM to 9 PM. The clinic is closed on Sunday. Our Dadar clinic is open on Sunday from 1 PM to 9 PM.',
   },
   {
-    question: 'How far is R3BOOT from Lower Parel and BKC?',
+    question: 'What does contrast therapy cost in Lower Parel?',
     answer:
-      'R3BOOT is approximately 10–15 minutes from Lower Parel and 15–20 minutes from BKC by road. Dadar station connects via Central Line from Lower Parel.',
+      '₹2,500 for 30 minutes or ₹3,500 for 60 minutes of sauna and ice bath. The sauna or the ice bath on its own is ₹1,500 for 15 minutes.',
   },
   {
-    question: 'How much does contrast therapy cost?',
+    question: 'Can I come before work?',
     answer:
-      'Half Cycle (30 minutes): ₹2,500. Full Cycle (60 minutes): ₹3,500. Both include infrared sauna and supervised ice bath rounds.',
+      'Yes, by appointment. Choose a Day Cycle, which ends in the ice bath, so you start work alert. Allow about an hour in total with the health check and showers.',
   },
   {
-    question: 'How do I book contrast therapy coming from Lower Parel?',
+    question: 'Is it close to Worli and Kamala Mills?',
     answer:
-      'Call +91 97023 68612 or WhatsApp us. Address: Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014.',
+      'Yes. The clinic is on Senapati Bapat Marg, between Lower Parel and Prabhadevi. Prabhadevi is the nearest Western line station.',
+  },
+  {
+    question: 'How do I book?',
+    answer:
+      'Call or WhatsApp +91 97023 68612 and say Lower Parel, so we hold the slot at the right clinic.',
   },
 ]

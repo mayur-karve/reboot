@@ -1,32 +1,32 @@
 export const contrastTherapyDadarFaqs = [
   {
-    question: 'Is contrast therapy available in Dadar?',
+    question: 'Where is the sauna and ice bath in Dadar?',
     answer:
-      'Yes. R3BOOT is located in Dadar East at Palai Plaza, 203, Swami Gyanjivandas Road, Mumbai\'s physio-supervised contrast therapy centre. Sessions alternate infrared sauna (70°C) and supervised ice bath (6–8°C) in a structured Day or Night Cycle protocol. Call +91 97023 68612 to book.',
+      'R3BOOT is at Palai Plaza, 203, Swami Gyanjivandas Road, Dadar East, Mumbai 400014. It is a short walk or taxi ride from Dadar station.',
   },
   {
-    question: 'How do I book contrast therapy near Dadar station?',
+    question: 'Is the Dadar clinic open on Sunday?',
     answer:
-      'R3BOOT is a short walk or auto ride from Dadar station (Central and Western Lines). Call +91 97023 68612 or WhatsApp us to book. Sessions are by appointment Monday to Saturday from 8:00 AM to 9:00 PM (Wednesday until 4:00 PM), and Sunday from 1:00 PM to 9:00 PM.',
+      'Yes, from 1 PM to 9 PM. The other days are Monday, Tuesday and Thursday to Saturday 8 AM to 9 PM, and Wednesday 8 AM to 4 PM.',
   },
   {
-    question: 'Can I combine contrast therapy with sports massage at R3BOOT?',
+    question: 'What does it cost in Dadar?',
     answer:
-      'Yes. Many Dadar athletes stack sports massage and contrast therapy in one visit. Night Cycle (ending in sauna) is the usual contrast protocol before massage. Ask when booking and we will schedule both services in the right order.',
+      '₹2,500 for 30 minutes or ₹3,500 for 60 minutes of sauna and ice bath. The sauna or the ice bath on its own is ₹1,500 for 15 minutes.',
   },
   {
-    question: 'Is R3BOOT different from spa saunas in Dadar?',
+    question: 'Can I walk in without a booking?',
     answer:
-      'Yes. R3BOOT is a clinical recovery centre, not a spa. Contrast therapy is supervised by physiotherapists with health intake, breathing guidance, and structured protocol, not a relaxation sauna experience.',
+      'Please book first. Sessions are by appointment, so the sauna and ice bath are ready for your slot. Call or WhatsApp +91 97023 68612.',
   },
   {
-    question: 'What are the benefits of contrast therapy?',
+    question: 'Can I add a sports massage in the same visit?',
     answer:
-      'Alternating heat and cold creates a vascular pumping action, blood vessels dilate in the sauna and constrict in the ice bath, clearing metabolic waste faster than passive rest or cold alone. Clients typically notice reduced muscle soreness, improved mobility, and better next-day training performance.',
+      'Yes. The usual order is a Night Cycle first, which ends in the sauna, then the massage while you are warm. Ask for both when you book.',
   },
   {
-    question: 'How do you maintain hygiene for the ice bath and sauna at Dadar?',
+    question: 'Is this a spa?',
     answer:
-      'We use filtered water for the ice bath, and it is screened and cleaned thoroughly after every single session, not just at the end of the day. The infrared sauna is cleaned and sanitised between every session too. Fresh towels and single-use disposables are provided so each client starts on a clean setup.',
+      'No. It is a recovery clinic. We check your health and blood pressure before the session, coach your breathing and time each round.',
   },
 ]

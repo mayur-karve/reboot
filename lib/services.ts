@@ -42,7 +42,7 @@ export const services: Service[] = [
             { title: "Treatment", description: "Applying targeted manual therapy and exercises." },
             { title: "Management", description: "Ongoing support and strategy for long-term health." }
         ],
-        image: "https://res.cloudinary.com/dj7bot2uc/image/upload/v1785287448/physio_zx1oxi.webp",
+        image: "https://res.cloudinary.com/dj7bot2uc/image/upload/v1798582553/R3BOOT_PHYSIO_IMAGE_jsyrhw.webp",
         slug: "physiotherapy",
         subServices: [
             {
@@ -109,7 +109,7 @@ export const services: Service[] = [
             { title: "Functional sport-specific training", description: "Tailoring movements to your specific athletic or daily needs." },
             { title: "Re-assessment and modification", description: "Continuously refining the program based on your progress." }
         ],
-        image: "https://res.cloudinary.com/dj7bot2uc/image/upload/v1785287449/Pilates_hogzmt.webp",
+        image: "https://res.cloudinary.com/dj7bot2uc/image/upload/v1798843254/Pilates_4-5image_ae3qp4.webp",
         slug: "clinical-pilates"
     },
     {
@@ -131,7 +131,7 @@ export const services: Service[] = [
             { title: "Cold Phase, Ice Bath", description: "Ice bath: vasoconstriction phase to reduce inflammation and flush toxins." },
             { title: "Recovery", description: "Allowing the body to return to homeostatic balance." }
         ],
-        image: "https://res.cloudinary.com/dj7bot2uc/image/upload/v1785287448/Contrast_bton9w.webp",
+        image: "/images/ice-bath-mumbai/ice-bath-session-mumbai.webp",
         slug: "contrast-therapy"
     },
     {
