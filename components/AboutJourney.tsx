@@ -7,7 +7,7 @@ import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import { Reveal, fadeUp, easeOut } from '@/components/motion/Reveal'
 
 const DEFAULT_VIDEO = 'https://youtu.be/p7BkvXKK-Wk'
-const DEFAULT_POSTER = '/images/hero/r3boot-pilates-studio.png'
+const DEFAULT_POSTER = '/images/hero/r3boot-welcome-video.webp'
 
 function getYouTubeId(url: string): string | null {
   try {
@@ -37,9 +37,6 @@ export default function AboutJourney({
   const reduced = useReducedMotion()
   const youtubeId = getYouTubeId(videoUrl)
   const canPlay = Boolean(videoUrl)
-  const thumbSrc = youtubeId
-    ? `https://img.youtube.com/vi/${youtubeId}/maxresdefault.jpg`
-    : posterSrc
 
   return (
     <section className="relative overflow-hidden bg-[#0A0A0A] py-16 sm:py-20 lg:py-28">
@@ -76,7 +73,7 @@ export default function AboutJourney({
             type="button"
             onClick={() => setOpen(true)}
             aria-label="Play about video"
-            className="group relative block aspect-[2/1] w-full overflow-hidden text-left"
+            className="group relative block aspect-video w-full overflow-hidden text-left"
           >
             <motion.div
               className="absolute inset-0"
@@ -84,20 +81,19 @@ export default function AboutJourney({
               transition={{ duration: 0.7, ease: easeOut }}
             >
               <Image
-                src={thumbSrc}
-                alt="Inside R3BOOT recovery studio, Dadar"
+                src={posterSrc}
+                alt="Welcome to R3BOOT, Mumbai's integrated recovery centre, with the clinic reception desk"
                 fill
                 sizes="(max-width: 1280px) 100vw, 1280px"
                 className="object-cover object-center"
-                unoptimized={Boolean(youtubeId)}
               />
             </motion.div>
 
-            <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent" />
-            <div className="absolute inset-0 bg-black/20 transition-colors duration-300 group-hover:bg-black/30" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
+            <div className="absolute inset-0 transition-colors duration-300 group-hover:bg-black/15" />
 
-            <span className="absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/25 bg-black/45 text-white shadow-xl backdrop-blur-md transition-transform duration-300 group-hover:scale-110 sm:h-16 sm:w-16">
-              <Play className="ml-0.5 h-6 w-6 fill-current sm:h-7 sm:w-7" />
+            <span className="absolute left-1/2 top-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/25 bg-black/45 text-white shadow-xl backdrop-blur-md transition-transform duration-300 group-hover:scale-110 sm:h-16 sm:w-16">
+              <Play className="ml-0.5 h-5 w-5 fill-current sm:h-7 sm:w-7" />
             </span>
           </button>
         </Reveal>
