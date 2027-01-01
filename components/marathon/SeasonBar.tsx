@@ -1,10 +1,9 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { Countdown } from './Countdown'
 import { Runner } from './Runner'
 import { useMarathonSeason, useRaceCountdown } from './season'
-
-const two = (n: number) => String(n).padStart(2, '0')
 
 /** Strip above the homepage navbar: season message, live countdown and a runner that moves with scroll. */
 export function SeasonBar() {
@@ -37,21 +36,21 @@ export function SeasonBar() {
   if (!season) return null
 
   return (
-    <div className="fixed inset-x-0 top-0 z-[101] h-[52px] bg-[#513394] text-white shadow-md">
-      <p className="flex h-8 items-center justify-center gap-x-3 whitespace-nowrap px-3 text-[11px] font-bold sm:text-sm">
-        <span className="uppercase tracking-[0.12em]">Marathon season is here</span>
+    <div className="fixed inset-x-0 top-0 z-[101] h-20 bg-[#513394] text-white shadow-md">
+      <div className="flex h-14 items-center justify-center gap-4 max-[340px]:gap-2 whitespace-nowrap px-3 font-bold">
+        <p className="text-[13px] leading-snug md:flex md:items-center md:gap-4 md:text-sm">
+          <span className="block text-[10px] uppercase tracking-[0.08em] text-white/85 md:text-sm md:tracking-[0.12em] md:text-white">Marathon season is here</span>
+          <span className="hidden text-white/50 md:inline">|</span>
+          <span className="block">Mumbai Marathon · 17 Jan</span>
+        </p>
         <span className="hidden text-white/50 md:inline">|</span>
-        <span className="hidden md:inline">Tata Mumbai Marathon · 17 Jan</span>
-        <span className="text-white/50">|</span>
         {season.phase === 'pre' && left ? (
-          <span className="tabular-nums" suppressHydrationWarning>
-            {left.days}d {two(left.hours)}h {two(left.mins)}m<span className="hidden sm:inline"> {two(left.secs)}s</span>
-          </span>
+          <Countdown {...left} />
         ) : (
           <span>{season.phase === 'day' ? 'Race day' : 'Recover right'}</span>
         )}
-      </p>
-      <div className="relative mx-3 h-5 sm:mx-6" aria-hidden>
+      </div>
+      <div className="relative mx-3 mt-1 h-5 sm:mx-6" aria-hidden>
         <div className="absolute inset-x-0 bottom-[5px] h-[2px] rounded-full bg-white/25" />
         <div className="absolute bottom-[5px] left-0 h-[2px] rounded-full bg-white" style={{ width: `${progress * 100}%` }} />
         <span className="absolute bottom-[2px] right-0 h-3 w-4 rounded-[2px] bg-[conic-gradient(#fff_25%,#141019_0_50%,#fff_0_75%,#141019_0)] bg-[length:8px_8px]" />

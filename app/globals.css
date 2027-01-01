@@ -28,6 +28,10 @@
 }
 
 /* Single ambient light glint: sweeps every ~14s */
+@keyframes tick-in {
+  from { opacity: 0; transform: translateY(-45%); }
+}
+
 @keyframes banner-sweep {
   0%   { transform: translateX(-80px) skewX(-12deg); opacity: 0; }
   3%   { opacity: 1; }

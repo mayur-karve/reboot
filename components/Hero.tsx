@@ -179,7 +179,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className={`relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 min-h-screen flex flex-col justify-between gap-8 pb-24 sm:pb-12 ${season ? 'pt-44 sm:pt-48 lg:pt-52' : 'pt-32 sm:pt-36 lg:pt-40'}`}>
+      <div className={`relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 min-h-screen flex flex-col justify-between gap-8 pb-24 sm:pb-12 ${season ? 'pt-[204px] sm:pt-[220px] lg:pt-[236px]' : 'pt-32 sm:pt-36 lg:pt-40'}`}>
 
         {/* Headline block */}
         <motion.div
