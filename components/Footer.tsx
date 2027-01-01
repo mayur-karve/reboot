@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { FaInstagram, FaFacebook } from 'react-icons/fa';
+import { MarathonFinish } from './marathon/MarathonFinish';
 
 type FooterLink = { label: string; href: string };
 type FooterGroup = { title: string; links: FooterLink[] };
@@ -188,6 +189,8 @@ const Footer: React.FC = () => {
             © {new Date().getFullYear()} R3BOOT · Designed and managed by Valmiki Media
           </p>
         </div>
+
+        <MarathonFinish />
       </div>
     </footer>
   );

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
+import { useMarathonSeason } from '@/components/marathon/season'
 import { AnimatedCounter, easeOut, staggerContainer, fadeUp } from '@/components/motion/Reveal'
 
 const stats = [
@@ -77,6 +78,7 @@ const AUTOPLAY_MS = 5500
 
 export default function Hero() {
   const reduced = useReducedMotion()
+  const season = useMarathonSeason()
   const [slideIndex, setSlideIndex] = useState(0)
   const autoplayRef = useRef(true)
 
@@ -177,7 +179,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 min-h-screen flex flex-col justify-between gap-8 pt-32 sm:pt-36 lg:pt-40 pb-24 sm:pb-12">
+      <div className={`relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 min-h-screen flex flex-col justify-between gap-8 pb-24 sm:pb-12 ${season ? 'pt-44 sm:pt-48 lg:pt-52' : 'pt-32 sm:pt-36 lg:pt-40'}`}>
 
         {/* Headline block */}
         <motion.div
@@ -186,6 +188,7 @@ export default function Hero() {
           animate="visible"
           variants={staggerContainer}
         >
+
           <motion.div
             variants={fadeUp}
             className="inline-flex items-center w-fit gap-2 mb-5"

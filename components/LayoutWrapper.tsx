@@ -6,6 +6,7 @@ import Navbar from './Navbar';
 import HomeCopyNavbar from './HomeCopyNavbar';
 import Footer from './Footer';
 import FloatingActionButton from './FloatingActionButton';
+import { GuideModal } from './marathon/GuideModal';
 
 interface LayoutWrapperProps {
   children: React.ReactNode;
@@ -22,8 +23,13 @@ export default function LayoutWrapper({ children }: LayoutWrapperProps) {
 
   if (isHome) {
     return (
-      <StudioLayoutWrapper navbar={<HomeCopyNavbar />} footer={<Footer />} fab={<FloatingActionButton />}>
+      <StudioLayoutWrapper
+        navbar={<HomeCopyNavbar />}
+        footer={<Footer />}
+        fab={<FloatingActionButton />}
+      >
         {children}
+        <GuideModal />
       </StudioLayoutWrapper>
     );
   }
